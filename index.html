@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Yallah Watch • Islamic and Arabic learning">
 <meta name="twitter:description" content="Find Islamic and Arabic learning playlists for your family by age and topic.">
-<link rel="icon" href="lantern.svg"><link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" href="lantern.svg"><link rel="stylesheet" href="style.css?v=4">
 <header><div class="wrap bar"><a class="brand" href="./"><img src="lantern.svg" alt="">Yallah Watch</a>
 <label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Search all videos" aria-label="Search all videos"></label>
 <button id="saved" aria-pressed="false"><i data-icon="heart"></i>Saved</button><button id="parents"><i data-icon="info"></i>For parents</button></div></header>
@@ -21,8 +21,8 @@
 <div id="tabs" role="tablist" aria-label="Learning subjects"></div></section>
 <section id="library" role="tabpanel" aria-label="Playlists">
 <nav aria-label="Choose an age band" id="ages"></nav>
-<div class="toolbar"><select id="topics" aria-label="Filter by topic"></select><button id="back" class="outline" hidden>← All playlists</button><button id="music" aria-pressed="false"><i data-icon="mute"></i>No music only<span class="switch"></span></button></div>
-<h2 id="selection" hidden></h2><div class="status"><strong id="count" role="status">Loading videos…</strong><div id="progress"></div></div>
+<div class="toolbar"><select id="topics" aria-label="Filter by topic"></select><button id="starters" class="outline">Family &amp; age starters</button><button id="back" class="outline" hidden>← All playlists</button><button id="music" aria-pressed="false"><i data-icon="mute"></i>No music only<span class="switch"></span></button></div>
+<h2 id="selection" hidden></h2><p id="description" hidden></p><div class="status"><strong id="count" role="status">Loading videos…</strong><div id="progress"></div></div>
 <div id="grid"></div>
 </section>
 <footer><button id="top">Back to top ↑</button>Videos come from YouTube. Please watch with your children.</footer></main>
@@ -30,6 +30,6 @@
 <template id="guide"><h2 id="heading">For parents</h2>
 <p>These playlists were put together for families learning Arabic and exploring Islamic history. Ages are a guide. Try a short video together, pause to practise a word or talk about the story.</p>
 <h3>Watching together</h3><p>Preview videos and supervise children. YouTube controls the videos, adverts and recommendations. Links were checked on 30 December 2026. Content and availability can change.</p>
-<h3>Music labels</h3><p>“No music only” shows entries marked “Music: No” in the collection. These may include singing or vocals. Unconfirmed entries are excluded. Please check each video for your family.</p>
+<h3>Music labels</h3><p>“No music only” shows entries marked “Music: No” in the collection. Labels are based on titles and descriptions. Videos may include singing or vocals. Unconfirmed entries are excluded. Please check each video for your family.</p>
 <h3>Privacy and progress</h3><p>YouTube supplies thumbnails and loads its privacy-enhanced player when you choose a video. No account or site analytics. Saved videos and watched ticks stay in this browser. A tick counts across collections containing the same link.</p><button class="outline" id="reset">Reset watched progress</button></template>
-<script src="main.js?v=3"></script></html>
+<script src="main.js?v=4"></script></html>

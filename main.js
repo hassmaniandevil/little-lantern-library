@@ -23,22 +23,27 @@ const read=k=>{try{return new Set(JSON.parse(localStorage.getItem('lantern-'+k)|
 const watched=read('watched'),saved=read('saved')
 function persist(set){try{localStorage.setItem('lantern-'+(set===saved?'saved':'watched'),JSON.stringify([...set]))}catch{$('count').textContent='Storage unavailable. Changes last until reload.'}}
 let tabs=[],rows=[],tab=0,age='',topic='',active=null,only=false,favourites=false,current
-const bands=['Watch together','Ages 4–6','Ages 7–10','Ages 11–13']
+const bands=['3-5','6-8','9-11','12-14']
+let starters=[],starterMode=false
+const range=a=>a.replace('-','–')
+const ageLabel=values=>'Ages '+values.map(range).join(', ')
+const acceptsAge=r=>!age||r.ageBands.includes(age)
+const collections=()=>starterMode?starters:tabs[tab].playlists
 const unique=arr=>[...new Set(arr)]
 function controls(){
  const t=tabs[tab]
  $('tabs').innerHTML=tabs.map((item,i)=>'<button role="tab" aria-controls="library" id="tab'+i+'" data-tab="'+i+'">'+icon(item.id==='arabic'?'arabic':'history')+esc(item.title)+'</button>').join('')
  $('library').setAttribute('aria-labelledby','tab'+tab)
- const ages=unique(t.playlists.map(p=>p.ageBand)).sort((a,b)=>bands.indexOf(a)-bands.indexOf(b))
+ const ages=bands
  if(!ages.includes(age))age=''
  $('ages').innerHTML=['',...ages].map(a=>{
  const art=Object.values(artwork)[bands.indexOf(a)]
- return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art[2]+'</svg>':icon('all'))+esc(a||'All ages')+'</button>'
+ return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art[2]+'</svg>':icon('all'))+esc(a?'Ages '+range(a):'All ages')+'</button>'
  }).join('')
  refreshTopics()
 }
 function refreshTopics(){
- const names=unique(tabs[tab].playlists.filter(p=>!age||p.ageBand===age).map(p=>p.topic))
+ const names=unique(tabs[tab].playlists.filter(p=>p.videos.some(acceptsAge)).map(p=>p.topic))
  if(!names.includes(topic))topic=''
  $('topics').innerHTML='<option value="">All topics</option>'+names.map(t=>'<option>'+esc(t)+'</option>').join('')
  $('topics').value=topic
@@ -48,35 +53,39 @@ function progress(list){
  return n?'<progress aria-label="Watched" max="'+n+'" value="'+w+'"></progress>'+w+' of '+n+' watched':''
 }
 function cover(p){
- const image=p.items.find(r=>r.video)
- return '<button class="cover" data-list="'+p.index+'"><span class="thumb">'+(image?'<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+image.video+'/mqdefault.jpg">':'')+'<span class="time">▶ &nbsp;'+p.items.length+' video'+(p.items.length===1?'':'s')+'</span></span><span class="desc"><span class="band">'+esc(p.ageBand)+'</span><strong>'+esc(p.title)+'</strong><span class="meter">'+progress(p.items)+'</span></span></button>'
+ const image=p.items[0]
+ const label=p.ageBand||(age?ageLabel([age]):ageLabel(p.ageBands))
+ return '<button class="cover" data-list="'+p.index+'"><span class="thumb">'+(image?'<img loading="lazy" alt="" src="'+image.thumbnail+'">':'')+'<span class="time">▶ &nbsp;'+p.items.length+' video'+(p.items.length===1?'':'s')+'</span></span><span class="desc"><span class="band">'+esc(label)+'</span><strong>'+esc(p.title)+'</strong><span class="meter">'+progress(p.items)+'</span></span></button>'
 }
 function card(r){
  const done=watched.has(r.url)
- return '<article><button class="play" data-play="'+r.id+'" title="'+esc(r.title)+'"><span class="thumb">'+(r.video?'<img alt="" loading="lazy" src="https://i.ytimg.com/vi/'+r.video+'/mqdefault.jpg">':'')+'<span class="time">'+esc(r.video?r.duration:'Playlist')+'</span></span><span class="title" dir="auto">'+esc(r.title)+'</span></button><button class="heart" data-save="'+r.id+'" aria-label="Save '+esc(r.title)+'" aria-pressed="'+saved.has(r.url)+'">'+icon('heart')+'</button><p class="channel">'+esc(r.channel)+'</p><p class="note">'+esc(r.note)+'</p><div class="meta"><span class="'+(r.flag==='Music: No'?'no':'')+'">'+esc(r.flag)+'</span><button data-watch="'+r.id+'" aria-pressed="'+done+'">'+icon(done?'done':'todo')+'Watched</button></div></article>'
+ return '<article><button class="play" data-play="'+r.id+'" title="'+esc(r.title)+'"><span class="thumb">'+(r.thumbnail?'<img alt="" loading="lazy" src="'+r.thumbnail+'">':'')+(r.playlist||r.duration?'<span class="time">'+esc(r.playlist?'▶ Playlist':r.duration)+'</span>':'')+'</span><span class="title" dir="auto">'+esc(r.title)+'</span></button><button class="heart" data-save="'+r.id+'" aria-label="Save '+esc(r.title)+'" aria-pressed="'+saved.has(r.url)+'">'+icon('heart')+'</button><p class="channel">'+esc(r.channel)+'</p>'+(r.ageBands?'<p class="videoAges">'+ageLabel(r.ageBands)+'</p>':'')+'<p class="note">'+esc(r.note)+'</p><div class="meta"><span class="'+(r.flag==='Music: No'?'no':'')+'">'+esc(r.flag)+'</span><button data-watch="'+r.id+'" aria-pressed="'+done+'">'+icon(done?'done':'todo')+'Watched</button></div></article>'
 }
 function render(){
  if(!tabs.length)return
  const q=$('query').value.trim().toLowerCase(),global=!!q||favourites
- const match=r=>!only||r.flag==='Music: No'
- const lists=tabs[tab].playlists.filter(p=>(!age||age===p.ageBand)&&(!topic||topic===p.topic)).map(p=>({...p,items:p.videos.filter(match)})).filter(p=>p.items.length)
- const selected=active!==null?tabs[tab].playlists[active]:null
+ const match=r=>(!only||r.music==='no')&&(global||starterMode||acceptsAge(r))
+ const lists=collections().filter(p=>starterMode||!topic||topic===p.topic).map(p=>({...p,items:p.videos.filter(match)})).filter(p=>p.items.length)
+ const selected=active!==null?collections()[active]:null
  document.querySelectorAll('[data-tab]').forEach((b,i)=>{
- b.setAttribute('aria-selected',!global&&tab===i);b.tabIndex=i===tab?0:-1
+ b.setAttribute('aria-selected',!global&&!starterMode&&tab===i);b.tabIndex=i===tab?0:-1
  })
  document.querySelectorAll('[data-age]').forEach(b=>b.setAttribute('aria-pressed',age===b.dataset.age))
- $('ages').hidden=$('topics').hidden=global||!!selected
- $('back').hidden=!global&&!selected
- $('back').textContent=global?'← Browse playlists':'← Back to playlists'
+ $('ages').hidden=$('topics').hidden=$('starters').hidden=global||!!selected||starterMode
+ $('back').hidden=!global&&!selected&&!starterMode
+ $('back').textContent=selected?(starterMode?'← Starter lists':'← Back to playlists'):'← Browse playlists'
  $('music').setAttribute('aria-pressed',only)
  $('saved').setAttribute('aria-pressed',favourites)
  const seen=new Set()
  const list=global?rows.filter(r=>{
+ if(!r.ageBands)return false
  if(favourites&&!saved.has(r.url)||!match(r)||q&&![r.title,r.channel,r.note,r.topic,r.collection].join(' ').toLowerCase().includes(q)||seen.has(r.url))return false
  seen.add(r.url);return true
  }):selected?selected.videos.filter(match):lists
- $('selection').hidden=!global&&!selected
- $('selection').textContent=global?(favourites?'Saved videos':'Search results'):selected?selected.title+' · '+selected.ageBand:''
+ $('selection').hidden=!global&&!selected&&!starterMode
+ $('selection').textContent=global?(favourites?'Saved videos':'Search results'):selected?[selected.title,selected.ageBand||(age?ageLabel([age]):'')].filter(Boolean).join(' · '):starterMode?'Family & age starters':''
+ $('description').textContent=selected?.description||(!global&&starterMode&&!selected?'Seven original lists of 40 videos. Watch together or choose a starting age.':'')
+ $('description').hidden=!$('description').textContent
  const pageTitle=$('selection').textContent||[tabs[tab].title,topic,age].filter(Boolean).join(' · ')
  document.title=document.querySelector('meta[name="application-name"]').content+' • '+pageTitle
  const n=list.length,isVideo=global||!!selected
@@ -85,7 +94,7 @@ function render(){
  $('grid').innerHTML=list.map(isVideo?card:cover).join('')||'<div class="empty"><h3>'+(favourites&&!saved.size?'No saved videos yet':'No matches')+'</h3><p>'+(favourites&&!saved.size?'Tap the heart on any video to save it here.':'Try another collection or clear your filters.')+'</p><button class="primary" id="clear">Browse all playlists</button></div>'
 }
 function browse(i){
- tab=i;active=null;favourites=false;$('query').value='';topic='';controls();render()
+ starterMode=false;tab=i;active=null;favourites=false;$('query').value='';topic='';controls();render()
 }
 $('tabs').onclick=e=>{
  const b=e.target.closest('button');if(!b)return
@@ -98,10 +107,12 @@ $('tabs').onkeydown=e=>{
 }
 $('ages').onclick=e=>{const b=e.target.closest('button');if(b){age=b.dataset.age;refreshTopics();render()}}
 $('topics').onchange=e=>{topic=e.target.value;render()}
-$('query').oninput=()=>{favourites=false;active=null;render()}
-$('saved').onclick=()=>{favourites=!favourites;active=null;$('query').value='';render()}
+$('starters').onclick=()=>{starterMode=true;render();$('back').focus()}
+$('query').oninput=()=>{starterMode=false;favourites=false;active=null;render()}
+$('saved').onclick=()=>{starterMode=false;favourites=!favourites;active=null;$('query').value='';render()}
 $('back').onclick=()=>{
  const previous=active
+ if(previous===null)starterMode=false
  active=null;favourites=false;$('query').value='';render()
  const target=document.querySelector('[data-list="'+previous+'"]')||$('tab'+tab)
  target.focus({preventScroll:true});target.scrollIntoView({block:'center'})
@@ -119,7 +130,7 @@ $('parents').onclick=()=>{
 function play(r){
  current=r
  const src='https://www.youtube-nocookie.com/embed/'+(r.video?r.video+'?':'videoseries?list='+r.playlist+'&')+'autoplay=1&playsinline=1&rel=0'
- $('body').innerHTML='<h2 id="heading" dir="auto">'+esc(r.title)+'</h2><iframe title="YouTube player" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="'+src+'"></iframe><p>'+esc(r.channel+' · '+r.duration+' · '+r.flag)+'</p><p>'+esc(r.note)+'</p><div class="actions"><button class="primary" data-watch="'+r.id+'"></button><a target="_blank" rel="noopener" href="'+esc(r.url)+'">Open on YouTube ↗</a></div>'
+ $('body').innerHTML='<h2 id="heading" dir="auto">'+esc(r.title)+'</h2><iframe title="YouTube player" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="'+src+'"></iframe><p>'+esc([r.channel,r.duration,r.ageBands&&ageLabel(r.ageBands),r.flag].filter(Boolean).join(' · '))+'</p><p>'+esc(r.note)+'</p><div class="actions"><button class="primary" data-watch="'+r.id+'"></button><a target="_blank" rel="noopener" href="'+esc(r.url)+'">Open on YouTube ↗</a></div>'
  updateWatch();modal.showModal();modal.scrollTop=0
 }
 function updateWatch(){
@@ -142,13 +153,21 @@ document.addEventListener('click',e=>{
  else ($( 'grid').querySelector(save?'[data-save="'+save+'"]':'[data-watch="'+watch+'"]')||$('saved')).focus({preventScroll:true})
 })
 $('grid').addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true)
-fetch('library.json').then(r=>r.json()).then(data=>{
+Promise.all(['library.json?v=4','starters.json','playlist-thumbnails.json'].map(async file=>{
+ const response=await fetch(file)
+ if(!response.ok)throw Error(file)
+ return response.json()
+})).then(([data,original,thumbs])=>{
  tabs=data.tabs
- for(const t of tabs)t.playlists.forEach((p,index)=>{
+ starters=original
+ for(const t of tabs)t.title+=' learning'
+ for(const lists of [...tabs.map(t=>t.playlists),starters])lists.forEach((p,index)=>{
  p.index=index
  for(const r of p.videos){
- const params=new URL(r.url).searchParams
- Object.assign(r,{id:rows.length,flag:'Music: '+r.music,topic:p.topic,collection:p.title,video:params.get('v'),playlist:params.get('list')})
+ const playlist=new URL(r.url).searchParams.get('list')
+ const video=playlist?null:r.youtubeId
+ const thumbnail=playlist?thumbs[playlist]:'https://i.ytimg.com/vi/'+video+'/mqdefault.jpg'
+ Object.assign(r,{id:rows.length,flag:'Music: '+r.music[0].toUpperCase()+r.music.slice(1),topic:p.topic,collection:p.title,video,playlist,thumbnail})
  rows.push(r)
  }
  })

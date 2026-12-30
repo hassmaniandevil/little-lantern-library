@@ -85,3 +85,19 @@ footer{margin:40px 0;color:#546962;font-size:14px}dialog{width:min(92%,820px);ma
 .switch{margin-left:0;width:35px;height:21px}
 .switch:after{width:15px;height:15px}
 }
+#starters{margin-right:auto;color:var(--green)}
+#description{max-width:72ch;margin:-8px 0 20px;color:#526763}
+.videoAges{margin:4px 16px 0;color:#08665c;font-size:13px;font-weight:800}
+.cover{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0}
+.desc{flex:1;grid-template-rows:auto 1fr auto}
+@media(max-width:680px){
+.toolbar:has(#starters:not([hidden])){display:grid;grid-template-columns:1fr auto}
+#topics{width:100%;max-width:100%;grid-column:1/-1}
+#starters{padding:6px 10px;font-size:13px}
+#ages:has(> :nth-child(5)){grid-template-columns:repeat(4,minmax(0,1fr))}
+#ages button:first-child{grid-column:1/-1}
+#ages button:nth-child(n+2){grid-column:span 1;flex-direction:column;font-size:12px}
+#ages button:nth-child(2) svg{display:block}
+#ages button:nth-child(n+2) svg{width:26px;height:26px}
+.desc strong{overflow-wrap:anywhere}
+}
