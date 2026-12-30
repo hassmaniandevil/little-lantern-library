@@ -264,3 +264,8 @@ footer{margin:40px 0;color:#546962;font-size:14px}dialog{width:min(92%,820px);ma
  #tabs{margin-top:12px}
  .toolbar{margin:16px 0 9px}
 }
+
+@media(max-width:680px){
+ #ages:has(> :nth-child(5)){grid-template-columns:1fr 1fr 1fr 1fr 1.24fr}
+ #ages button[data-age="12-14"]{white-space:nowrap}
+}

@@ -109,12 +109,17 @@ function controls(){
  if(!ages.includes(age))age=''
  $('ages').innerHTML=['',...ages].map(a=>{
  const art=artwork[bands.indexOf(a)]
- return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art+'</svg>':icon('all'))+esc(a?'Ages '+range(a):'All ages')+'</button>'
+ return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art+'</svg>':icon('all'))+esc(a==='12-14'&&t.id==='islamic'?'Teens 12–14':a?'Ages '+range(a):'All ages')+'</button>'
  }).join('')
  refreshTopics()
 }
+// Sort a copy so shared links, history and player queues keep their original indices.
+function displayOrder(lists){
+ if(age!=='12-14'||tabs[tab].id!=='islamic')return lists
+ return [...lists].sort((a,b)=>Number(b.id.startsWith('teen-'))-Number(a.id.startsWith('teen-')))
+}
 function refreshTopics(){
- const names=unique(tabs[tab].playlists.filter(p=>p.videos.some(acceptsAge)).map(p=>p.topic))
+ const names=unique(displayOrder(tabs[tab].playlists).filter(p=>p.videos.some(acceptsAge)).map(p=>p.topic))
  if(!names.includes(topic))topic=''
  $('topics').innerHTML='<option value="">All topics</option>'+names.map(t=>'<option>'+esc(t)+'</option>').join('')
  $('topics').value=topic
@@ -137,7 +142,7 @@ function render(){
  const q=$('query').value.trim().toLowerCase(),global=!!q||favourites
  const match=matches
  $('library').classList.toggle('inside',global||active!==null||starterMode)
- const lists=collections().filter(p=>starterMode||!topic||topic===p.topic).map(p=>({...p,items:p.videos.filter(match)})).filter(p=>p.items.length)
+ const lists=(starterMode?starters:displayOrder(collections())).filter(p=>starterMode||!topic||topic===p.topic).map(p=>({...p,items:p.videos.filter(match)})).filter(p=>p.items.length)
  const selected=active!==null?collections()[active]:null
  document.querySelectorAll('[data-tab]').forEach((b,i)=>{
  b.setAttribute('aria-selected',!global&&!starterMode&&tab===i);b.tabIndex=i===tab?0:-1
@@ -169,6 +174,10 @@ function render(){
  $('grid').classList.toggle('compact',isVideo&&compact)
  showResume()
  $('count').textContent=n+(isVideo?' video':' playlist')+(n===1?'':'s')
+ if(!isVideo&&!starterMode&&n){
+  const total=new Set(list.flatMap(p=>p.items.map(v=>v.youtubeId))).size
+  $('count').textContent+=' · '+total+(total===1?' video':' videos')
+ }
  $('progress').innerHTML=isVideo?progress(list):''
  const emptySaved=favourites&&!saved.size
  const reason=emptySaved?'Tap the heart on a video to save it here.':only?'Only videos explicitly marked “Music: No” are included. Unconfirmed videos are hidden.':age?'No videos match the selected age band.':'Try another topic or search term.'
@@ -272,7 +281,7 @@ document.addEventListener('click',e=>{
  else ($( 'grid').querySelector(save?'[data-save="'+save+'"]':'[data-watch="'+watch+'"]')||$('saved')).focus({preventScroll:true})
 })
 $('grid').addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true)
-Promise.all(['library.json?v=4','starters.json','playlist-thumbnails.json'].map(async file=>{
+Promise.all(['library.json?v=update2','starters.json','playlist-thumbnails.json'].map(async file=>{
  const response=await fetch(file)
  if(!response.ok)throw Error(file)
  return response.json()
