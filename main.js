@@ -13,12 +13,16 @@ const paths={
 }
 const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>'
 document.querySelectorAll('i[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon))
-const artwork={
- family:['Watch together','All ages','<path fill="#ff9d65" d="M2 46V33a12 12 0 0 1 24 0v13"/><path fill="#81ccc4" d="M30 46V33a12 12 0 0 1 24 0v13"/><circle fill="#ffdb96" cx="14" cy="15" r="9"/><circle fill="#ffdb96" cx="42" cy="15" r="9"/><path fill="#ffd04c" d="M15 51v-7a13 13 0 0 1 26 0v7Z"/><circle fill="#ffe3ae" cx="28" cy="26" r="9"/>'],
- age4:['Little ones','Ages 4–6','<path fill="#96d65e" d="M27 35Q4 37 4 14Q27 12 27 35"/><path fill="#44bb83" d="M28 29Q28 6 52 5Q52 29 28 29"/><path fill="none" d="M28 47V29L41 16M28 36L15 24"/><path fill="#f9a864" d="M9 51Q28 35 47 51Z"/>'],
- age9:['Children','Ages 7–10','<path fill="#5fafe4" d="M2 14Q16 10 28 20Q40 10 54 14V49Q38 46 28 52Q18 46 2 49Z"/><path fill="#ffedc8" d="M6 7Q19 6 28 15Q37 6 50 7V42Q38 40 28 48Q18 40 6 42ZM28 15V48"/><path d="M12 17l10 3M12 25l10 3M34 20l10-3M34 28l10-3"/>'],
- age12:['Older children','Ages 11–13','<path fill="#ffb345" d="M14 33Q3 38 4 52Q17 51 23 42Z"/><path fill="#bda2e6" d="M10 29L3 28Q6 14 25 16L40 31Q42 48 27 53L26 44"/><path fill="#e8ddff" d="M10 29Q24 3 52 4Q53 30 26 45Z"/><circle fill="#69cfda" cx="34" cy="21" r="7"/><path d="M15 30L26 41M39 6L50 17"/>']
-}
+const artwork=[
+ // The tabby from the masthead
+ '<path fill="#ec923e" d="M6 24L5 5L20 14Q28 11 36 14L51 4L49 25Q57 45 28 50Q-1 47 6 24Z"/><path fill="#ffedc3" stroke="none" d="M7 35Q12 25 20 31Q25 31 28 25Q34 32 38 30Q48 25 49 36Q44 48 28 48Q11 45 7 35"/><path fill="#a1492d" stroke="none" d="M18 15L25 25L23 14M27 14L29 24L33 14M35 15L34 24L40 15M10 21L9 12L17 17M40 17L48 11L46 21"/><path fill="none" d="M13 27q3 5 8 0M35 27q4 5 8 0M26 33h4l-2 2ZM24 39q4 0 4-4q1 5 5 3M12 34L1 32M13 38L2 41M44 34L55 32M44 38L54 41"/>',
+ // Diamond kite
+ '<path fill="none" d="M24 39Q27 54 12 50Q2 47 8 40"/><path fill="#ef924b" d="M25 40L10 12L37 3L52 23Z"/><path fill="#fff0bc" d="M25 40L31 18L10 12ZM37 3L31 18L52 23Z"/><path fill="#68b3a1" d="M16 39L25 43L31 39L30 50L25 44L15 49Z"/>',
+ // A little stack of books
+ '<path fill="#e88545" d="M9 34L49 32L48 46L10 49Q2 44 9 34Z"/><path fill="#fff0cc" d="M15 37L48 35L48 43L14 46Z"/><path fill="#65af9e" d="M5 19L44 22Q52 26 44 36L4 32Z"/><path fill="#fff0cc" d="M6 22L38 25L37 32L5 29Z"/><path fill="#f8bf4c" d="M14 10L47 4L50 17L15 23Q7 19 14 10Z"/><path fill="#fff0cc" d="M19 12L47 7L49 14L20 19Z"/><path fill="#bd5b43" d="M13 24L20 25L19 37L15 33L11 36Z"/>',
+ // Brass telescope
+ '<path d="M27 28L13 51M27 28L41 50M27 28L26 46" stroke-width="4"/><path fill="#ec9547" d="M4 27L17 21L21 30L8 36Z"/><path fill="#f9c653" d="M14 19L42 5L50 21L21 32Z"/><path fill="#68b4a7" d="M37 7L44 3L53 21L46 24Z"/><circle fill="#fff1c9" cx="27" cy="29" r="5"/><path fill="#edaa2e" stroke="none" d="M10 1L13 8L20 10L13 12L10 19L8 12L1 10L8 8Z"/>'
+]
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const read=k=>{try{return new Set(JSON.parse(localStorage.getItem('lantern-'+k)||'[]'))}catch{return new Set()}}
 const watched=read('watched'),saved=read('saved')
@@ -38,8 +42,8 @@ function controls(){
  const ages=bands
  if(!ages.includes(age))age=''
  $('ages').innerHTML=['',...ages].map(a=>{
- const art=Object.values(artwork)[bands.indexOf(a)]
- return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art[2]+'</svg>':icon('all'))+esc(a?'Ages '+range(a):'All ages')+'</button>'
+ const art=artwork[bands.indexOf(a)]
+ return '<button data-age="'+esc(a)+'">'+(art?'<svg aria-hidden="true" viewBox="0 0 56 56" stroke="#204947" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">'+art+'</svg>':icon('all'))+esc(a?'Ages '+range(a):'All ages')+'</button>'
  }).join('')
  refreshTopics()
 }
