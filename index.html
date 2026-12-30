@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Lantern • Arabic &amp; Islamic history for children</title>
+<link rel="icon" href="lantern.svg"><link rel="stylesheet" href="style.css">
+<header><div class="wrap bar"><a class="brand" href="./"><img src="lantern.svg" alt="">Little Lantern</a>
+<label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Search all videos" aria-label="Search all videos"></label>
+<button id="saved" aria-pressed="false"><i data-icon="heart"></i>Saved</button><button id="parents"><i data-icon="info"></i>For parents</button></div></header>
+<main class="wrap">
+<section class="hero"><h1>Learn Arabic &amp;<br>Islamic history</h1><p>Hand-picked YouTube videos for Muslim families.</p></section>
+<nav aria-label="Choose a collection" id="ages"></nav>
+<section id="library" aria-label="Videos">
+<div class="toolbar"><div id="topics"></div><button id="music" aria-pressed="false"><i data-icon="mute"></i>No music only<span class="switch"></span></button></div>
+<div class="status"><strong id="count" role="status">Loading videos…</strong><div id="progress"></div></div>
+<div id="grid"></div>
+</section>
+<footer><button id="top">Back to top ↑</button>Videos come from YouTube. Please watch with your children.</footer></main>
+<dialog id="modal" aria-labelledby="heading"><button id="close" aria-label="Close"><i data-icon="close"></i></button><div id="body"></div></dialog>
+<template id="guide"><h2 id="heading">For parents</h2>
+<p>These playlists were put together for families learning Arabic and exploring Islamic history. Ages are a guide. Try a short video together, pause to practise a word or talk about the story.</p>
+<h3>Watching together</h3><p>Preview videos and supervise children. YouTube controls the videos, adverts and recommendations. Links were checked on 30 December 2026. Content and availability can change.</p>
+<h3>Music labels</h3><p>“No music only” shows entries marked “Music: No” in the collection. These may include singing or vocals. Unconfirmed entries are excluded. Please check each video for your family.</p>
+<h3>Privacy and progress</h3><p>YouTube supplies thumbnails and loads its privacy-enhanced player when you choose a video. No account or site analytics. Saved videos and watched ticks stay in this browser. A tick counts across collections containing the same link.</p><button class="outline" id="reset">Reset watched progress</button></template>
+<script src="main.js"></script></html>
