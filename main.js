@@ -77,6 +77,8 @@ function render(){
  }):selected?selected.videos.filter(match):lists
  $('selection').hidden=!global&&!selected
  $('selection').textContent=global?(favourites?'Saved videos':'Search results'):selected?selected.title+' · '+selected.ageBand:''
+ const pageTitle=$('selection').textContent||[tabs[tab].title,topic,age].filter(Boolean).join(' · ')
+ document.title=document.querySelector('meta[name="application-name"]').content+' • '+pageTitle
  const n=list.length,isVideo=global||!!selected
  $('count').textContent=n+(isVideo?' video':' playlist')+(n===1?'':'s')
  $('progress').innerHTML=isVideo?progress(list):''
