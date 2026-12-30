@@ -69,34 +69,6 @@
               ]
             },
             {
-              "youtubeId": "jktPehmOlmo",
-              "url": "https://www.youtube.com/watch?v=jktPehmOlmo",
-              "title": "Creation Of Adam (AS) | Ep 2 | Stories Of The Prophets Series",
-              "channel": "One Islam Productions",
-              "music": "no",
-              "note": "Early prophets: Creation Of Adam (AS) – Ep 2.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "hzoo_llwzBI",
-              "url": "https://www.youtube.com/watch?v=hzoo_llwzBI",
-              "title": "Creation Of Hawwa (AS) | Ep 3 | Stories Of The Prophets Series",
-              "channel": "One Islam Productions",
-              "music": "no",
-              "note": "Early prophets: Creation Of Hawwa (AS) – Ep 3.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "wR7cN4Aj3eQ",
               "url": "https://www.youtube.com/watch?v=wR7cN4Aj3eQ",
               "title": "Prophet Stories Idris (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 02",
@@ -116,19 +88,6 @@
               "channel": "One4kids",
               "music": "unconfirmed",
               "note": "Nuh (AS) and his people.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
-              "youtubeId": "LGCm2IPlIsU",
-              "url": "https://www.youtube.com/watch?v=LGCm2IPlIsU",
-              "title": "The Story of Prophet Nuh (Noah) with Zaky | HD",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "Early prophets: The Story of Prophet Nuh (Noah) with Zaky.",
               "ageBands": [
                 "3-5",
                 "6-8",
@@ -162,6 +121,43 @@
               ]
             },
             {
+              "youtubeId": "xyvrWI7eJFo",
+              "url": "https://www.youtube.com/watch?v=xyvrWI7eJFo",
+              "title": "Storytime - The Story of Adam & Noah (www.1islam.net)",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "A short storytime about Adam and Nuh (AS).",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "jktPehmOlmo",
+              "url": "https://www.youtube.com/watch?v=jktPehmOlmo",
+              "title": "Creation Of Adam (AS) | Ep 2 | Stories Of The Prophets Series",
+              "channel": "One Islam Productions",
+              "music": "no",
+              "note": "Early prophets: Creation Of Adam (AS) – Ep 2.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "hzoo_llwzBI",
+              "url": "https://www.youtube.com/watch?v=hzoo_llwzBI",
+              "title": "Creation Of Hawwa (AS) | Ep 3 | Stories Of The Prophets Series",
+              "channel": "One Islam Productions",
+              "music": "no",
+              "note": "Early prophets: Creation Of Hawwa (AS) – Ep 3.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "RerLVM4pWeE",
               "url": "https://www.youtube.com/watch?v=RerLVM4pWeE",
               "title": "Adam (AS) & Hawwa (AS) On Earth | EP 5 | Stories Of The Prophets Series",
@@ -180,6 +176,17 @@
               "channel": "One Islam Productions",
               "music": "unconfirmed",
               "note": "The later life and passing of Adam (AS).",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "eRMdvy0oWKw",
+              "url": "https://www.youtube.com/watch?v=eRMdvy0oWKw",
+              "title": "Sheeth (AS) & The Invention of Music | EP 8  | Stories Of The Prophets Series",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "Prophet Sheeth (AS), who continued the message after Adam (AS).",
               "ageBands": [
                 "12-14"
               ]
@@ -205,6 +212,17 @@
               "note": "Nuh (AS) and his centuries of calling his people to Allah.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "-O7LWSejY0E",
+              "url": "https://www.youtube.com/watch?v=-O7LWSejY0E",
+              "title": "The Final Call Before Destruction | EP 11 | Stories Of The Prophets Series",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "Nuh’s final call to his people before the flood.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -257,19 +275,6 @@
               ]
             },
             {
-              "youtubeId": "xyvrWI7eJFo",
-              "url": "https://www.youtube.com/watch?v=xyvrWI7eJFo",
-              "title": "Storytime - The Story of Adam & Noah (www.1islam.net)",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "A short storytime about Adam and Nuh (AS).",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
               "youtubeId": "mOYW13Wv82s",
               "url": "https://www.youtube.com/watch?v=mOYW13Wv82s",
               "title": "Ep 1: Why Am I Here? | Noha Omari | Adam vs Iblees",
@@ -302,28 +307,6 @@
               "note": "A short telling of the story of Adam’s sons, Habil and Qabil.",
               "ageBands": [
                 "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "eRMdvy0oWKw",
-              "url": "https://www.youtube.com/watch?v=eRMdvy0oWKw",
-              "title": "Sheeth (AS) & The Invention of Music | EP 8  | Stories Of The Prophets Series",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "Prophet Sheeth (AS), who continued the message after Adam (AS).",
-              "ageBands": [
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "-O7LWSejY0E",
-              "url": "https://www.youtube.com/watch?v=-O7LWSejY0E",
-              "title": "The Final Call Before Destruction | EP 11 | Stories Of The Prophets Series",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "Nuh’s final call to his people before the flood.",
-              "ageBands": [
                 "12-14"
               ]
             },
@@ -365,19 +348,6 @@
           ],
           "description": "Ibrahim, the fire and the idols, Hajar and Zamzam, Ismail and Ishaq, and Yaqub.",
           "videos": [
-            {
-              "youtubeId": "6EXrjclUOEQ",
-              "url": "https://www.youtube.com/watch?v=6EXrjclUOEQ",
-              "title": "NEW - Zaky's 25 Prophets Song",
-              "channel": "One4kids",
-              "music": "no",
-              "note": "A song introducing the 25 prophets named in the Quran.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
             {
               "youtubeId": "U7af2isLy0E",
               "url": "https://www.youtube.com/watch?v=U7af2isLy0E",
@@ -941,25 +911,24 @@
               ]
             },
             {
-              "youtubeId": "stCWYUh9EKE",
-              "url": "https://www.youtube.com/watch?v=stCWYUh9EKE",
-              "title": "Ep. 7: Let Go and Trust God: the Mother of Moses (as) | Upheld by Allah: Women in the Qur'an",
-              "channel": "Yaqeen Institute",
-              "music": "unconfirmed",
-              "note": "The mother of Musa (AS) trusts Allah when she places her baby in the river.",
-              "ageBands": [
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "kYuW-YnZUY8",
               "url": "https://www.youtube.com/watch?v=kYuW-YnZUY8",
               "title": "The 9 Clear Signs Given To Musa (AS) | EP 39 | Stories Of The Prophets Series",
               "channel": "One Islam Productions",
               "music": "unconfirmed",
               "note": "The nine clear signs given to Musa (AS).",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "stCWYUh9EKE",
+              "url": "https://www.youtube.com/watch?v=stCWYUh9EKE",
+              "title": "Ep. 7: Let Go and Trust God: the Mother of Moses (as) | Upheld by Allah: Women in the Qur'an",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "The mother of Musa (AS) trusts Allah when she places her baby in the river.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -1021,7 +990,6 @@
               "music": "unconfirmed",
               "note": "Why the story of Musa (AS) is mentioned so often in the Quran.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1034,7 +1002,6 @@
               "music": "unconfirmed",
               "note": "Musa and Harun (AS) as an example of working together.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1047,7 +1014,6 @@
               "music": "unconfirmed",
               "note": "A lesson from the story of Musa (AS) and Pharaoh.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1113,36 +1079,12 @@
               ]
             },
             {
-              "youtubeId": "N7vp9QfqqJc",
-              "url": "https://www.youtube.com/watch?v=N7vp9QfqqJc",
-              "title": "Prophet stories in English | Prophet Yusuf (As) _ Pat - 2",
-              "channel": "Stories of the Prophets Quran Stories",
-              "music": "unconfirmed",
-              "note": "Prophet Yusuf: Prophet Yusuf (As) _ Pat - 2.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
               "youtubeId": "Tyv8yvFYyGA",
               "url": "https://www.youtube.com/watch?v=Tyv8yvFYyGA",
               "title": "Prophet Stories In English | Prophet Yusuf (AS) & The King's Dream | Part3 | Stories Of The Prophets",
               "channel": "Stories of the Prophets - Quran Stories",
               "music": "unconfirmed",
               "note": "Prophet Yusuf: Prophet Yusuf (AS) & The King's Dream – Part3.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
-              "youtubeId": "CPPKnLT5lIc",
-              "url": "https://www.youtube.com/watch?v=CPPKnLT5lIc",
-              "title": "Prophet Stories  in English | Prophet Yusuf (As) _ Pat - 3",
-              "channel": "Stories of the Prophets Quran Stories",
-              "music": "unconfirmed",
-              "note": "Prophet Yusuf: Prophet Yusuf (As) _ Pat - 3.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -1288,7 +1230,6 @@
               "music": "unconfirmed",
               "note": "Mufti Menk explains lessons from the story of Yusuf (AS).",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1301,7 +1242,6 @@
               "music": "unconfirmed",
               "note": "The confidence of Yusuf (AS) and his trust in Allah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1314,7 +1254,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 1: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1327,7 +1266,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 2: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1340,7 +1278,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 3: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1353,7 +1290,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 4: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1366,7 +1302,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 5: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1379,7 +1314,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 6: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1392,7 +1326,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 7: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1405,7 +1338,6 @@
               "music": "unconfirmed",
               "note": "Surah Yusuf, part 8: grammar, translation and a few lessons from the surah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1568,6 +1500,18 @@
               ]
             },
             {
+              "youtubeId": "oPiBnoV807Y",
+              "url": "https://www.youtube.com/watch?v=oPiBnoV807Y",
+              "title": "Ep 2: Palestine before Jesus (عليه السلام) | Omar Suleiman | Prophet Jesus (PBUH), Life & Mission",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "The background to the time when Isa (AS) was sent.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "tBzF8fYDb6Q",
               "url": "https://www.youtube.com/watch?v=tBzF8fYDb6Q",
               "title": "Ep 3: The Birth of Jesus (عليه السلام) | Omar Suleiman | Prophet Jesus (PBUH), Life & Mission",
@@ -1604,12 +1548,12 @@
               ]
             },
             {
-              "youtubeId": "Z3FzVphy3a0",
-              "url": "https://www.youtube.com/watch?v=Z3FzVphy3a0",
-              "title": "The Story Of Maryam (AS) & The Miraculous Birth Of Isa (AS) | EP 55 | Stories Of The Prophet Series",
-              "channel": "One Islam Productions",
+              "youtubeId": "NgS-KQFQOi4",
+              "url": "https://www.youtube.com/watch?v=NgS-KQFQOi4",
+              "title": "52 - The Story Of Zakariyya (Zechariah) - Illustrious Prophet Of Bani Isra'il (Prophet Series)",
+              "channel": "Islamic Guidance",
               "music": "unconfirmed",
-              "note": "Maryam and the miraculous birth of Isa (AS).",
+              "note": "The story of Prophet Zakariya (AS).",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -1623,20 +1567,6 @@
               "music": "unconfirmed",
               "note": "Mufti Menk tells the story of Zakariya (AS) and Maryam (AS).",
               "ageBands": [
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "NgS-KQFQOi4",
-              "url": "https://www.youtube.com/watch?v=NgS-KQFQOi4",
-              "title": "52 - The Story Of Zakariyya (Zechariah) - Illustrious Prophet Of Bani Isra'il (Prophet Series)",
-              "channel": "Islamic Guidance",
-              "music": "unconfirmed",
-              "note": "The story of Prophet Zakariya (AS).",
-              "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1649,7 +1579,18 @@
               "music": "unconfirmed",
               "note": "The story of Prophet Yahya (AS).",
               "ageBands": [
-                "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Z3FzVphy3a0",
+              "url": "https://www.youtube.com/watch?v=Z3FzVphy3a0",
+              "title": "The Story Of Maryam (AS) & The Miraculous Birth Of Isa (AS) | EP 55 | Stories Of The Prophet Series",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "Maryam and the miraculous birth of Isa (AS).",
+              "ageBands": [
                 "9-11",
                 "12-14"
               ]
@@ -1686,7 +1627,6 @@
               "music": "unconfirmed",
               "note": "The miraculous birth of Isa (AS).",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1699,7 +1639,6 @@
               "music": "unconfirmed",
               "note": "Isa (AS) begins his mission as a prophet.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -1711,19 +1650,6 @@
               "channel": "Islamic Guidance",
               "music": "unconfirmed",
               "note": "The miracles that Allah gave Isa (AS).",
-              "ageBands": [
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "oPiBnoV807Y",
-              "url": "https://www.youtube.com/watch?v=oPiBnoV807Y",
-              "title": "Ep 2: Palestine before Jesus (عليه السلام) | Omar Suleiman | Prophet Jesus (PBUH), Life & Mission",
-              "channel": "FreeQuranEducation",
-              "music": "unconfirmed",
-              "note": "The background to the time when Isa (AS) was sent.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -1737,7 +1663,6 @@
               "music": "unconfirmed",
               "note": "Advice from the teachings of Isa (AS).",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -2050,6 +1975,17 @@
               ]
             },
             {
+              "youtubeId": "KOEX_jM2KZ8",
+              "url": "https://www.youtube.com/watch?v=KOEX_jM2KZ8",
+              "title": "The Judgement Of Sulayman (AS) & The Death Of Dawud (AS) | EP 50 | Stories Of The Prophet Series",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "Sulayman’s wisdom and the passing of Dawud (AS).",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "ZzuYOB8a3O4",
               "url": "https://www.youtube.com/watch?v=ZzuYOB8a3O4",
               "title": "🐜 The Story of Prophet Suleiman and the Ants + Song",
@@ -2181,17 +2117,6 @@
               "note": "Prophet Ayyub (AS) and his patience through illness.",
               "ageBands": [
                 "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "KOEX_jM2KZ8",
-              "url": "https://www.youtube.com/watch?v=KOEX_jM2KZ8",
-              "title": "The Judgement Of Sulayman (AS) & The Death Of Dawud (AS) | EP 50 | Stories Of The Prophet Series",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "Sulayman’s wisdom and the passing of Dawud (AS).",
-              "ageBands": [
                 "12-14"
               ]
             }
@@ -2419,7 +2344,6 @@
               "music": "unconfirmed",
               "note": "Yaqeen's Dr Omar Suleiman on the Prophet's ﷺ early life in Makkah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -2476,6 +2400,18 @@
               ]
             },
             {
+              "youtubeId": "tMl54THThuQ",
+              "url": "https://www.youtube.com/watch?v=tMl54THThuQ",
+              "title": "Makers of Omar & Hana | Sirah Nabawiyyah - The Good News - Episode 12: What Does It Mean? 🤔",
+              "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+              "music": "unconfirmed",
+              "note": "What it means that the Prophet Muhammad ﷺ is described as good news.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "AMLf4LfE_AM",
               "url": "https://www.youtube.com/watch?v=AMLf4LfE_AM",
               "title": "First Revelation | Muhammad  Story Ep 4 || Prophet stories for kids :  iqra cartoon Islamic cartoon",
@@ -2509,6 +2445,18 @@
               "note": "Seerah, Makkah years: Sirah Nabawiyyah - Episode 15 The Secret Da’wah – The Story of Prophet Muhammad ﷺ.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "-obazgHss2U",
+              "url": "https://www.youtube.com/watch?v=-obazgHss2U",
+              "title": "⚡ The Makers of Omar & Hana | 🕋 The Virtuous Men | Sirah Nabawiyyah",
+              "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+              "music": "unconfirmed",
+              "note": "The Virtuous Men, an episode of the Durioo+ Sirah series.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -2571,7 +2519,6 @@
               "music": "unconfirmed",
               "note": "Seerah, Makkah years: Abu Jahl Torturing Against Muslims – Muhammad Story Ep 07.",
               "ageBands": [
-                "6-8",
                 "9-11"
               ]
             },
@@ -2619,7 +2566,6 @@
               "music": "unconfirmed",
               "note": "Seerah, Makkah years: Boycott & Death of Abu Talib & Khadija (r) – Muhammad Story Ep 11.",
               "ageBands": [
-                "6-8",
                 "9-11"
               ]
             },
@@ -2656,8 +2602,7 @@
               "note": "Isra and Mi'raj, the Night Journey and ascension.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -2820,30 +2765,6 @@
                 "9-11",
                 "12-14"
               ]
-            },
-            {
-              "youtubeId": "-obazgHss2U",
-              "url": "https://www.youtube.com/watch?v=-obazgHss2U",
-              "title": "⚡ The Makers of Omar & Hana | 🕋 The Virtuous Men | Sirah Nabawiyyah",
-              "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
-              "music": "unconfirmed",
-              "note": "The Virtuous Men, an episode of the Durioo+ Sirah series.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
-              "youtubeId": "tMl54THThuQ",
-              "url": "https://www.youtube.com/watch?v=tMl54THThuQ",
-              "title": "Makers of Omar & Hana | Sirah Nabawiyyah - The Good News - Episode 12: What Does It Mean? 🤔",
-              "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
-              "music": "unconfirmed",
-              "note": "What it means that the Prophet Muhammad ﷺ is described as good news.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
             }
           ]
         },
@@ -2881,6 +2802,18 @@
               "note": "History: Mufti Menk explains the Hijrah with Omar & Hana.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "5CVPoVw0udw",
+              "url": "https://www.youtube.com/watch?v=5CVPoVw0udw",
+              "title": "Secret meeting & Madina's promise | Muhammad  Story Ep 16 || Prophet stories for kids : iqra cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The secret meeting and the promise made by the people of Madinah.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -2959,18 +2892,6 @@
               "ageBands": [
                 "9-11",
                 "12-14"
-              ]
-            },
-            {
-              "youtubeId": "5CVPoVw0udw",
-              "url": "https://www.youtube.com/watch?v=5CVPoVw0udw",
-              "title": "Secret meeting & Madina's promise | Muhammad  Story Ep 16 || Prophet stories for kids : iqra cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The secret meeting and the promise made by the people of Madinah.",
-              "ageBands": [
-                "6-8",
-                "9-11"
               ]
             },
             {
@@ -3087,7 +3008,6 @@
               "music": "unconfirmed",
               "note": "Mus’ab ibn Umayr (RA) goes to Madinah to teach Islam before the Hijrah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -3112,7 +3032,6 @@
               "music": "unconfirmed",
               "note": "Suraqa ibn Malik tries to capture the Prophet ﷺ during the Hijrah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -3183,7 +3102,6 @@
               "music": "unconfirmed",
               "note": "Why the Islamic calendar, which begins with the Hijrah, matters.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -3203,246 +3121,6 @@
           "description": "Building the community in Madinah, Badr, Uhud, the Trench, Hudaybiyyah, the conquest of Makkah and the farewell.",
           "videos": [
             {
-              "youtubeId": "xmTpqOjSgDA",
-              "url": "https://www.youtube.com/watch?v=xmTpqOjSgDA",
-              "title": "Medina's welcome | Muhammad  Story Ep 19 || Prophet stories for kids :  iqra cartoon Islamic cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Madinah welcomes the Prophet ﷺ.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "OmgoVnWmm50",
-              "url": "https://www.youtube.com/watch?v=OmgoVnWmm50",
-              "title": "Muslims Life in Madina | Muhammad  Story Ep 20 || Prophet stories for kids : iqra cartoon Islamic",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "How the Muslims began life in Madinah.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "CywGBl1T5bs",
-              "url": "https://www.youtube.com/watch?v=CywGBl1T5bs",
-              "title": "Black Muslim Heroes: Bilal ibn Rabah (ra) 1st Athan | Black History Month in Islam | Islamic Cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Bilal (RA), one of the early Muslims, who gave the first call to prayer.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "3Tfnt-DafPM",
-              "url": "https://www.youtube.com/watch?v=3Tfnt-DafPM",
-              "title": "Battle of Badr || Muhammad  Story Ep 23 || Prophet stories for kids : iqra cartoon Islamic cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Battle of Badr.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "BJBjWZRQD98",
-              "url": "https://www.youtube.com/watch?v=BJBjWZRQD98",
-              "title": "Prophet stories for kids : Battle of Uhud  | Muhammad  Story Ep 26 || iqra cartoon Islamic cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Battle of Uhud.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "IL-IJOYg6GE",
-              "url": "https://www.youtube.com/watch?v=IL-IJOYg6GE",
-              "title": "Digging The Trench || Muhammad  Story Ep 30 || Prophet stories for kids : iqra cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Muslims work together to dig the trench.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "HaH548BJIgE",
-              "url": "https://www.youtube.com/watch?v=HaH548BJIgE",
-              "title": "Attack : Battle of Khandaq/Trench | Muhammad  Story Ep 31| Prophet stories for kids : iqra cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Battle of the Trench in Madinah.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "sXIHljfg-bk",
-              "url": "https://www.youtube.com/watch?v=sXIHljfg-bk",
-              "title": "Battle of Trench / Khandaq Victory | Muhammad  Story Ep 32 | Prophet stories for kids : iqra cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Battle of Trench / Khandaq Victory – Muhammad Story Ep 32.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "GRVqrwJAjO0",
-              "url": "https://www.youtube.com/watch?v=GRVqrwJAjO0",
-              "title": "Prophet's son in law became Muslim | Muhammad  Story Ep 35 | Prophet stories for kids | iqra cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Prophet's son in law became Muslim – Muhammad Story Ep 35.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "BoTTAMubR6g",
-              "url": "https://www.youtube.com/watch?v=BoTTAMubR6g",
-              "title": "Hudaibiya Journey: Prophet Stories Muhammad (s) Ep 38 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Hudaibiya Journey: Prophet Stories Muhammad (s) Ep 38.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "CFlf1ap-Sqo",
-              "url": "https://www.youtube.com/watch?v=CFlf1ap-Sqo",
-              "title": "Hudaibiyah Peace Treaty: Prophet Stories Muhammad (s) Ep 39 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Treaty of Hudaybiyyah and why it mattered.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "sYykrE5VjFQ",
-              "url": "https://www.youtube.com/watch?v=sYykrE5VjFQ",
-              "title": "Roman King Heraclius: Prophet Stories Muhammad (s) Ep 42 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Prophet's letter to the Byzantine emperor Heraclius.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "kROkgFp45lM",
-              "url": "https://www.youtube.com/watch?v=kROkgFp45lM",
-              "title": "Ta'if Attack: Prophet Stories Muhammad (s) Ep 49 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Ta'if Attack: Prophet Stories Muhammad (s) Ep 49.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "oTWaFnr6Y8Y",
-              "url": "https://www.youtube.com/watch?v=oTWaFnr6Y8Y",
-              "title": "Makkah Victory: Prophet Stories Muhammad (s) Ep 46 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The return to Makkah and its conquest.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "UyDGZHtRdOM",
-              "url": "https://www.youtube.com/watch?v=UyDGZHtRdOM",
-              "title": "Makkah accepted Islam: Prophet Stories Muhammad (s) Ep 47 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Makkah accepted Islam: Prophet Stories Muhammad (s) Ep 47.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "-Zxz4T7YgM8",
-              "url": "https://www.youtube.com/watch?v=-Zxz4T7YgM8",
-              "title": "Battle of Tabuk: Prophet Stories Muhammad (s) Ep 51 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The expedition to Tabuk.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "TSMid2kdAb0",
-              "url": "https://www.youtube.com/watch?v=TSMid2kdAb0",
-              "title": "Ignored for 50 Days - Ka'b (ra) | After Battle of Tabuk | Sahaba Stories | Islamic Cartoon for Kids",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Ignored for 50 Days - Ka'b (ra) – After Battle of Tabuk.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "cKAjkIkvwqI",
-              "url": "https://www.youtube.com/watch?v=cKAjkIkvwqI",
-              "title": "After Prophet's Last Battle: Prophet Stories Muhammad (s) Ep 52 | Islamic Cartoon | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: After Prophet's Last Battle: Prophet Stories Muhammad (s) Ep 52.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "67fImGQUx-A",
-              "url": "https://www.youtube.com/watch?v=67fImGQUx-A",
-              "title": "Farewell Speech: Prophet Stories Muhammad (s) Ep 54 | Islamic Cartoon Video | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The Farewell Sermon near the end of the Prophet's ﷺ life.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "iGVnSOXG4cI",
-              "url": "https://www.youtube.com/watch?v=iGVnSOXG4cI",
-              "title": "Final Episode: Last Breath | Prophet Stories Muhammad (s) Ep 55 | Islamic Cartoon | Quran Stories",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Seerah, Madinah years: Final Episode: Last Breath.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "SdBSZsXO554",
               "url": "https://www.youtube.com/watch?v=SdBSZsXO554",
               "title": "The Prophet's Life | Omar & Hana English | Islamic Series & Songs For Kids",
@@ -3456,14 +3134,26 @@
               ]
             },
             {
-              "youtubeId": "L3RrSy4HuJk",
-              "url": "https://www.youtube.com/watch?v=L3RrSy4HuJk",
-              "title": "Mawlid Special | 5 Facts About Rasulullah | Omar & Hana Islamic Cartoons for Kids",
-              "channel": "Omar & Hana - Islamic Cartoons for Kids",
+              "youtubeId": "xmTpqOjSgDA",
+              "url": "https://www.youtube.com/watch?v=xmTpqOjSgDA",
+              "title": "Medina's welcome | Muhammad  Story Ep 19 || Prophet stories for kids :  iqra cartoon Islamic cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
               "music": "unconfirmed",
-              "note": "Five quick facts about the Prophet Muhammad ﷺ.",
+              "note": "Madinah welcomes the Prophet ﷺ.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "OmgoVnWmm50",
+              "url": "https://www.youtube.com/watch?v=OmgoVnWmm50",
+              "title": "Muslims Life in Madina | Muhammad  Story Ep 20 || Prophet stories for kids : iqra cartoon Islamic",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "How the Muslims began life in Madinah.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -3478,6 +3168,234 @@
               "ageBands": [
                 "9-11",
                 "12-14"
+              ]
+            },
+            {
+              "youtubeId": "CywGBl1T5bs",
+              "url": "https://www.youtube.com/watch?v=CywGBl1T5bs",
+              "title": "Black Muslim Heroes: Bilal ibn Rabah (ra) 1st Athan | Black History Month in Islam | Islamic Cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Bilal (RA), one of the early Muslims, who gave the first call to prayer.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "3Tfnt-DafPM",
+              "url": "https://www.youtube.com/watch?v=3Tfnt-DafPM",
+              "title": "Battle of Badr || Muhammad  Story Ep 23 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Battle of Badr.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "BJBjWZRQD98",
+              "url": "https://www.youtube.com/watch?v=BJBjWZRQD98",
+              "title": "Prophet stories for kids : Battle of Uhud  | Muhammad  Story Ep 26 || iqra cartoon Islamic cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Battle of Uhud.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "IL-IJOYg6GE",
+              "url": "https://www.youtube.com/watch?v=IL-IJOYg6GE",
+              "title": "Digging The Trench || Muhammad  Story Ep 30 || Prophet stories for kids : iqra cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Muslims work together to dig the trench.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "HaH548BJIgE",
+              "url": "https://www.youtube.com/watch?v=HaH548BJIgE",
+              "title": "Attack : Battle of Khandaq/Trench | Muhammad  Story Ep 31| Prophet stories for kids : iqra cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Battle of the Trench in Madinah.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "sXIHljfg-bk",
+              "url": "https://www.youtube.com/watch?v=sXIHljfg-bk",
+              "title": "Battle of Trench / Khandaq Victory | Muhammad  Story Ep 32 | Prophet stories for kids : iqra cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Battle of Trench / Khandaq Victory – Muhammad Story Ep 32.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "GRVqrwJAjO0",
+              "url": "https://www.youtube.com/watch?v=GRVqrwJAjO0",
+              "title": "Prophet's son in law became Muslim | Muhammad  Story Ep 35 | Prophet stories for kids | iqra cartoon",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Prophet's son in law became Muslim – Muhammad Story Ep 35.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "BoTTAMubR6g",
+              "url": "https://www.youtube.com/watch?v=BoTTAMubR6g",
+              "title": "Hudaibiya Journey: Prophet Stories Muhammad (s) Ep 38 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Hudaibiya Journey: Prophet Stories Muhammad (s) Ep 38.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "CFlf1ap-Sqo",
+              "url": "https://www.youtube.com/watch?v=CFlf1ap-Sqo",
+              "title": "Hudaibiyah Peace Treaty: Prophet Stories Muhammad (s) Ep 39 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Treaty of Hudaybiyyah and why it mattered.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "sYykrE5VjFQ",
+              "url": "https://www.youtube.com/watch?v=sYykrE5VjFQ",
+              "title": "Roman King Heraclius: Prophet Stories Muhammad (s) Ep 42 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Prophet's letter to the Byzantine emperor Heraclius.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "oTWaFnr6Y8Y",
+              "url": "https://www.youtube.com/watch?v=oTWaFnr6Y8Y",
+              "title": "Makkah Victory: Prophet Stories Muhammad (s) Ep 46 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The return to Makkah and its conquest.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "UyDGZHtRdOM",
+              "url": "https://www.youtube.com/watch?v=UyDGZHtRdOM",
+              "title": "Makkah accepted Islam: Prophet Stories Muhammad (s) Ep 47 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Makkah accepted Islam: Prophet Stories Muhammad (s) Ep 47.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "kROkgFp45lM",
+              "url": "https://www.youtube.com/watch?v=kROkgFp45lM",
+              "title": "Ta'if Attack: Prophet Stories Muhammad (s) Ep 49 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Ta'if Attack: Prophet Stories Muhammad (s) Ep 49.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "-Zxz4T7YgM8",
+              "url": "https://www.youtube.com/watch?v=-Zxz4T7YgM8",
+              "title": "Battle of Tabuk: Prophet Stories Muhammad (s) Ep 51 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The expedition to Tabuk.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "TSMid2kdAb0",
+              "url": "https://www.youtube.com/watch?v=TSMid2kdAb0",
+              "title": "Ignored for 50 Days - Ka'b (ra) | After Battle of Tabuk | Sahaba Stories | Islamic Cartoon for Kids",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Ignored for 50 Days - Ka'b (ra) – After Battle of Tabuk.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "cKAjkIkvwqI",
+              "url": "https://www.youtube.com/watch?v=cKAjkIkvwqI",
+              "title": "After Prophet's Last Battle: Prophet Stories Muhammad (s) Ep 52 | Islamic Cartoon | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: After Prophet's Last Battle: Prophet Stories Muhammad (s) Ep 52.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "67fImGQUx-A",
+              "url": "https://www.youtube.com/watch?v=67fImGQUx-A",
+              "title": "Farewell Speech: Prophet Stories Muhammad (s) Ep 54 | Islamic Cartoon Video | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The Farewell Sermon near the end of the Prophet's ﷺ life.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "iGVnSOXG4cI",
+              "url": "https://www.youtube.com/watch?v=iGVnSOXG4cI",
+              "title": "Final Episode: Last Breath | Prophet Stories Muhammad (s) Ep 55 | Islamic Cartoon | Quran Stories",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "Seerah, Madinah years: Final Episode: Last Breath.",
+              "ageBands": [
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "L3RrSy4HuJk",
+              "url": "https://www.youtube.com/watch?v=L3RrSy4HuJk",
+              "title": "Mawlid Special | 5 Facts About Rasulullah | Omar & Hana Islamic Cartoons for Kids",
+              "channel": "Omar & Hana - Islamic Cartoons for Kids",
+              "music": "unconfirmed",
+              "note": "Five quick facts about the Prophet Muhammad ﷺ.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
               ]
             },
             {
@@ -3712,6 +3630,18 @@
               ]
             },
             {
+              "youtubeId": "Iaciiewck4I",
+              "url": "https://www.youtube.com/watch?v=Iaciiewck4I",
+              "title": "Sahaba Stories - Companions Of The Prophet | Salman Al Farisi (RA) | Part 1 | Quran Stories",
+              "channel": "Stories of the Prophets - Quran Stories",
+              "music": "unconfirmed",
+              "note": "The beginning of the story of Salman al-Farisi, the first Persian Muslim.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "6JIIdh5pbmk",
               "url": "https://www.youtube.com/watch?v=6JIIdh5pbmk",
               "title": "Sahaba Stories - Companions Of The Prophet | Salman Al Farisi (RA) | Part 2 | Quran Stories",
@@ -3732,6 +3662,17 @@
               "note": "Sahaba and great women: Hazrat Ammar Ibn Yasir (RA) – Part 1.",
               "ageBands": [
                 "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "0Z0r-FUxcKw",
+              "url": "https://www.youtube.com/watch?v=0Z0r-FUxcKw",
+              "title": "Sahaba Stories - Companions Of The Prophet | Abdullah Ibn Masood (RA) | Part 1 | Quran Stories",
+              "channel": "Stories of the Prophets - Quran Stories",
+              "music": "unconfirmed",
+              "note": "The beginning of the story of Abdullah ibn Mas‘ud, who accepted Islam as a young man.",
+              "ageBands": [
                 "9-11"
               ]
             },
@@ -3815,6 +3756,30 @@
               "channel": "Stories of the Prophets - Quran Stories",
               "music": "unconfirmed",
               "note": "Sahaba and great women: Khadija (RA) Wife Of Prophet – Part 1.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "2hcJn4cil6Y",
+              "url": "https://www.youtube.com/watch?v=2hcJn4cil6Y",
+              "title": "Family Of Prophet Muhammad (SAW) Stories | Khadija (RA) Wife Of Prophet | Part 2 | Quran Stories",
+              "channel": "Stories of the Prophets - Quran Stories",
+              "music": "unconfirmed",
+              "note": "Part 2 of the story of Khadijah (RA), the first person to accept Islam.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "HUeh1Gm9zwc",
+              "url": "https://www.youtube.com/watch?v=HUeh1Gm9zwc",
+              "title": "Family Of Prophet Muhammad (SAW) Stories | Khadija (RA) Wife Of Prophet | Part 3 | Quran Stories",
+              "channel": "Stories of the Prophets - Quran Stories",
+              "music": "unconfirmed",
+              "note": "Part 3, describing the wisdom and business skill of Khadijah (RA).",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -3937,6 +3902,29 @@
               "music": "unconfirmed",
               "note": "Sahaba and great women: Muslim Women & Battle of Yarmouk: Rise of Islam Ep 10.",
               "ageBands": [
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "JUgVi2_zGXk",
+              "url": "https://www.youtube.com/watch?v=JUgVi2_zGXk",
+              "title": "Abu Hurairah (R) - The Love For Kittens, Pets And Animals - Muhammad Abdul Jabbar",
+              "channel": "Islamic Guidance",
+              "music": "unconfirmed",
+              "note": "Abu Hurairah's kindness and love for kittens and other animals.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "ovNfoe8TGxM",
+              "url": "https://www.youtube.com/watch?v=ovNfoe8TGxM",
+              "title": "Stories of Sahaba - Islamic Stories for Kids | The Man on the Roof of the Ka'bah",
+              "channel": "The Little Giantz",
+              "music": "unconfirmed",
+              "note": "A story of one of the Sahaba about overcoming fear and stepping forward.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -3985,8 +3973,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: New Leader & Prophet's Funeral: Rise of Islam Ep 1.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -3997,8 +3984,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: 1st Caliph: Abu Bakr (r): Rise of Islam Ep 2.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4009,8 +3995,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Refusing to Pay Zakat: Rise of Islam Ep 3.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4021,8 +4006,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: False Prophets: Rise of Islam Ep 4.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4033,8 +4017,7 @@
               "music": "unconfirmed",
               "note": "How the Quran was first collected into a book.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4045,8 +4028,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Muslims' First Battles Against Persians: Rise of Islam Ep 6.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4057,8 +4039,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Damascus Under Muslim Rule: Rise of Islam Ep 7.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4069,8 +4050,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: 1st Caliph's Death in Rashidun Caliphate: Rise of Islam Ep 8.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4081,8 +4061,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Caliph Umar's Brave Decision: Rise of Islam Ep 9.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4093,8 +4072,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Muslim Women & Battle of Yarmouk: Rise of Islam Ep 10.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4105,8 +4083,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Fall of Persia? - Rise of Islam Ep 11.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4117,8 +4094,7 @@
               "music": "unconfirmed",
               "note": "Umar (RA) and the peaceful handover of Jerusalem.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4129,8 +4105,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Alexandria Victory, Famine & Amwas Plague: Rise of Islam Ep 13.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4141,8 +4116,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: 1st Welfare & Caliph Umar's Death: Rise of Islam Ep 14.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4153,8 +4127,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Uthman (r) Becomes Caliph: Rise of Islam Ep 15.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4165,8 +4138,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Freedom of Egyptians: Rise of Islam Ep 16.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4177,8 +4149,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: 1st Muslim Navy & Muslim North Africa: Rise of Islam Ep 17.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4189,8 +4160,7 @@
               "music": "unconfirmed",
               "note": "Uthman (RA) and the standard written copies of the Quran.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4201,8 +4171,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Growing Rich - Rashidun Caliphate: Rise of Islam Ep 19.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4213,8 +4182,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Caliph Uthman ibn Affan's Death: Rise of Islam Ep 20.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4225,8 +4193,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: Rumors Ruining the Ummah: Rise of Islam Ep 21.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4237,8 +4204,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: CIVIL WAR - Battle of Camel: Rise of Islam Ep 22.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4249,8 +4215,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: CIVIL WAR - Battle of Siffin: Rise of Islam Ep 23.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4261,8 +4226,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: End of Rashidun Caliphate & New Beginnings: Rise of Islam Ep 24.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4309,8 +4273,7 @@
               "music": "unconfirmed",
               "note": "Rashidun caliphs: The Humble Caliph During the Famine.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4321,8 +4284,7 @@
               "music": "unconfirmed",
               "note": "The Rashidun caliphate in detail; later episodes cover assassination and civil war, so watch those together.",
               "ageBands": [
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             }
           ]
@@ -4482,8 +4444,7 @@
               "note": "A short animation on the history of early Muslim universities.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4495,8 +4456,7 @@
               "note": "A short introduction to the development of scientific methods.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4508,8 +4468,7 @@
               "note": "Golden Age and Muslim science: Chemistry: Muslim Invention.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4521,8 +4480,7 @@
               "note": "History: The camera obscura; make a pinhole camera together afterwards.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4534,8 +4492,7 @@
               "note": "History: Early Muslim attempts at flight.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4547,8 +4504,7 @@
               "note": "Golden Age and Muslim science: 1st Galaxy: Muslim Discovery – IQRACartoon.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4560,8 +4516,7 @@
               "note": "Golden Age and Muslim science: Coffee: Muslim Invention.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4573,8 +4528,7 @@
               "note": "Golden Age and Muslim science: Flush System: Muslim Invention.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4586,8 +4540,7 @@
               "note": "Golden Age and Muslim science: Tar Roads: Muslim Invention.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4599,8 +4552,7 @@
               "note": "Golden Age and Muslim science: Algebra: Muslim Invention.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4664,8 +4616,7 @@
               "note": "Golden Age and Muslim science: Salam Scientist.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -4715,6 +4666,66 @@
               "ageBands": [
                 "9-11",
                 "12-14"
+              ]
+            },
+            {
+              "youtubeId": "h7mwEcqIL8M",
+              "url": "https://www.youtube.com/watch?v=h7mwEcqIL8M",
+              "title": "TOP 5 Amazing Clocks from a Golden Age of Science with 1001 Inventions",
+              "channel": "1001Inventions",
+              "music": "unconfirmed",
+              "note": "Five remarkable clocks from the Islamic Golden Age and how they worked.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Y4omo3GBgoo",
+              "url": "https://www.youtube.com/watch?v=Y4omo3GBgoo",
+              "title": "Hospital: Muslim Invention | Muslim Heroes & Inventors | Islamic Cartoon for Kids: IQRACartoon",
+              "channel": "Muslim Heroes & Inventors",
+              "music": "unconfirmed",
+              "note": "A children's cartoon about the history of hospitals in Muslim civilisation.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "MCW_wp0dgF4",
+              "url": "https://www.youtube.com/watch?v=MCW_wp0dgF4",
+              "title": "Animation of Al-Jazari's Elephant Clock (1001 Inventions)",
+              "channel": "1001Inventions",
+              "music": "unconfirmed",
+              "note": "A short animation showing how Al-Jazari's elephant clock worked.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "RPelA5dJWfM",
+              "url": "https://www.youtube.com/watch?v=RPelA5dJWfM",
+              "title": "Fountain Pen: Muslim Invention | Muslim Heroes & Inventors | Islamic Cartoon for Kids: IQRA Cartoon",
+              "channel": "Muslim Heroes & Inventors",
+              "music": "unconfirmed",
+              "note": "A children's cartoon about the history of the fountain pen.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "U9muF-Ebcqw",
+              "url": "https://www.youtube.com/watch?v=U9muF-Ebcqw",
+              "title": "Prof. Jim Al-Khalili presents - 1001 Inventions: Journeys from Alchemy to Chemistry",
+              "channel": "1001Inventions",
+              "music": "unconfirmed",
+              "note": "Professor Jim Al-Khalili explains the journey from alchemy to chemistry.",
+              "ageBands": [
+                "6-8",
+                "9-11"
               ]
             }
           ]
@@ -4906,7 +4917,6 @@
               "music": "unconfirmed",
               "note": "The Spanish Inquisition after Muslim rule in Spain.",
               "ageBands": [
-                "9-11",
                 "12-14"
               ]
             },
@@ -5066,6 +5076,54 @@
           "description": "Salahuddin, the Ottomans and Constantinople, the Mughals, Mali and Timbuktu, and how Islam spread to later lands.",
           "videos": [
             {
+              "youtubeId": "wHh-OGQCRdM",
+              "url": "https://www.youtube.com/watch?v=wHh-OGQCRdM",
+              "title": "The 5th Rightly-Guided Caliph, Umar Ibn Abdulaziz",
+              "channel": "Akhlaaq & 'Izza",
+              "music": "unconfirmed",
+              "note": "Umar ibn Abd al-Aziz, the Umayyad caliph remembered for justice.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "qLxF11Bdh34",
+              "url": "https://www.youtube.com/watch?v=qLxF11Bdh34",
+              "title": "How The Turks Became Muslim",
+              "channel": "Al Muqaddimah",
+              "music": "yes",
+              "note": "How the Turks became Muslim.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Ojnk5fN0jSs",
+              "url": "https://www.youtube.com/watch?v=Ojnk5fN0jSs",
+              "title": "The Battle That Broke the Byzantine Empire | The Battle of Manzikert 1071 | Ramadan Series",
+              "channel": "Yasir Qadhi",
+              "music": "yes",
+              "note": "The Battle of Manzikert, which changed the history of Anatolia.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "HZdIARZkpFc",
+              "url": "https://www.youtube.com/watch?v=HZdIARZkpFc",
+              "title": "The Rise of Salah ud-Din Ayyubi, Liberator of Jerusalem | Ayyubid Sultanate 01 | 1137 CE - 1174 CE",
+              "channel": "Al Muqaddimah",
+              "music": "yes",
+              "note": "The rise of Salah ud-Din and the liberation of Jerusalem.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "CojhRvEQrcA",
               "url": "https://www.youtube.com/watch?v=CojhRvEQrcA",
               "title": "Salah ud-Din vs the Crusaders: The Battle for Jerusalem",
@@ -5078,72 +5136,35 @@
               ]
             },
             {
-              "youtubeId": "m15x_-iWW0c",
-              "url": "https://www.youtube.com/watch?v=m15x_-iWW0c",
-              "title": "Sultan Al-Fateh | Islamic Series & Songs For Kids | Omar & Hana English",
-              "channel": "Omar & Hana - Islamic Cartoons for Kids",
-              "music": "unconfirmed",
-              "note": "Later Islamic history: Sultan Al-Fateh.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "BnOS90_cwQA",
-              "url": "https://www.youtube.com/watch?v=BnOS90_cwQA",
-              "title": "The rise of the Ottoman Empire - Mostafa Minawi",
-              "channel": "TED-Ed",
-              "music": "unconfirmed",
-              "note": "How the Ottoman Empire began and grew.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "kZuLV3E7fZg",
-              "url": "https://www.youtube.com/watch?v=kZuLV3E7fZg",
-              "title": "The Fall of Constantinople | Al Muqaddimah Shorts",
+              "youtubeId": "Kc6mp_QzVH0",
+              "url": "https://www.youtube.com/watch?v=Kc6mp_QzVH0",
+              "title": "The Third Crusade from the Islamic Perspective | Ayyubid Sultanate 03 | 1187 CE - 1193 CE",
               "channel": "Al Muqaddimah",
               "music": "yes",
-              "note": "Later Islamic history: The Fall of Constantinople – Al Muqaddimah Shorts.",
+              "note": "The Third Crusade from a Muslim perspective.",
               "ageBands": [
-                "9-11",
                 "12-14"
               ]
             },
             {
-              "youtubeId": "vRyoEoyXCEU",
-              "url": "https://www.youtube.com/watch?v=vRyoEoyXCEU",
-              "title": "What caused the fall of one of the most influential empires in history? - Mostafa Minawi",
-              "channel": "TED-Ed",
-              "music": "unconfirmed",
-              "note": "The causes of the Ottoman Empire's decline and end.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "uO8dCaD4WSk",
-              "url": "https://www.youtube.com/watch?v=uO8dCaD4WSk",
-              "title": "The History of the Mughal Empire | 1526CE - 1857CE | Al Muqaddimah",
+              "youtubeId": "hIB-KnwUiOk",
+              "url": "https://www.youtube.com/watch?v=hIB-KnwUiOk",
+              "title": "How the Mongols Became Muslim",
               "channel": "Al Muqaddimah",
               "music": "yes",
-              "note": "Later Islamic history: The History of the Mughal Empire – 1526CE - 1857CE.",
+              "note": "Later Islamic history: How the Mongols Became Muslim.",
               "ageBands": [
                 "9-11",
                 "12-14"
               ]
             },
             {
-              "youtubeId": "tci7TiBTHvg",
-              "url": "https://www.youtube.com/watch?v=tci7TiBTHvg",
-              "title": "Akbar, the Greatest Mughal | 1556CE - 1605CE | Al Muqaddimah",
+              "youtubeId": "1eEeKZ6W5do",
+              "url": "https://www.youtube.com/watch?v=1eEeKZ6W5do",
+              "title": "How India Became Muslim",
               "channel": "Al Muqaddimah",
               "music": "yes",
-              "note": "Later Islamic history: Akbar, the Greatest Mughal – 1556CE - 1605CE.",
+              "note": "Later Islamic history: How India Became Muslim.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -5174,106 +5195,36 @@
               ]
             },
             {
-              "youtubeId": "hIB-KnwUiOk",
-              "url": "https://www.youtube.com/watch?v=hIB-KnwUiOk",
-              "title": "How the Mongols Became Muslim",
-              "channel": "Al Muqaddimah",
-              "music": "yes",
-              "note": "Later Islamic history: How the Mongols Became Muslim.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "1eEeKZ6W5do",
-              "url": "https://www.youtube.com/watch?v=1eEeKZ6W5do",
-              "title": "How India Became Muslim",
-              "channel": "Al Muqaddimah",
-              "music": "yes",
-              "note": "Later Islamic history: How India Became Muslim.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "wHh-OGQCRdM",
-              "url": "https://www.youtube.com/watch?v=wHh-OGQCRdM",
-              "title": "The 5th Rightly-Guided Caliph, Umar Ibn Abdulaziz",
-              "channel": "Akhlaaq & 'Izza",
+              "youtubeId": "BnOS90_cwQA",
+              "url": "https://www.youtube.com/watch?v=BnOS90_cwQA",
+              "title": "The rise of the Ottoman Empire - Mostafa Minawi",
+              "channel": "TED-Ed",
               "music": "unconfirmed",
-              "note": "Umar ibn Abd al-Aziz, the Umayyad caliph remembered for justice.",
+              "note": "How the Ottoman Empire began and grew.",
               "ageBands": [
                 "9-11",
                 "12-14"
               ]
             },
             {
-              "youtubeId": "HZdIARZkpFc",
-              "url": "https://www.youtube.com/watch?v=HZdIARZkpFc",
-              "title": "The Rise of Salah ud-Din Ayyubi, Liberator of Jerusalem | Ayyubid Sultanate 01 | 1137 CE - 1174 CE",
-              "channel": "Al Muqaddimah",
-              "music": "yes",
-              "note": "The rise of Salah ud-Din and the liberation of Jerusalem.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "Kc6mp_QzVH0",
-              "url": "https://www.youtube.com/watch?v=Kc6mp_QzVH0",
-              "title": "The Third Crusade from the Islamic Perspective | Ayyubid Sultanate 03 | 1187 CE - 1193 CE",
-              "channel": "Al Muqaddimah",
-              "music": "yes",
-              "note": "The Third Crusade from a Muslim perspective.",
-              "ageBands": [
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "qLxF11Bdh34",
-              "url": "https://www.youtube.com/watch?v=qLxF11Bdh34",
-              "title": "How The Turks Became Muslim",
-              "channel": "Al Muqaddimah",
-              "music": "yes",
-              "note": "How the Turks became Muslim.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "Ojnk5fN0jSs",
-              "url": "https://www.youtube.com/watch?v=Ojnk5fN0jSs",
-              "title": "The Battle That Broke the Byzantine Empire | The Battle of Manzikert 1071 | Ramadan Series",
-              "channel": "Yasir Qadhi",
-              "music": "yes",
-              "note": "The Battle of Manzikert, which changed the history of Anatolia.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
-              "youtubeId": "UN-II_jBzzo",
-              "url": "https://www.youtube.com/watch?v=UN-II_jBzzo",
-              "title": "Venice and the Ottoman Empire: Crash Course World History #19",
-              "channel": "CrashCourse",
+              "youtubeId": "m15x_-iWW0c",
+              "url": "https://www.youtube.com/watch?v=m15x_-iWW0c",
+              "title": "Sultan Al-Fateh | Islamic Series & Songs For Kids | Omar & Hana English",
+              "channel": "Omar & Hana - Islamic Cartoons for Kids",
               "music": "unconfirmed",
-              "note": "An overview of the Ottoman Empire and Venice.",
+              "note": "Later Islamic history: Sultan Al-Fateh.",
               "ageBands": [
-                "12-14"
+                "6-8",
+                "9-11"
               ]
             },
             {
-              "youtubeId": "GxhrZvUzRQU",
-              "url": "https://www.youtube.com/watch?v=GxhrZvUzRQU",
-              "title": "Why Were The Ottomans TERRIFIED of This Muslim EMPIRE (forgotten history)",
-              "channel": "Akhlaaq & 'Izza",
-              "music": "unconfirmed",
-              "note": "The rise of the Saadi dynasty in Morocco and its dealings with the Ottomans.",
+              "youtubeId": "kZuLV3E7fZg",
+              "url": "https://www.youtube.com/watch?v=kZuLV3E7fZg",
+              "title": "The Fall of Constantinople | Al Muqaddimah Shorts",
+              "channel": "Al Muqaddimah",
+              "music": "yes",
+              "note": "Later Islamic history: The Fall of Constantinople – Al Muqaddimah Shorts.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -5304,13 +5255,14 @@
               ]
             },
             {
-              "youtubeId": "6HJNZ7Rrc0o",
-              "url": "https://www.youtube.com/watch?v=6HJNZ7Rrc0o",
-              "title": "STORY OF THE COLLAPSE OF THE OTTOMANS 99 YEARS AGO",
-              "channel": "One Islam Productions",
-              "music": "no",
-              "note": "The collapse of the Ottoman Empire.",
+              "youtubeId": "GxhrZvUzRQU",
+              "url": "https://www.youtube.com/watch?v=GxhrZvUzRQU",
+              "title": "Why Were The Ottomans TERRIFIED of This Muslim EMPIRE (forgotten history)",
+              "channel": "Akhlaaq & 'Izza",
+              "music": "unconfirmed",
+              "note": "The rise of the Saadi dynasty in Morocco and its dealings with the Ottomans.",
               "ageBands": [
+                "9-11",
                 "12-14"
               ]
             },
@@ -5327,12 +5279,36 @@
               ]
             },
             {
+              "youtubeId": "uO8dCaD4WSk",
+              "url": "https://www.youtube.com/watch?v=uO8dCaD4WSk",
+              "title": "The History of the Mughal Empire | 1526CE - 1857CE | Al Muqaddimah",
+              "channel": "Al Muqaddimah",
+              "music": "yes",
+              "note": "Later Islamic history: The History of the Mughal Empire – 1526CE - 1857CE.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "-U_UDMzu4_k",
               "url": "https://www.youtube.com/watch?v=-U_UDMzu4_k",
               "title": "Humayun and the Suri Empire | 1530CE - 1556CE | Al Muqaddimah",
               "channel": "Al Muqaddimah",
               "music": "yes",
               "note": "Humayun and the Suri Empire.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "tci7TiBTHvg",
+              "url": "https://www.youtube.com/watch?v=tci7TiBTHvg",
+              "title": "Akbar, the Greatest Mughal | 1556CE - 1605CE | Al Muqaddimah",
+              "channel": "Al Muqaddimah",
+              "music": "yes",
+              "note": "Later Islamic history: Akbar, the Greatest Mughal – 1556CE - 1605CE.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -5370,6 +5346,40 @@
               "note": "How Islam reached Indonesia and Malaysia.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "UN-II_jBzzo",
+              "url": "https://www.youtube.com/watch?v=UN-II_jBzzo",
+              "title": "Venice and the Ottoman Empire: Crash Course World History #19",
+              "channel": "CrashCourse",
+              "music": "unconfirmed",
+              "note": "An overview of the Ottoman Empire and Venice.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "vRyoEoyXCEU",
+              "url": "https://www.youtube.com/watch?v=vRyoEoyXCEU",
+              "title": "What caused the fall of one of the most influential empires in history? - Mostafa Minawi",
+              "channel": "TED-Ed",
+              "music": "unconfirmed",
+              "note": "The causes of the Ottoman Empire's decline and end.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "6HJNZ7Rrc0o",
+              "url": "https://www.youtube.com/watch?v=6HJNZ7Rrc0o",
+              "title": "STORY OF THE COLLAPSE OF THE OTTOMANS 99 YEARS AGO",
+              "channel": "One Islam Productions",
+              "music": "no",
+              "note": "The collapse of the Ottoman Empire.",
+              "ageBands": [
                 "12-14"
               ]
             }
@@ -5827,7 +5837,6 @@
               "music": "unconfirmed",
               "note": "Good manners: The Ungrateful Men - Leper, Bald, and Blind Man – Hadith Stories.",
               "ageBands": [
-                "3-5",
                 "6-8",
                 "9-11"
               ]
@@ -6132,12 +6141,12 @@
               ]
             },
             {
-              "youtubeId": "gfta93ZdFPs",
-              "url": "https://www.youtube.com/watch?v=gfta93ZdFPs",
-              "title": "What is Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 22",
+              "youtubeId": "SSAfMv0NZ0I",
+              "url": "https://www.youtube.com/watch?v=SSAfMv0NZ0I",
+              "title": "How Prophet Celebrated Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 21",
               "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
               "music": "unconfirmed",
-              "note": "Ramadan and Eid: What is Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 22.",
+              "note": "Ramadan and Eid: How Prophet Celebrated Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 21.",
               "ageBands": [
                 "3-5",
                 "6-8",
@@ -6145,12 +6154,12 @@
               ]
             },
             {
-              "youtubeId": "SSAfMv0NZ0I",
-              "url": "https://www.youtube.com/watch?v=SSAfMv0NZ0I",
-              "title": "How Prophet Celebrated Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 21",
+              "youtubeId": "gfta93ZdFPs",
+              "url": "https://www.youtube.com/watch?v=gfta93ZdFPs",
+              "title": "What is Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 22",
               "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
               "music": "unconfirmed",
-              "note": "Ramadan and Eid: How Prophet Celebrated Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 21.",
+              "note": "Ramadan and Eid: What is Eid : Ramadan Lesson Islamic Cartoon for Kids Ep # 22.",
               "ageBands": [
                 "3-5",
                 "6-8",
@@ -6276,19 +6285,6 @@
           "description": "The Kaaba, Zamzam, Makkah, and the steps and meaning of Hajj.",
           "videos": [
             {
-              "youtubeId": "EuPHP9rHYTg",
-              "url": "https://www.youtube.com/watch?v=EuPHP9rHYTg",
-              "title": "Ibrahim & Ismail (as) build the Kaaba in Makkah | Storytime with Zaky | HD",
-              "channel": "One4kids",
-              "music": "unconfirmed",
-              "note": "Ibrahim and Ismail (AS) build the Kaaba together.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
               "youtubeId": "MlqbMKZlM2U",
               "url": "https://www.youtube.com/watch?v=MlqbMKZlM2U",
               "title": "The Story of Zamzam with Zaky",
@@ -6315,6 +6311,19 @@
               ]
             },
             {
+              "youtubeId": "EuPHP9rHYTg",
+              "url": "https://www.youtube.com/watch?v=EuPHP9rHYTg",
+              "title": "Ibrahim & Ismail (as) build the Kaaba in Makkah | Storytime with Zaky | HD",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Ibrahim and Ismail (AS) build the Kaaba together.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "SgSzc11XVjs",
               "url": "https://www.youtube.com/watch?v=SgSzc11XVjs",
               "title": "Maryam & Fatima Teach Us About The Ka'ba With Zaky",
@@ -6323,6 +6332,18 @@
               "note": "Hajj and the Kaaba: Maryam & Fatima Teach Us About The Ka'ba With Zaky.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "lom1-0iDPqA",
+              "url": "https://www.youtube.com/watch?v=lom1-0iDPqA",
+              "title": "The Kaaba - Mecca, Saudi Arabia",
+              "channel": "One Islam Productions",
+              "music": "unconfirmed",
+              "note": "A short visit to the Kaaba in Makkah.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -6497,32 +6518,6 @@
               ]
             },
             {
-              "youtubeId": "8XkfqSkrHdM",
-              "url": "https://www.youtube.com/watch?v=8XkfqSkrHdM",
-              "title": "Al-Aqsa Mosque in Palestine | 3 Wonderful Mosques | New Omar & Hana English",
-              "channel": "Omar & Hana - Islamic Cartoons for Kids",
-              "music": "unconfirmed",
-              "note": "A tour of Masjid al-Haram, the Prophet's Mosque and Al-Aqsa.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
-              "youtubeId": "fbCnW3veciQ",
-              "url": "https://www.youtube.com/watch?v=fbCnW3veciQ",
-              "title": "Haa is for Hajj with Nasheed - Learn Arabic with Zaky | HD",
-              "channel": "One4kids",
-              "music": "unconfirmed",
-              "note": "Learn the letter Haa and the word Hajj with Zaky.",
-              "ageBands": [
-                "3-5",
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
               "youtubeId": "nCEa7IEQ_3Q",
               "url": "https://www.youtube.com/watch?v=nCEa7IEQ_3Q",
               "title": "Episode 4: When Mecca Was Established | A Voice in the Desert",
@@ -6532,18 +6527,6 @@
               "ageBands": [
                 "9-11",
                 "12-14"
-              ]
-            },
-            {
-              "youtubeId": "lom1-0iDPqA",
-              "url": "https://www.youtube.com/watch?v=lom1-0iDPqA",
-              "title": "The Kaaba - Mecca, Saudi Arabia",
-              "channel": "One Islam Productions",
-              "music": "unconfirmed",
-              "note": "A short visit to the Kaaba in Makkah.",
-              "ageBands": [
-                "6-8",
-                "9-11"
               ]
             },
             {
@@ -6567,7 +6550,6 @@
               "music": "unconfirmed",
               "note": "An animated introduction to the story behind Hajj.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -6695,6 +6677,18 @@
               ]
             },
             {
+              "youtubeId": "2EDI8RCNWjo",
+              "url": "https://www.youtube.com/watch?v=2EDI8RCNWjo",
+              "title": "Prophet Stories YUSUF (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 12",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "The longer story of Yusuf (AS); split it into two sittings if needed.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "CLuGMjcu_fI",
               "url": "https://www.youtube.com/watch?v=CLuGMjcu_fI",
               "title": "The People of the Garden | Islamic Stories | Stories from the Quran | Islamic Cartoon",
@@ -6749,18 +6743,6 @@
               "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
               "music": "unconfirmed",
               "note": "Quran stories and surahs: Power King Suleiman & the Ants.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
-            },
-            {
-              "youtubeId": "H3hdGN9flGA",
-              "url": "https://www.youtube.com/watch?v=H3hdGN9flGA",
-              "title": "The Ungrateful Men - Leper, Bald, and Blind Man | Islamic Stories | Hadith Stories | Islamic Cartoon",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "Quran stories and surahs: The Ungrateful Men - Leper, Bald, and Blind Man – Hadith Stories.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -6972,18 +6954,6 @@
                 "6-8",
                 "9-11"
               ]
-            },
-            {
-              "youtubeId": "2EDI8RCNWjo",
-              "url": "https://www.youtube.com/watch?v=2EDI8RCNWjo",
-              "title": "Prophet Stories YUSUF (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 12",
-              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
-              "music": "unconfirmed",
-              "note": "The longer story of Yusuf (AS); split it into two sittings if needed.",
-              "ageBands": [
-                "6-8",
-                "9-11"
-              ]
             }
           ]
         },
@@ -7021,6 +6991,17 @@
               ]
             },
             {
+              "youtubeId": "579SnxvDv58",
+              "url": "https://www.youtube.com/watch?v=579SnxvDv58",
+              "title": "What's the best way to read Qur'an? | Live Reminder",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Advice on balancing Quran recitation and understanding.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "LXxrn6b58CA",
               "url": "https://www.youtube.com/watch?v=LXxrn6b58CA",
               "title": "How was the Quran Organized? New Course: Heavenly Order",
@@ -7038,6 +7019,17 @@
               "channel": "OnePath Network",
               "music": "unconfirmed",
               "note": "How the Quran has been preserved since it was revealed.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "BPHX2hn3OAQ",
+              "url": "https://www.youtube.com/watch?v=BPHX2hn3OAQ",
+              "title": "Ep. 27: Why The Qur'an Can't Be Imitated. | Sh. Mohammad Elshinawy",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Explains the Quran as a linguistic miracle.",
               "ageBands": [
                 "12-14"
               ]
@@ -7101,6 +7093,17 @@
               ]
             },
             {
+              "youtubeId": "7TISQdmwhsc",
+              "url": "https://www.youtube.com/watch?v=7TISQdmwhsc",
+              "title": "Surah Al-Alaq - Day 21 - Ramadan with the Quran",
+              "channel": "Nouman Ali Khan - Official - Bayyinah",
+              "music": "unconfirmed",
+              "note": "An introduction to Surah Al-Alaq.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "K7Hx8bDZCU0",
               "url": "https://www.youtube.com/watch?v=K7Hx8bDZCU0",
               "title": "GET TO KNOW: Ep. 24 - Surah Al-Kawthar - Nouman Ali Khan - Quran Weekly",
@@ -7155,6 +7158,39 @@
               "channel": "Nouman Ali Khan - Official - Bayyinah",
               "music": "unconfirmed",
               "note": "Lessons from Surah Al-Mulk about provision and trusting Allah.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "QEtVyA8lIWI",
+              "url": "https://www.youtube.com/watch?v=QEtVyA8lIWI",
+              "title": "Surah At-Tin - Day 20 - Ramadan with the Quran",
+              "channel": "Nouman Ali Khan - Official - Bayyinah",
+              "music": "unconfirmed",
+              "note": "Nouman Ali Khan explains verses 4 to 6 of Surah At-Tin.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "wk0qAXWCySw",
+              "url": "https://www.youtube.com/watch?v=wk0qAXWCySw",
+              "title": "Surah Al-Bayyinah - Day 23 - Ramadan with the Quran",
+              "channel": "Nouman Ali Khan - Official - Bayyinah",
+              "music": "unconfirmed",
+              "note": "An explanation of the opening verses of Surah Al-Bayyinah.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "0wwKC2wpYrM",
+              "url": "https://www.youtube.com/watch?v=0wwKC2wpYrM",
+              "title": "Distractions | Nouman Ali Khan | Lesson from Surah Takathur",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Lessons about gratitude and distraction from Surah At-Takathur.",
               "ageBands": [
                 "12-14"
               ]
@@ -7229,6 +7265,50 @@
               ]
             },
             {
+              "youtubeId": "hSy948ikedI",
+              "url": "https://www.youtube.com/watch?v=hSy948ikedI",
+              "title": "The Meaning of La ilaha illa Allah | Ep. 3 | Deeper into Dhikr with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Explains the meaning of La ilaha illa Allah.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "xYmPWlEEGhQ",
+              "url": "https://www.youtube.com/watch?v=xYmPWlEEGhQ",
+              "title": "Allahu Akbar Meaning | Ep. 4 | Deeper into Dhikr with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Explains the meaning of Allahu Akbar.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "or_jgh-8XdU",
+              "url": "https://www.youtube.com/watch?v=or_jgh-8XdU",
+              "title": "Shirk | Nouman Ali Khan | Quran Gems | Kinetic Typography",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Explains shirk and why associating partners with Allah is wrong.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "qcHDqcuNyHU",
+              "url": "https://www.youtube.com/watch?v=qcHDqcuNyHU",
+              "title": "What Are the Branches of Faith in Islamic Belief? - Shaykh Faraz Rabbani",
+              "channel": "SeekersGuidance",
+              "music": "unconfirmed",
+              "note": "An answer explaining the branches of faith in Islam.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "DKMW5YcjsDs",
               "url": "https://www.youtube.com/watch?v=DKMW5YcjsDs",
               "title": "How Merciful is Allah to Me? | Allah’s Names | Dr. Omar Suleiman | Ep. 1",
@@ -7264,6 +7344,17 @@
               ]
             },
             {
+              "youtubeId": "tMcmq1YAhD4",
+              "url": "https://www.youtube.com/watch?v=tMcmq1YAhD4",
+              "title": "Episode 19: Have You Ever Seen an Angel in Human Form? | Angels in Your Presence with Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "A short episode on angels appearing in human form.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "m1RqRgFBrxI",
               "url": "https://www.youtube.com/watch?v=m1RqRgFBrxI",
               "title": "Ep. 13: The Hadith of Jibreel (as) | Angels in Their Presence | Season 2 | Dr. Omar Suleiman",
@@ -7292,6 +7383,17 @@
               "channel": "Yaqeen Institute",
               "music": "no",
               "note": "The first episode of a series on qadar, Allah’s decree.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "5hDUB6yFwBQ",
+              "url": "https://www.youtube.com/watch?v=5hDUB6yFwBQ",
+              "title": "Why Did Allah Choose This Time for Me? | Why Me? EP. 2 | Dr. Omar Suleiman's Ramadan Series on Qadar",
+              "channel": "Yaqeen Institute",
+              "music": "no",
+              "note": "Part of a series reflecting on qadar and the time in which we live.",
               "ageBands": [
                 "12-14"
               ]
@@ -7343,6 +7445,17 @@
               ]
             },
             {
+              "youtubeId": "5X1hBFf3cfk",
+              "url": "https://www.youtube.com/watch?v=5X1hBFf3cfk",
+              "title": "Prayer - The Difference Between Salah and Dua - Mufti Menk",
+              "channel": "Mufti Menk",
+              "music": "unconfirmed",
+              "note": "Mufti Menk explains the difference between salah and dua.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "iV_nZJMLhmo",
               "url": "https://www.youtube.com/watch?v=iV_nZJMLhmo",
               "title": "Wudu, the Washing Ritual | Religious Studies - My Life, My Religion: Islam",
@@ -7351,6 +7464,17 @@
               "note": "A short demonstration and explanation of wudu.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "akS6IccgfKI",
+              "url": "https://www.youtube.com/watch?v=akS6IccgfKI",
+              "title": "The Art of Wudu | Ep. 1 | Secrets of Salah, a Dhul Hijjah series with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "The deeper meaning of wudu before prayer.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -7437,6 +7561,17 @@
               ]
             },
             {
+              "youtubeId": "d9jLEHBrSpQ",
+              "url": "https://www.youtube.com/watch?v=d9jLEHBrSpQ",
+              "title": "What Should You Say to Start Salah? | Ep. 3 | Secrets of Salah | Dhul Hijjah with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Looks at the words used to begin the prayer.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "s61qEFfCvKE",
               "url": "https://www.youtube.com/watch?v=s61qEFfCvKE",
               "title": "Encyclopedia of Salah - EP 09: Ruku",
@@ -7449,6 +7584,17 @@
               ]
             },
             {
+              "youtubeId": "CXCLfOin2QM",
+              "url": "https://www.youtube.com/watch?v=CXCLfOin2QM",
+              "title": "Encyclopedia of Salah - EP 10: I'tidal",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Explains i‘tidal, standing upright after bowing in salah.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "dtxmeTl3KOk",
               "url": "https://www.youtube.com/watch?v=dtxmeTl3KOk",
               "title": "Encyclopedia of Salah - EP 11: Sujud",
@@ -7457,6 +7603,28 @@
               "note": "How to perform sujud, the prostration in prayer.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "N0bTuc97cm8",
+              "url": "https://www.youtube.com/watch?v=N0bTuc97cm8",
+              "title": "The People of Sujood | Ep. 7 | Secrets of Salah | Dhul Hijjah with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "A reflection on sujood, prostration in prayer.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "PTBRSZWnIAk",
+              "url": "https://www.youtube.com/watch?v=PTBRSZWnIAk",
+              "title": "Why You Say the Tashahhud | Ep. 8 | Secrets of Salah | Dhul Hijjah with Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Explains why Muslims recite the tashahhud during prayer.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -7483,12 +7651,12 @@
               ]
             },
             {
-              "youtubeId": "akS6IccgfKI",
-              "url": "https://www.youtube.com/watch?v=akS6IccgfKI",
-              "title": "The Art of Wudu | Ep. 1 | Secrets of Salah, a Dhul Hijjah series with Dr. Omar Suleiman",
-              "channel": "Yaqeen Institute",
+              "youtubeId": "CKSXvQ7EPp0",
+              "url": "https://www.youtube.com/watch?v=CKSXvQ7EPp0",
+              "title": "When Should Sujud Al Sahw Be Performed, and How Is It Done? - Shaykh Abdul-Rahim Reasat",
+              "channel": "SeekersGuidance",
               "music": "unconfirmed",
-              "note": "The deeper meaning of wudu before prayer.",
+              "note": "When and how to perform the prostration for forgetfulness, sujud al-sahw.",
               "ageBands": [
                 "12-14"
               ]
@@ -7540,6 +7708,17 @@
               ]
             },
             {
+              "youtubeId": "SFO7-fwuA3A",
+              "url": "https://www.youtube.com/watch?v=SFO7-fwuA3A",
+              "title": "Episode 26: Friends of Faith | The Faith Revival",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "How good friends and surroundings help strengthen faith.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "xNa294tu9dg",
               "url": "https://www.youtube.com/watch?v=xNa294tu9dg",
               "title": "The Problem of Social Media - Nouman Ali Khan",
@@ -7584,6 +7763,18 @@
               ]
             },
             {
+              "youtubeId": "sPOtOfba1x8",
+              "url": "https://www.youtube.com/watch?v=sPOtOfba1x8",
+              "title": "Children's Series | What Happens When You Tell a Lie - Mufti Menk",
+              "channel": "Mufti Menk",
+              "music": "unconfirmed",
+              "note": "Mufti Menk explains what happens when we lie.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "p9Vh9H1FjGg",
               "url": "https://www.youtube.com/watch?v=p9Vh9H1FjGg",
               "title": "Be Kind to Your Parents - Mufti Menk",
@@ -7592,6 +7783,28 @@
               "note": "How to be kind to your parents.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "xm1sKiI9N_E",
+              "url": "https://www.youtube.com/watch?v=xm1sKiI9N_E",
+              "title": "Ep: 29: And treat your parents with excellence | Guidebook to God by Sh. Yahya Ibrahim",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "What Islam teaches about loving and respecting parents.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "FJZlN-mS4vM",
+              "url": "https://www.youtube.com/watch?v=FJZlN-mS4vM",
+              "title": "Ep. 23: Parents Just Don't Understand | Road to Return",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "A short reminder for young people about treating parents with kindness.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -7652,6 +7865,17 @@
                 "9-11",
                 "12-14"
               ]
+            },
+            {
+              "youtubeId": "yypIsa-5eJs",
+              "url": "https://www.youtube.com/watch?v=yypIsa-5eJs",
+              "title": "The Most Dangerous Kind of Muslim Debate | Snapshots with Imam Tom Facchine",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "How Muslims can disagree without damaging their relationships.",
+              "ageBands": [
+                "12-14"
+              ]
             }
           ]
         },
@@ -7674,6 +7898,17 @@
               "note": "Why Muslims fast during Ramadan.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "6rsRGZ28M9A",
+              "url": "https://www.youtube.com/watch?v=6rsRGZ28M9A",
+              "title": "What is the Purpose of Fasting? | Convert Resources | Ramadan Reflections | Sh. Abdullah Oduro",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "A short explanation of the purpose of fasting.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -7711,6 +7946,17 @@
               ]
             },
             {
+              "youtubeId": "BbdCEwKf8Aw",
+              "url": "https://www.youtube.com/watch?v=BbdCEwKf8Aw",
+              "title": "When Do Muslims Fast? | Convert Resources | Ramadan Reflections | Sh. Abdullah Oduro",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "Explains when Muslims fast during Ramadan.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "w3Nnz3UnPHQ",
               "url": "https://www.youtube.com/watch?v=w3Nnz3UnPHQ",
               "title": "What is the Compensation for Missing a Fast? - Mufti Menk",
@@ -7729,6 +7975,18 @@
               "music": "unconfirmed",
               "note": "Understanding Laylat al-Qadr and when to seek it.",
               "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Gfl_fkUe5Ms",
+              "url": "https://www.youtube.com/watch?v=Gfl_fkUe5Ms",
+              "title": "Children's Series - What is Laylatul Qadr? - The Night of Decree - Mufti Menk",
+              "channel": "Mufti Menk",
+              "music": "unconfirmed",
+              "note": "Mufti Menk simply explains Laylat al-Qadr.",
+              "ageBands": [
+                "9-11",
                 "12-14"
               ]
             },
@@ -7763,6 +8021,17 @@
               "note": "How the Prophet ﷺ celebrated Eid.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "ReMOfa1A6lE",
+              "url": "https://www.youtube.com/watch?v=ReMOfa1A6lE",
+              "title": "Episode 1: The Sacred Months | Virtues of Dhul Hijjah",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "An introduction to the sacred months in Islam.",
+              "ageBands": [
                 "12-14"
               ]
             },
@@ -7813,6 +8082,17 @@
               ]
             },
             {
+              "youtubeId": "KgMiS4lYehQ",
+              "url": "https://www.youtube.com/watch?v=KgMiS4lYehQ",
+              "title": "Why the Day of Arafah Is Unlike Any Other | Dr. Omar Suleiman",
+              "channel": "Yaqeen Institute",
+              "music": "unconfirmed",
+              "note": "A short reflection on the special importance of the Day of Arafah.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "a8SIL-_f21k",
               "url": "https://www.youtube.com/watch?v=a8SIL-_f21k",
               "title": "Spiritual Benefits of Hajj Rituals | Animation",
@@ -7849,6 +8129,19 @@
           ],
           "description": "Learning the beautiful names of Allah and what they mean, a few at a time.",
           "videos": [
+            {
+              "youtubeId": "agQ11p7KvEg",
+              "url": "https://www.youtube.com/watch?v=agQ11p7KvEg",
+              "title": "Who is Allah? - Learning with Zaky Series",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Zaky introduces young children to Allah.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
             {
               "youtubeId": "KA63AoDlV4I",
               "url": "https://www.youtube.com/watch?v=KA63AoDlV4I",
@@ -8016,6 +8309,54 @@
               ]
             },
             {
+              "youtubeId": "eCIcKmfhsWo",
+              "url": "https://www.youtube.com/watch?v=eCIcKmfhsWo",
+              "title": "99 Names of Allah: Al-Wahid Explained - (66)",
+              "channel": "Islamic Lessons Made Easy",
+              "music": "unconfirmed",
+              "note": "Explains Al-Wahid, which teaches that Allah is One.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "YlYaV3SE7VQ",
+              "url": "https://www.youtube.com/watch?v=YlYaV3SE7VQ",
+              "title": "99 Names of Allah: Al-Khaliq Explained - (11)",
+              "channel": "Islamic Lessons Made Easy",
+              "music": "unconfirmed",
+              "note": "Explains Al-Khaliq, the Creator.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Un2KLN7ZQsI",
+              "url": "https://www.youtube.com/watch?v=Un2KLN7ZQsI",
+              "title": "99 Names of Allah: Al-Sami' Explained - (26)",
+              "channel": "Islamic Lessons Made Easy",
+              "music": "unconfirmed",
+              "note": "Explains Al-Sami', the One who hears everything.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "E0JOm1Bki9k",
+              "url": "https://www.youtube.com/watch?v=E0JOm1Bki9k",
+              "title": "The 99 Names of Allah with Meanings | Calm Recitation of Asma ul Husna | 12 Minutes",
+              "channel": "Masaajidh",
+              "music": "no",
+              "note": "A calm, voice-only recitation of all 99 names with their meanings.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "1AZQ2-i5dpg",
               "url": "https://www.youtube.com/watch?v=1AZQ2-i5dpg",
               "title": "Nasheed - 99 Beautiful Names of Allah | HD",
@@ -8024,6 +8365,31 @@
               "note": "A nasheed featuring the beautiful names of Allah.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "4bi3ZyB9itY",
+              "url": "https://www.youtube.com/watch?v=4bi3ZyB9itY",
+              "title": "99 Names of Allah for Kids - Islamic Song - Vocals Only - Emma L Halim, Oualid El Makami",
+              "channel": "Learn with Aunty Em",
+              "music": "no",
+              "note": "A vocals-only song teaching children the 99 Names of Allah.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "N_27kYRMkIg",
+              "url": "https://www.youtube.com/watch?v=N_27kYRMkIg",
+              "title": "Heart Touching Beautiful Names of Allah Nasheed | أسماء الله الحسنى",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "A nasheed of the beautiful names of Allah by Raffey Ismail.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -8082,6 +8448,19 @@
               ]
             },
             {
+              "youtubeId": "Vagj9osBaAc",
+              "url": "https://www.youtube.com/watch?v=Vagj9osBaAc",
+              "title": "Maryam & Fatima Masud - Dua for Eating",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Maryam and Fatima teach the dua for eating while having lunch.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "w4oOBQxvEjA",
               "url": "https://www.youtube.com/watch?v=w4oOBQxvEjA",
               "title": "Dua for going to the toilet | Learning with Zaky",
@@ -8108,12 +8487,37 @@
               ]
             },
             {
+              "youtubeId": "u9-9wZXbq3U",
+              "url": "https://www.youtube.com/watch?v=u9-9wZXbq3U",
+              "title": "Entering the House Dua | Islamic Nursery Rhymes for Kids | Vocals Only | Dua for Kids Song",
+              "channel": "Super Muslim Kids",
+              "music": "no",
+              "note": "A vocals-only nasheed teaching the dua for entering the house.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
               "youtubeId": "gM2LrQxPT0s",
               "url": "https://www.youtube.com/watch?v=gM2LrQxPT0s",
               "title": "Dua for entering the Mosque | Learning with Zaky",
               "channel": "One4kids",
               "music": "unconfirmed",
               "note": "Learn the dua for entering the mosque.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "b2w1WU4MEwQ",
+              "url": "https://www.youtube.com/watch?v=b2w1WU4MEwQ",
+              "title": "Dua After Wudu | Islamic Series & Songs For Kids | Omar & Hana English",
+              "channel": "Omar & Hana - Islamic Cartoons for Kids",
+              "music": "unconfirmed",
+              "note": "Omar and his friends learn about the dua said after wudu.",
               "ageBands": [
                 "3-5",
                 "6-8",
@@ -8153,6 +8557,19 @@
               "channel": "One4kids",
               "music": "unconfirmed",
               "note": "Learn the dua for thunder with Zaky.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "gsPBtcSaHiY",
+              "url": "https://www.youtube.com/watch?v=gsPBtcSaHiY",
+              "title": "Dua For Wind | Zaky Cartoon",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Zaky and his friends learn the dua to say when it is windy.",
               "ageBands": [
                 "3-5",
                 "6-8",
@@ -8210,6 +8627,43 @@
                 "9-11",
                 "12-14"
               ]
+            },
+            {
+              "youtubeId": "Rlm1QnILfiI",
+              "url": "https://www.youtube.com/watch?v=Rlm1QnILfiI",
+              "title": "Dua for Parents | Rabbir Hamhuma | Kids Islamic Nursery Rhymes  | Vocals Only |  Song | Nasheed",
+              "channel": "Super Muslim Kids",
+              "music": "no",
+              "note": "A vocals-only song for the dua asking Allah to have mercy on our parents.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "CqV7UPfEabw",
+              "url": "https://www.youtube.com/watch?v=CqV7UPfEabw",
+              "title": "Kids Dua for success | Islamic / Quranic Du'a Series # 1",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "A Quranic dua for success, taught to children.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "eym3nxelg0c",
+              "url": "https://www.youtube.com/watch?v=eym3nxelg0c",
+              "title": "Kids Dua for Forgiveness | Islamic / Quranic Du'a Series # 2",
+              "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+              "music": "unconfirmed",
+              "note": "A Quranic dua for forgiveness, taught to children.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
             }
           ]
         },
@@ -8251,6 +8705,32 @@
               ]
             },
             {
+              "youtubeId": "VOI6TZxEuIw",
+              "url": "https://www.youtube.com/watch?v=VOI6TZxEuIw",
+              "title": "How to Make Wudu for Kids 💦 MiniMuslims ☀️",
+              "channel": "MiniMuslims",
+              "music": "unconfirmed",
+              "note": "A step-by-step guide to wudu for children.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "LZWe0Xh-Hfc",
+              "url": "https://www.youtube.com/watch?v=LZWe0Xh-Hfc",
+              "title": "How to make Wudu Ablution with Amina | My First Prayer for kids",
+              "channel": "Learn How To Pray",
+              "music": "unconfirmed",
+              "note": "Amina shows a simple step-by-step wudu before prayer.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "UNVzcYWgpWY",
               "url": "https://www.youtube.com/watch?v=UNVzcYWgpWY",
               "title": "How to perform Tayammum | Learning with Zaky",
@@ -8275,6 +8755,32 @@
               ]
             },
             {
+              "youtubeId": "oLxpRamcCu8",
+              "url": "https://www.youtube.com/watch?v=oLxpRamcCu8",
+              "title": "How to Pray Fajr for Kids",
+              "channel": "Adam - Kids - Islamic Animation",
+              "music": "unconfirmed",
+              "note": "A children's guide to praying two rak‘ahs for Fajr.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "9Ly9FD3TxVA",
+              "url": "https://www.youtube.com/watch?v=9Ly9FD3TxVA",
+              "title": "How to pray Fajr for Girls - Step by Step - with Subtitle",
+              "channel": "Adam - Kids - Islamic Animation",
+              "music": "unconfirmed",
+              "note": "A subtitled step-by-step guide to Fajr for girls.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "dp3Cj0fLBOE",
               "url": "https://www.youtube.com/watch?v=dp3Cj0fLBOE",
               "title": "How to pray 3 Rakat (units) - Step by Step Guide | From Time to Pray with Zaky",
@@ -8287,6 +8793,19 @@
               ]
             },
             {
+              "youtubeId": "jiJeEw041P4",
+              "url": "https://www.youtube.com/watch?v=jiJeEw041P4",
+              "title": "How to Pray Maghrib for Kids",
+              "channel": "Adam - Kids - Islamic Animation",
+              "music": "unconfirmed",
+              "note": "A children's guide to praying three rak‘ahs for Maghrib.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "f6iR5elhDdk",
               "url": "https://www.youtube.com/watch?v=f6iR5elhDdk",
               "title": "How to pray 4 Rakat (units) - Step by Step Guide | From Time to Pray with Zaky",
@@ -8294,6 +8813,31 @@
               "music": "unconfirmed",
               "note": "A step-by-step guide to praying four rak‘ahs.",
               "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "hTSyJ11lRDM",
+              "url": "https://www.youtube.com/watch?v=hTSyJ11lRDM",
+              "title": "Learn the Dhuhr Prayer - EASIEST Way To Learn How To Perform Salah (Fajr, Dhuhr, Asr, Maghreb, Isha)",
+              "channel": "Learn How To Pray",
+              "music": "unconfirmed",
+              "note": "A step-by-step lesson in performing the Dhuhr prayer.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "SYQdxtUy2hQ",
+              "url": "https://www.youtube.com/watch?v=SYQdxtUy2hQ",
+              "title": "How to Pray Isha for Kids",
+              "channel": "Adam - Kids - Islamic Animation",
+              "music": "unconfirmed",
+              "note": "A children's guide to praying four rak‘ahs for Isha.",
+              "ageBands": [
+                "3-5",
                 "6-8",
                 "9-11"
               ]
@@ -8386,6 +8930,42 @@
           ],
           "description": "Stories of young companions and young members of the Prophet’s ﷺ family.",
           "videos": [
+            {
+              "youtubeId": "Pjg1xz-2Kcs",
+              "url": "https://www.youtube.com/watch?v=Pjg1xz-2Kcs",
+              "title": "Ep 1: Through the Eyes of the Children | Children Around the Prophet",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "The opening episode of a series looking at the Prophet's ﷺ life through the children around him.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "EmKWMFqiYHk",
+              "url": "https://www.youtube.com/watch?v=EmKWMFqiYHk",
+              "title": "Ep 2: Through the Eyes of the Children | Children Around the Prophet",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Continues the series on how children experienced the company of the Prophet ﷺ.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "6jyJy8rEn4k",
+              "url": "https://www.youtube.com/watch?v=6jyJy8rEn4k",
+              "title": "Ep 3: It was All for the Children | Children Around the Prophet",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Another episode on the place of children in the Prophet's ﷺ community.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
             {
               "youtubeId": "iOBoORKrBX0",
               "url": "https://www.youtube.com/watch?v=iOBoORKrBX0",
@@ -8481,7 +9061,6 @@
               "music": "unconfirmed",
               "note": "The young Mus’ab ibn Umayr (RA) spreads Islam in Madinah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -8494,7 +9073,6 @@
               "music": "unconfirmed",
               "note": "Mus’ab ibn Umayr (RA) gives up his former life for the sake of Allah.",
               "ageBands": [
-                "6-8",
                 "9-11",
                 "12-14"
               ]
@@ -8520,8 +9098,7 @@
               "note": "Usama ibn Zayd (RA) becomes a commander at seventeen.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -8572,6 +9149,18 @@
               "note": "Learn good manners for visiting the mosque.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "hg_CbiGE9kk",
+              "url": "https://www.youtube.com/watch?v=hg_CbiGE9kk",
+              "title": "The Mosque | Religious Studies - My Life, My Religion: Islam",
+              "channel": "BBC Bitesize for Teachers",
+              "music": "unconfirmed",
+              "note": "A boy visits the East London Mosque with his dad in this short BBC lesson.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -8638,6 +9227,19 @@
               ]
             },
             {
+              "youtubeId": "8XkfqSkrHdM",
+              "url": "https://www.youtube.com/watch?v=8XkfqSkrHdM",
+              "title": "Al-Aqsa Mosque in Palestine | 3 Wonderful Mosques | New Omar & Hana English",
+              "channel": "Omar & Hana - Islamic Cartoons for Kids",
+              "music": "unconfirmed",
+              "note": "A tour of Masjid al-Haram, the Prophet's Mosque and Al-Aqsa.",
+              "ageBands": [
+                "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "JTc5knEpe5g",
               "url": "https://www.youtube.com/watch?v=JTc5knEpe5g",
               "title": "The Great Mosque Of Djenne - Djenne, Mali",
@@ -8686,6 +9288,17 @@
               ]
             },
             {
+              "youtubeId": "Q48ddBmCjQA",
+              "url": "https://www.youtube.com/watch?v=Q48ddBmCjQA",
+              "title": "Sinan, Süleymaniye Mosque",
+              "channel": "Smarthistory",
+              "music": "unconfirmed",
+              "note": "Art historians discuss Mimar Sinan's Süleymaniye Mosque in Istanbul.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "dilt3pQZXHo",
               "url": "https://www.youtube.com/watch?v=dilt3pQZXHo",
               "title": "Azan at Al-Hasan II Mosque in Casablanca",
@@ -8719,6 +9332,52 @@
               "note": "The role of the mosque for families.",
               "ageBands": [
                 "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "9F5FT983zJ4",
+              "url": "https://www.youtube.com/watch?v=9F5FT983zJ4",
+              "title": "Top 40 Most Beautiful Mosques Around The World",
+              "channel": "One Islam Productions",
+              "music": "no",
+              "note": "A music-free tour of forty mosques around the world.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "13tZ8-g65g0",
+              "url": "https://www.youtube.com/watch?v=13tZ8-g65g0",
+              "title": "The mosque of Ahmed Ibn Tulun | The forgotten history of Islam | Egypt",
+              "channel": "Mufti Abdul Wahab",
+              "music": "unconfirmed",
+              "note": "The history of the Ibn Tulun Mosque in Cairo.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "qReyu58PDQw",
+              "url": "https://www.youtube.com/watch?v=qReyu58PDQw",
+              "title": "Al Azhar University & Masjid | Documentary | Cairo, Egypt | Mufti Abdul Wahab",
+              "channel": "Mufti Abdul Wahab",
+              "music": "unconfirmed",
+              "note": "A look at Al-Azhar Mosque and its university in Cairo.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "DC3u4gguglM",
+              "url": "https://www.youtube.com/watch?v=DC3u4gguglM",
+              "title": "Cambridge Eco Mosque: Eco-friendly mosque opens in Europe",
+              "channel": "TRT World",
+              "music": "unconfirmed",
+              "note": "A short report on the environmentally friendly mosque in Cambridge.",
+              "ageBands": [
                 "9-11",
                 "12-14"
               ]
@@ -9135,8 +9794,8 @@
               "music": "unconfirmed",
               "note": "Arabic letters: Arabic Alphabet Song – Alif Baa Taa.",
               "ageBands": [
-                "6-8",
-                "9-11"
+                "3-5",
+                "6-8"
               ]
             },
             {
@@ -9851,24 +10510,48 @@
               ]
             },
             {
-              "youtubeId": "_UUP7ime70E",
-              "url": "https://www.youtube.com/watch?v=_UUP7ime70E",
-              "title": "Baby Bird Kaaf | Reading Level 3.4 | Quran o'Phonics",
-              "channel": "Quran o'Phonics",
+              "youtubeId": "8azLNS_ZNY4",
+              "url": "https://www.youtube.com/watch?v=8azLNS_ZNY4",
+              "title": "Arabic for Beginners - Naughty Letters - Lesson 3",
+              "channel": "Islamic Lessons Made Easy",
               "music": "unconfirmed",
-              "note": "Letter forms and joining: Baby Bird Kaaf – Reading Level 3.4.",
+              "note": "The difference between letters that join to the next letter and those that do not.",
               "ageBands": [
                 "6-8",
                 "9-11"
               ]
             },
             {
-              "youtubeId": "OCny2PR7s94",
-              "url": "https://www.youtube.com/watch?v=OCny2PR7s94",
-              "title": "Hopping Haas Play Hide and Seek | Quran o'Phonics | Reading Level 3.4",
-              "channel": "Quran o'Phonics",
+              "youtubeId": "sSPbjb7iLEo",
+              "url": "https://www.youtube.com/watch?v=sSPbjb7iLEo",
+              "title": "Teach Your Child to Read Quran: Letters Join | Iqra Book 2, Lesson 1",
+              "channel": "Masaajidh",
               "music": "unconfirmed",
-              "note": "Letter forms and joining: Hopping Haas Play Hide and Seek – Quran o'Phonics.",
+              "note": "The first lesson in a series on reading joined letters; the narration is AI-generated.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "dEXVRIHmqps",
+              "url": "https://www.youtube.com/watch?v=dEXVRIHmqps",
+              "title": "Teach Your Child to Read Quran: Noon and Ya Join | Iqra Book 2, Lesson 2",
+              "channel": "Masaajidh",
+              "music": "unconfirmed",
+              "note": "Reading joined noon and ya; the narration is AI-generated.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "56zW4o8_fcY",
+              "url": "https://www.youtube.com/watch?v=56zW4o8_fcY",
+              "title": "Teach Your Child to Read Quran: Jeem, Haa and Khaa Join | Iqra Book 2, Lesson 3",
+              "channel": "Masaajidh",
+              "music": "unconfirmed",
+              "note": "Reading joined jeem, haa and khaa; the narration is AI-generated.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -9905,6 +10588,30 @@
               "channel": "Quran o'Phonics",
               "music": "unconfirmed",
               "note": "Move on to reading three-letter words.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "_UUP7ime70E",
+              "url": "https://www.youtube.com/watch?v=_UUP7ime70E",
+              "title": "Baby Bird Kaaf | Reading Level 3.4 | Quran o'Phonics",
+              "channel": "Quran o'Phonics",
+              "music": "unconfirmed",
+              "note": "Letter forms and joining: Baby Bird Kaaf – Reading Level 3.4.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "OCny2PR7s94",
+              "url": "https://www.youtube.com/watch?v=OCny2PR7s94",
+              "title": "Hopping Haas Play Hide and Seek | Quran o'Phonics | Reading Level 3.4",
+              "channel": "Quran o'Phonics",
+              "music": "unconfirmed",
+              "note": "Letter forms and joining: Hopping Haas Play Hide and Seek – Quran o'Phonics.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -10006,6 +10713,30 @@
                 "6-8",
                 "9-11"
               ]
+            },
+            {
+              "youtubeId": "ED8GEJ9javM",
+              "url": "https://www.youtube.com/watch?v=ED8GEJ9javM",
+              "title": "This is why Arabic is written from right to left, and English from left to right | Arabic101",
+              "channel": "Arabic 101",
+              "music": "unconfirmed",
+              "note": "Explains why Arabic is written from right to left.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "jyc7h5FoD5s",
+              "url": "https://www.youtube.com/watch?v=jyc7h5FoD5s",
+              "title": "How to write Arabic letters properly | Arabic101",
+              "channel": "Arabic 101",
+              "music": "unconfirmed",
+              "note": "Guidance on writing Arabic letters correctly.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
             }
           ]
         },
@@ -10034,19 +10765,6 @@
               ]
             },
             {
-              "youtubeId": "rYjn6xizMSk",
-              "url": "https://www.youtube.com/watch?v=rYjn6xizMSk",
-              "title": "Story of Kasrah | Quran o'Phonics | Reading Level 2.2",
-              "channel": "Quran o'Phonics",
-              "music": "unconfirmed",
-              "note": "Kasrah, the short i vowel.",
-              "ageBands": [
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "0DAJGiveqlU",
               "url": "https://www.youtube.com/watch?v=0DAJGiveqlU",
               "title": "Story of Dhammah | Quran o'Phonics | Reading Level 2.1",
@@ -10055,8 +10773,19 @@
               "note": "Dhammah, the short u vowel.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "rYjn6xizMSk",
+              "url": "https://www.youtube.com/watch?v=rYjn6xizMSk",
+              "title": "Story of Kasrah | Quran o'Phonics | Reading Level 2.2",
+              "channel": "Quran o'Phonics",
+              "music": "unconfirmed",
+              "note": "Kasrah, the short i vowel.",
+              "ageBands": [
+                "6-8",
+                "9-11"
               ]
             },
             {
@@ -10068,8 +10797,7 @@
               "note": "Fathah, the short a vowel.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10133,8 +10861,7 @@
               "note": "Practise tanween with fathah.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10146,8 +10873,7 @@
               "note": "Practise tanween with kasrah.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10159,8 +10885,7 @@
               "note": "Practise tanween with dhammah.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10211,8 +10936,7 @@
               "note": "Tanween: the an, in and un endings.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10237,8 +10961,7 @@
               "note": "Long dhammah written with waw.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10250,8 +10973,7 @@
               "note": "Long kasrah written with yaa.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10263,8 +10985,7 @@
               "note": "Long fathah written with alif.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10294,6 +11015,19 @@
               ]
             },
             {
+              "youtubeId": "cgxSF77RGSY",
+              "url": "https://www.youtube.com/watch?v=cgxSF77RGSY",
+              "title": "2 Leen Letters - Lesson No 10 - Noorani Qaida in English",
+              "channel": "Learn Quran with Hafiz Bilal - ENG",
+              "music": "unconfirmed",
+              "note": "Vowels and reading: 2 Leen Letters - Lesson No 10 - Noorani Qaida in English.",
+              "ageBands": [
+                "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "PLT7ZsyANS-zAHqycGtpWw6g7FKxZqsA7E",
               "url": "https://www.youtube.com/playlist?list=PLT7ZsyANS-zAHqycGtpWw6g7FKxZqsA7E",
               "title": "Reading Level 5: Long Sounds (Madd)",
@@ -10302,8 +11036,7 @@
               "note": "Madd: holding the long vowel sounds.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10333,19 +11066,6 @@
               ]
             },
             {
-              "youtubeId": "cgxSF77RGSY",
-              "url": "https://www.youtube.com/watch?v=cgxSF77RGSY",
-              "title": "2 Leen Letters - Lesson No 10 - Noorani Qaida in English",
-              "channel": "Learn Quran with Hafiz Bilal - ENG",
-              "music": "unconfirmed",
-              "note": "Vowels and reading: 2 Leen Letters - Lesson No 10 - Noorani Qaida in English.",
-              "ageBands": [
-                "6-8",
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "puIqEX7D0TE",
               "url": "https://www.youtube.com/watch?v=puIqEX7D0TE",
               "title": "Sukoon / Jazam - Lesson No 13 - Noorani Qaida in English",
@@ -10367,8 +11087,7 @@
               "note": "Sukoon, which marks a letter with no vowel.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10419,8 +11138,7 @@
               "note": "Shaddah, which doubles a letter.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10458,8 +11176,7 @@
               "note": "Level 8 begins with hamzat al-wasl.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10471,8 +11188,7 @@
               "note": "The final lesson of level 8.",
               "ageBands": [
                 "6-8",
-                "9-11",
-                "12-14"
+                "9-11"
               ]
             },
             {
@@ -10484,6 +11200,30 @@
               "note": "Practise reading Arabic written without vowel marks.",
               "ageBands": [
                 "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "Vv7KLYMV43Y",
+              "url": "https://www.youtube.com/watch?v=Vv7KLYMV43Y",
+              "title": "Arabic Reading Practice for Absolute Beginners",
+              "channel": "Learn Arabic with ArabicPod101.com",
+              "music": "unconfirmed",
+              "note": "Arabic conversation: Arabic Reading Practice for Absolute Beginners.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "-vN_rnXwRTg",
+              "url": "https://www.youtube.com/watch?v=-vN_rnXwRTg",
+              "title": "Arabic Beginner Arabic Reading Practice - Reading a Dessert Menu",
+              "channel": "Learn Arabic with ArabicPod101.com",
+              "music": "unconfirmed",
+              "note": "Arabic conversation: Arabic Beginner Arabic Reading Practice - Reading a Dessert Menu.",
+              "ageBands": [
                 "9-11",
                 "12-14"
               ]
@@ -10791,6 +11531,18 @@
               ]
             },
             {
+              "youtubeId": "BgmcH9vOh0E",
+              "url": "https://www.youtube.com/watch?v=BgmcH9vOh0E",
+              "title": "DAY 11: Rooms in the House - 5 Arabic Words a Day : Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Name the rooms in a house in Arabic.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
               "youtubeId": "2WIg4KmijJc",
               "url": "https://www.youtube.com/watch?v=2WIg4KmijJc",
               "title": "Learn Arabic Words with Little Muslim Kids: 10 Fun Words - Phonics - Animated - Vocals Only",
@@ -10827,6 +11579,18 @@
               ]
             },
             {
+              "youtubeId": "mpIttW3f7E4",
+              "url": "https://www.youtube.com/watch?v=mpIttW3f7E4",
+              "title": "Family Vocabulary - level A1 - Learn Arabic Word Series | تعلم كلمات عن الاسرة",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Beginner vocabulary for members of the family.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "pE_I-RJDViE",
               "url": "https://www.youtube.com/watch?v=pE_I-RJDViE",
               "title": "Body Parts in Arabic - Level 1: Ln 7 - Part 1 (New Words) - Learn with Safaa",
@@ -10857,6 +11621,18 @@
               "channel": "Learn With Safaa",
               "music": "unconfirmed",
               "note": "Arabic vocabulary: FOOD IN ARABIC (Part 2) - Lesson 24.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "RYWbGXVN5VM",
+              "url": "https://www.youtube.com/watch?v=RYWbGXVN5VM",
+              "title": "DAY 6 :  At the Restaurant : 5 ARABIC WORDS A DAY | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Useful words for ordering food in a restaurant.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -10911,12 +11687,60 @@
               ]
             },
             {
+              "youtubeId": "qRAxhrkHZG8",
+              "url": "https://www.youtube.com/watch?v=qRAxhrkHZG8",
+              "title": "Day 15: Seasons in Arabic: 5 Arabic Words A Day | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "The four seasons and the word for weather.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
               "youtubeId": "42H-YcZbF6M",
               "url": "https://www.youtube.com/watch?v=42H-YcZbF6M",
               "title": "City in Arabic - Lesson 17 | Learn Arabic with Safaa",
               "channel": "Learn With Safaa",
               "music": "unconfirmed",
               "note": "Arabic vocabulary: City in Arabic - Lesson 17.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "dMOpgEhboPQ",
+              "url": "https://www.youtube.com/watch?v=dMOpgEhboPQ",
+              "title": "Learn Arabic - Arabic School Vocabulary",
+              "channel": "Learn Arabic with ArabicPod101.com",
+              "music": "unconfirmed",
+              "note": "A short lesson on Arabic words used at school.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "x9OsqK6jOIk",
+              "url": "https://www.youtube.com/watch?v=x9OsqK6jOIk",
+              "title": "Clothes and Accessories - Arabic Vocabulary and Expressions",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "Clothes and accessories vocabulary with example expressions.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "RJGVaAIeT88",
+              "url": "https://www.youtube.com/watch?v=RJGVaAIeT88",
+              "title": "DAY 7 :  Question Words in Arabic : 5 ARABIC WORDS A DAY | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Learn how to ask what, who, why, where and how.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -10955,6 +11779,19 @@
               "note": "One hundred everyday words across ten topics.",
               "ageBands": [
                 "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "0Xop5QQbTLg",
+              "url": "https://www.youtube.com/watch?v=0Xop5QQbTLg",
+              "title": "100+ Most Common Everyday Words in Modern Standard Arabic – Must Know! Do you know all of them???!",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "Review more than a hundred common Modern Standard Arabic words.",
+              "ageBands": [
+                "9-11",
                 "12-14"
               ]
             }
@@ -11012,6 +11849,30 @@
               ]
             },
             {
+              "youtubeId": "wLlmBFJBzxs",
+              "url": "https://www.youtube.com/watch?v=wLlmBFJBzxs",
+              "title": "Assalamu Alaykum! Learn the Islamic Greeting with Subi 😊",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Subi introduces the Islamic greeting Assalamu Alaykum.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "Llyfe_kiLEY",
+              "url": "https://www.youtube.com/watch?v=Llyfe_kiLEY",
+              "title": "Assalamu Alaikum SONG by Omar & Hana featuring Zaky",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Omar, Hana and Zaky sing about the Muslim greeting.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
               "youtubeId": "vNZCo0MZMs0",
               "url": "https://www.youtube.com/watch?v=vNZCo0MZMs0",
               "title": "FULL Muslim Greeting & Response | Salaam Alaykum | Word by Word",
@@ -11064,6 +11925,30 @@
               ]
             },
             {
+              "youtubeId": "fVDpFcf--q0",
+              "url": "https://www.youtube.com/watch?v=fVDpFcf--q0",
+              "title": "DAY 10 : Greetings in Arabic - 5 ARABIC WORDS A DAY | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Five everyday greetings, including good morning and goodbye.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "esWcqA5EvTw",
+              "url": "https://www.youtube.com/watch?v=esWcqA5EvTw",
+              "title": "Ways of Saying Hello, How are you?, Pleased to meet you &Goodbye in Arabic- Beginners Conversational",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "yes",
+              "note": "Ways to say hello, ask how someone is and say goodbye.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "8mdg7I6ttDM",
               "url": "https://www.youtube.com/watch?v=8mdg7I6ttDM",
               "title": "Lesson 2 - Learn how to introduce yourself in Arabic - Learn Arabic with Safaa",
@@ -11072,6 +11957,30 @@
               "note": "Greetings and phrases: Lesson 2 - Learn how to introduce yourself in Arabic - Learn Arabic with Safaa.",
               "ageBands": [
                 "3-5",
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "dlceYyLHcq8",
+              "url": "https://www.youtube.com/watch?v=dlceYyLHcq8",
+              "title": "Arabic Basics - Lesson 1 - Ask \"What is your name?\" in Arabic : Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "A very short lesson on asking someone their name.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "QQm8zlIOgcQ",
+              "url": "https://www.youtube.com/watch?v=QQm8zlIOgcQ",
+              "title": "Arabic Basics - Lesson 3 - Ask \"Where are you from?\" in Arabic :  Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Learn how to ask where someone is from.",
+              "ageBands": [
                 "6-8",
                 "9-11"
               ]
@@ -11215,6 +12124,42 @@
               "note": "Useful phrases for shopping on trips to Oman.",
               "ageBands": [
                 "6-8",
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "9Her1Kwm6pc",
+              "url": "https://www.youtube.com/watch?v=9Her1Kwm6pc",
+              "title": "🔥 Must-Know Common Arabic Phrases for Beginners! 🚀 Speak with Confidence!",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "Common Arabic phrases for beginners.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "VjqAu-TbVXg",
+              "url": "https://www.youtube.com/watch?v=VjqAu-TbVXg",
+              "title": "(NO MORE AWKWARD SILENCE) 10 Most Common Arabic Phrases & their Replies | Arabic101",
+              "channel": "Arabic 101",
+              "music": "unconfirmed",
+              "note": "Ten common phrases and the usual replies to them.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "v-PsAGDblSw",
+              "url": "https://www.youtube.com/watch?v=v-PsAGDblSw",
+              "title": "1000 Most Common Arabic Phrases: Lesson 1 (Phrases 1-40) Master Arabic Fast! | with English subtitle",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Forty common phrases with English subtitles.",
+              "ageBands": [
                 "9-11",
                 "12-14"
               ]
@@ -11485,6 +12430,18 @@
           "description": "Understanding the words of the Quran: high-frequency Quranic vocabulary, Al-Fatihah explained, and beginner Quranic Arabic courses.",
           "videos": [
             {
+              "youtubeId": "diAO2mnhE-A",
+              "url": "https://www.youtube.com/watch?v=diAO2mnhE-A",
+              "title": "Al-Fatiha explained for children",
+              "channel": "One4kids",
+              "music": "unconfirmed",
+              "note": "Put reading and meaning together with an explanation of Al-Fatiha.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
               "youtubeId": "x8ErX6lb3sM",
               "url": "https://www.youtube.com/watch?v=x8ErX6lb3sM",
               "title": "85% of Quranic Words - Episode 1",
@@ -11581,6 +12538,42 @@
               ]
             },
             {
+              "youtubeId": "tp5USSNnxTk",
+              "url": "https://www.youtube.com/watch?v=tp5USSNnxTk",
+              "title": "85% of Quranic Words - Episode 9",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Episode 9 of the series on the most frequent Quranic words.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "c2oMl_BOeLA",
+              "url": "https://www.youtube.com/watch?v=c2oMl_BOeLA",
+              "title": "85% of Quranic Words - Episode 10",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Episode 10 of the series on the most frequent Quranic words.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "jSlzvGwnUKA",
+              "url": "https://www.youtube.com/watch?v=jSlzvGwnUKA",
+              "title": "85% of Quranic Words - Episode 11",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Episode 11 of the series on the most frequent Quranic words.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
               "youtubeId": "3d-biXPGCe8",
               "url": "https://www.youtube.com/watch?v=3d-biXPGCe8",
               "title": "The Simple Words that Cover 85% of the Quran",
@@ -11662,18 +12655,6 @@
               "ageBands": [
                 "9-11",
                 "12-14"
-              ]
-            },
-            {
-              "youtubeId": "diAO2mnhE-A",
-              "url": "https://www.youtube.com/watch?v=diAO2mnhE-A",
-              "title": "Al-Fatiha explained for children",
-              "channel": "One4kids",
-              "music": "unconfirmed",
-              "note": "Put reading and meaning together with an explanation of Al-Fatiha.",
-              "ageBands": [
-                "6-8",
-                "9-11"
               ]
             },
             {
@@ -11795,6 +12776,65 @@
                 "9-11",
                 "12-14"
               ]
+            },
+            {
+              "youtubeId": "ohTTi-zhLCs",
+              "url": "https://www.youtube.com/watch?v=ohTTi-zhLCs",
+              "title": "Easy and Fun Way to Learn Quranic Vocabulary | New Series",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Introduces a simple way to learn Quranic vocabulary.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "e2Xv88AY9ec",
+              "url": "https://www.youtube.com/watch?v=e2Xv88AY9ec",
+              "title": "Asan Quran Course – Lecture 1 | 6 Words You Meet 819 Times in the Quran",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Six very frequent Quranic words, which together occur 819 times.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "yua8-KtdeZQ",
+              "url": "https://www.youtube.com/watch?v=yua8-KtdeZQ",
+              "title": "The Word 'Rabb' | Quran Gems",
+              "channel": "FreeQuranEducation",
+              "music": "unconfirmed",
+              "note": "Explains the meaning of the Quranic word Rabb.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "meQsEM3V2m8",
+              "url": "https://www.youtube.com/watch?v=meQsEM3V2m8",
+              "title": "What do the symbols in Quran mean? - Arabic 101",
+              "channel": "Arabic 101",
+              "music": "unconfirmed",
+              "note": "Explains the symbols printed in the Quran.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "7niCm9f3HUk",
+              "url": "https://www.youtube.com/watch?v=7niCm9f3HUk",
+              "title": "Learn Arabic with Quran | Sura al-Asr | Vocabulary, Grammar",
+              "channel": "Learn Arabic with Khasu",
+              "music": "unconfirmed",
+              "note": "Learn Arabic vocabulary and grammar through Surah Al-Asr.",
+              "ageBands": [
+                "12-14"
+              ]
             }
           ]
         },
@@ -11815,6 +12855,18 @@
               "channel": "Learn Arabic with ArabicPod101.com",
               "music": "unconfirmed",
               "note": "A short overview of Arabic grammar in Modern Standard Arabic.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "482yzdMyjZQ",
+              "url": "https://www.youtube.com/watch?v=482yzdMyjZQ",
+              "title": "Learn Arabic Grammar from scratch - lessons 1/2/3",
+              "channel": "Learn Arabic with Asmae",
+              "music": "unconfirmed",
+              "note": "Arabic grammar: Learn Arabic Grammar from scratch - lessons 1/2/3.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -12169,18 +13221,6 @@
               ]
             },
             {
-              "youtubeId": "482yzdMyjZQ",
-              "url": "https://www.youtube.com/watch?v=482yzdMyjZQ",
-              "title": "Learn Arabic Grammar from scratch - lessons 1/2/3",
-              "channel": "Learn Arabic with Asmae",
-              "music": "unconfirmed",
-              "note": "Arabic grammar: Learn Arabic Grammar from scratch - lessons 1/2/3.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "w8PSwET814E",
               "url": "https://www.youtube.com/watch?v=w8PSwET814E",
               "title": "Learn Arabic Grammar in 2 Hours! Complete Beginner Guide (Easiest Method)",
@@ -12211,6 +13251,30 @@
               "channel": "Learn Arabic with Khasu",
               "music": "unconfirmed",
               "note": "Switch to speaking with the first lesson of a Modern Standard Arabic course.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "1SUavytYI6w",
+              "url": "https://www.youtube.com/watch?v=1SUavytYI6w",
+              "title": "Basic Arabic Conversation | Arabic Phrases",
+              "channel": "MinArabic",
+              "music": "unconfirmed",
+              "note": "Basic Arabic phrases for starting a conversation.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "9_Dhb9ibaDA",
+              "url": "https://www.youtube.com/watch?v=9_Dhb9ibaDA",
+              "title": "Arabic Conversation Practice for TOTAL Beginners (Repeat After Me!)",
+              "channel": "Learn Arabic with Asmae",
+              "music": "unconfirmed",
+              "note": "Repeat-after-me conversation practice for complete beginners.",
               "ageBands": [
                 "9-11",
                 "12-14"
@@ -12373,18 +13437,6 @@
               ]
             },
             {
-              "youtubeId": "Wc1F0uamNnM",
-              "url": "https://www.youtube.com/watch?v=Wc1F0uamNnM",
-              "title": "Learn Arabic through Story for Beginners -with English Subtitles | Ali & the morning Bread| A1 level",
-              "channel": "Learn Arabic with Arabinoo",
-              "music": "unconfirmed",
-              "note": "Arabic conversation: Learn Arabic through Story for Beginners -with English Subtitles – Ali & the morning Bread.",
-              "ageBands": [
-                "9-11",
-                "12-14"
-              ]
-            },
-            {
               "youtubeId": "GFx8VRLY0fs",
               "url": "https://www.youtube.com/watch?v=GFx8VRLY0fs",
               "title": "Learn Arabic Language Conversation for Beginners, with English Subtitles, Family Members \"My Family\"",
@@ -12421,26 +13473,71 @@
               ]
             },
             {
-              "youtubeId": "Vv7KLYMV43Y",
-              "url": "https://www.youtube.com/watch?v=Vv7KLYMV43Y",
-              "title": "Arabic Reading Practice for Absolute Beginners",
-              "channel": "Learn Arabic with ArabicPod101.com",
+              "youtubeId": "qbwlrs6ZwP8",
+              "url": "https://www.youtube.com/watch?v=qbwlrs6ZwP8",
+              "title": "A Family Trip to Al Madinah! 🚄✨| Learn Arabic Fusha (MSA) Through Cartoons",
+              "channel": "My Arabic Class",
               "music": "unconfirmed",
-              "note": "Arabic conversation: Arabic Reading Practice for Absolute Beginners.",
+              "note": "A cartoon about a family trip to Al Madinah, in Modern Standard Arabic.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "neT1Kj7GDaU",
+              "url": "https://www.youtube.com/watch?v=neT1Kj7GDaU",
+              "title": "Conversation - Level 4:Ln 2 - Part 2 :  Tour of my School : Learn With Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "A short Arabic conversation during a tour of a school.",
               "ageBands": [
                 "9-11",
                 "12-14"
               ]
             },
             {
-              "youtubeId": "-vN_rnXwRTg",
-              "url": "https://www.youtube.com/watch?v=-vN_rnXwRTg",
-              "title": "Arabic Beginner Arabic Reading Practice - Reading a Dessert Menu",
-              "channel": "Learn Arabic with ArabicPod101.com",
+              "youtubeId": "HBYnYbAjiXE",
+              "url": "https://www.youtube.com/watch?v=HBYnYbAjiXE",
+              "title": "Arabic Conversation for Beginners (A1) | Getting to know Each other | محادثة بالعربية ",
+              "channel": "Learn Arabic with Arabinoo",
               "music": "unconfirmed",
-              "note": "Arabic conversation: Arabic Beginner Arabic Reading Practice - Reading a Dessert Menu.",
+              "note": "A beginner conversation about getting to know someone and talking about family.",
               "ageBands": [
                 "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "MupWSiUP-XE",
+              "url": "https://www.youtube.com/watch?v=MupWSiUP-XE",
+              "title": "Order Food in Arabic Like a Native! | Restaurant Conversation (A1) | Arabic for Beginners.",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Listen to Tariq ordering a meal and talking to the waiter.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "2fM-pln2Omg",
+              "url": "https://www.youtube.com/watch?v=2fM-pln2Omg",
+              "title": "Learn Arabic at the Doctor | Real Conversation for Beginners (A1-A2) ",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "A beginner conversation in which Adam visits the doctor.",
+              "ageBands": [
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "jXOnV2DTEz0",
+              "url": "https://www.youtube.com/watch?v=jXOnV2DTEz0",
+              "title": "At the Airport : Conversation | Q & A  |  Level 4 : Lesson 5 :Learn with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Read a conversation between a passenger and an airport officer.",
+              "ageBands": [
                 "12-14"
               ]
             }
@@ -12471,6 +13568,30 @@
               ]
             },
             {
+              "youtubeId": "KMVJ6i_bxPo",
+              "url": "https://www.youtube.com/watch?v=KMVJ6i_bxPo",
+              "title": "القمر والقبعة : Learn Arabic with subtitles - Story for Children \"BookBox.Com\"",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "The Moon and the Cap, a short children's story about wearing a hat on a sunny day.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "Iu5y7VZ_z7M",
+              "url": "https://www.youtube.com/watch?v=Iu5y7VZ_z7M",
+              "title": "بانتي وببلي: Learn Arabic with subtitles - Story for Children \"BookBox.com\"",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "Bunty and Bubbly, a short story about a girl who does not like soap.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
               "youtubeId": "Hs_MEDzP2mM",
               "url": "https://www.youtube.com/watch?v=Hs_MEDzP2mM",
               "title": "The Small Spider, Arabic Short Story for Kids and Beginners with English Subtitles (Read in Arabic)",
@@ -12489,6 +13610,102 @@
               "channel": "Learn Modern Standard Arabic",
               "music": "yes",
               "note": "A short Arabic story for children, with English subtitles.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "-pk4GIu3l2U",
+              "url": "https://www.youtube.com/watch?v=-pk4GIu3l2U",
+              "title": "Learn Arabic with subtitles - Story for Children and adults \"BookBox.Com\" :  اَلْبَهْجَةُ",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "Prince Amir stays cheerful despite facing great difficulties.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "_pVT-bfnefA",
+              "url": "https://www.youtube.com/watch?v=_pVT-bfnefA",
+              "title": "(الدَّلْوُ(تَاكيت : Learn Arabic with subtitles - Story for Children \"BookBox.com\"",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "The story of Tucket, a bucket with a hole who becomes the garden's favourite again.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "iiop9PMM1zY",
+              "url": "https://www.youtube.com/watch?v=iiop9PMM1zY",
+              "title": "Learn Arabic with subtitles - Story for Children \"BookBox.com\" : ويهمس النخيل",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "The Whispering Palms, an Arabic children's story read with subtitles.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "wPNcQyAjF6o",
+              "url": "https://www.youtube.com/watch?v=wPNcQyAjF6o",
+              "title": "Learn Arabic with subtitles - Story for Children \"BookBox.com\" : الأميرة المزارعة",
+              "channel": "BookBox Arabic",
+              "music": "yes",
+              "note": "The Princess Farmer, an Arabic children's story with subtitles.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "DHBWQdhJtqk",
+              "url": "https://www.youtube.com/watch?v=DHBWQdhJtqk",
+              "title": "The Greatest Treasure: Learn Arabic with subtitles Story for Children \"BookBox.com\"",
+              "channel": "BookBox Arabic",
+              "music": "unconfirmed",
+              "note": "Peter and several animals follow a treasure map in this Arabic read-along story.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "yxtRhsv5JPE",
+              "url": "https://www.youtube.com/watch?v=yxtRhsv5JPE",
+              "title": "Learn Arabic for Beginners (level A1)– Arabic Story | Emily at the Park- Arabic listening Practice.",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "A beginner story about Emily at the park, for listening practice.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "QFJGbl4WJrg",
+              "url": "https://www.youtube.com/watch?v=QFJGbl4WJrg",
+              "title": "Grandpa Ali’s Scouting Adventure | Learn Arabic with english subtitle",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Follow Grandpa Ali on a scouting adventure, with English subtitles.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "Wc1F0uamNnM",
+              "url": "https://www.youtube.com/watch?v=Wc1F0uamNnM",
+              "title": "Learn Arabic through Story for Beginners -with English Subtitles | Ali & the morning Bread| A1 level",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Arabic conversation: Learn Arabic through Story for Beginners -with English Subtitles – Ali & the morning Bread.",
               "ageBands": [
                 "6-8",
                 "9-11"
@@ -12620,6 +13837,173 @@
               "ageBands": [
                 "9-11",
                 "12-14"
+              ]
+            },
+            {
+              "youtubeId": "H3caLRYOIKM",
+              "url": "https://www.youtube.com/watch?v=H3caLRYOIKM",
+              "title": "Be Yourself كُنْ أَنْتَ | Learn Arabic Through Stories | Learn Arabic for Beginners (A1 - A2)",
+              "channel": "My Arabic Class",
+              "music": "unconfirmed",
+              "note": "A beginner story about being yourself, for listening and speaking practice.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "FXGr5VW2hPU",
+              "url": "https://www.youtube.com/watch?v=FXGr5VW2hPU",
+              "title": "4- Arabic Made Easy - Taking a Taxi - Short Stories for Beginners in Arabic",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "A beginner short story about taking a taxi.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            },
+            {
+              "youtubeId": "HOuKkpYTff0",
+              "url": "https://www.youtube.com/watch?v=HOuKkpYTff0",
+              "title": "Story 1- Learn Arabic though Short Stories and Texts - Mini - Series - Learning Arabic with Angela",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "The first lesson in a short Arabic reading and comprehension series.",
+              "ageBands": [
+                "9-11",
+                "12-14"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arabic-little-ones",
+          "title": "Arabic for little ones: numbers, colours & animals",
+          "topic": "Arabic for little ones",
+          "ageBands": [
+            "3-5",
+            "6-8",
+            "9-11"
+          ],
+          "description": "First Arabic words for young children: counting, colours, animals and shapes.",
+          "videos": [
+            {
+              "youtubeId": "tXJlD2yywq8",
+              "url": "https://www.youtube.com/watch?v=tXJlD2yywq8",
+              "title": "Learn Arabic Numbers 0-10 : Learn with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Count from 0 to 10 in Arabic.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "qMuIB30669M",
+              "url": "https://www.youtube.com/watch?v=qMuIB30669M",
+              "title": "Learn Arabic Numbers 11-  20 :  Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Practise saying the Arabic numbers from 11 to 20.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "nA_biIQ-GNc",
+              "url": "https://www.youtube.com/watch?v=nA_biIQ-GNc",
+              "title": "Day 23: Colors in Arabic: 5 Arabic Words A Day | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Learn the Arabic words for red, green, yellow and blue.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "7yKwnqUpKQw",
+              "url": "https://www.youtube.com/watch?v=7yKwnqUpKQw",
+              "title": "Learn Colors in Arabic - For Babies & Toddlers | تعلم الألوان بالعربية",
+              "channel": "Kalam Kids - Learning Islam & Arabic for Kids",
+              "music": "unconfirmed",
+              "note": "A longer colours lesson for toddlers, with English subtitles available.",
+              "ageBands": [
+                "3-5"
+              ]
+            },
+            {
+              "youtubeId": "tEDcqFAMOv4",
+              "url": "https://www.youtube.com/watch?v=tEDcqFAMOv4",
+              "title": "Learn Colors in Arabic - Arabic in 2 minutes - (English - Arabic) #6",
+              "channel": "MinArabic",
+              "music": "unconfirmed",
+              "note": "A quick review of colour words in Arabic and English.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "DYQ28fyyBWM",
+              "url": "https://www.youtube.com/watch?v=DYQ28fyyBWM",
+              "title": "Animals in Arabic | الحيوانات - Learn 50 Animal Names in Arabic (with audio and English Subtitle)",
+              "channel": "Learn Arabic with Arabinoo",
+              "music": "unconfirmed",
+              "note": "Fifty animal names with audio and English subtitles.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "SIMswhK8Je0",
+              "url": "https://www.youtube.com/watch?v=SIMswhK8Je0",
+              "title": "Learn Animals Name in Arabic - Learn Arabic Words - اسماء الحيوانات باللغة العربية || تعلم العربية",
+              "channel": "MinArabic",
+              "music": "unconfirmed",
+              "note": "A lesson on the Arabic names of common animals.",
+              "ageBands": [
+                "6-8",
+                "9-11"
+              ]
+            },
+            {
+              "youtubeId": "uaqQKFLthnM",
+              "url": "https://www.youtube.com/watch?v=uaqQKFLthnM",
+              "title": "Arabic learning for Babies & Toddlers | تعليم الأطفال اللغة العربية: الحيوانات، الأرقام، الألوان",
+              "channel": "Kalam Kids - Learning Islam & Arabic for Kids",
+              "music": "unconfirmed",
+              "note": "Another toddler lesson on Arabic numbers, animals and actions.",
+              "ageBands": [
+                "3-5"
+              ]
+            },
+            {
+              "youtubeId": "T4RSHztr19s",
+              "url": "https://www.youtube.com/watch?v=T4RSHztr19s",
+              "title": "Learn Colors, Numbers, Shapes and Animals in Arabic- Beginners: Learning Arabic with Angela",
+              "channel": "Learn Modern Standard Arabic",
+              "music": "unconfirmed",
+              "note": "A first-words lesson combining colours, numbers, shapes and animals.",
+              "ageBands": [
+                "3-5",
+                "6-8"
+              ]
+            },
+            {
+              "youtubeId": "FzXol_3xz2E",
+              "url": "https://www.youtube.com/watch?v=FzXol_3xz2E",
+              "title": "Day 26: Shapes in Arabic: 5 Arabic Words A Day | Learn Arabic with Safaa",
+              "channel": "Learn With Safaa",
+              "music": "unconfirmed",
+              "note": "Learn the Arabic words for circle, square, rectangle and triangle.",
+              "ageBands": [
+                "3-5",
+                "6-8"
               ]
             }
           ]

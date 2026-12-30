@@ -161,7 +161,7 @@ function render(){
  }):selected?selected.videos.filter(match):lists
  $('selection').hidden=!global&&!selected&&!starterMode
  $('selection').textContent=global?(favourites?'Saved videos':'Search results'):selected?[selected.title,selected.ageBand||(age?ageLabel([age]):'')].filter(Boolean).join(' · '):starterMode?'Family & age starters':''
- $('description').textContent=selected?.description||(!global&&starterMode&&!selected?'Seven original lists of 40 videos. Watch together or choose a starting age.':'')
+ $('description').textContent=selected?.description||(!global&&starterMode&&!selected?starters.length+' starter lists. Watch together or choose a starting age.':'')
  $('description').hidden=!$('description').textContent
  const pageTitle=$('selection').textContent||[tabs[tab].title,topic,age].filter(Boolean).join(' · ')
  document.title=document.querySelector('meta[name="application-name"]').content+' • '+pageTitle
@@ -281,7 +281,7 @@ document.addEventListener('click',e=>{
  else ($( 'grid').querySelector(save?'[data-save="'+save+'"]':'[data-watch="'+watch+'"]')||$('saved')).focus({preventScroll:true})
 })
 $('grid').addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true)
-Promise.all(['library.json?v=update2','starters.json','playlist-thumbnails.json'].map(async file=>{
+Promise.all(['library.json?v=update3','starters.json','playlist-thumbnails.json'].map(async file=>{
  const response=await fetch(file)
  if(!response.ok)throw Error(file)
  return response.json()
@@ -298,6 +298,13 @@ Promise.all(['library.json?v=update2','starters.json','playlist-thumbnails.json'
    for(const band of r.ageBands)byUrl.get(r.url).add(band)
   }
  }
+ const total=byUrl.size
+ const milestone=total>=1000?Math.floor(total/1000)*1000+'+':String(total)
+ $('headline').innerHTML=milestone+' video <span>library!</span>'
+ const playlistCount=tabs.reduce((n,t)=>n+t.playlists.length,0)
+ const embedded=[...byUrl.keys()].filter(url=>new URL(url).searchParams.has('list')).length
+ const fmt=n=>n.toLocaleString('en-GB')
+ $('guide').content.querySelector('#libraryTotals').textContent=fmt(playlistCount)+' collections contain '+fmt(total)+' unique links, including '+fmt(total-embedded)+' individual videos and '+fmt(embedded)+' YouTube playlists.'
  for(const p of starters)for(const r of p.videos){
   r.starter=true
   r.ageBands=bands.filter(b=>byUrl.get(r.url)?.has(b))
@@ -313,6 +320,12 @@ Promise.all(['library.json?v=update2','starters.json','playlist-thumbnails.json'
  rows.push(r)
  }
  })
+ // Follow a moved video to its new collection without losing its playback time.
+ if(resume&&!rows.some(r=>r.listId===resume.list&&r.youtubeId===resume.id)){
+  const moved=rows.find(r=>r.youtubeId===resume.id&&!r.starter)
+  resume=moved?{...resume,list:moved.listId}:null
+  remember('resume',resume)
+ }
  restore(history.state)
 }).catch(()=>{$('count').textContent='Could not load videos. Please refresh the page.'})
 document.addEventListener('keydown',event=>{

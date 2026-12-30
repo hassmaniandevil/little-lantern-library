@@ -269,3 +269,7 @@ footer{margin:40px 0;color:#546962;font-size:14px}dialog{width:min(92%,820px);ma
  #ages:has(> :nth-child(5)){grid-template-columns:1fr 1fr 1fr 1fr 1.24fr}
  #ages button[data-age="12-14"]{white-space:nowrap}
 }
+
+.hero #headline{font-size:clamp(33px,3.65vw,55px)}
+@media(max-width:850px){.hero #headline{font-size:clamp(28px,4.25vw,34px)}}
+@media(max-width:680px){.hero #headline{font-size:clamp(18px,5vw,26px)}}
