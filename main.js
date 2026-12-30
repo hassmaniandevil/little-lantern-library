@@ -128,31 +128,32 @@ $('music').onclick=()=>{only=!only;render()}
 $('top').onclick=()=>window.scrollTo(0,0)
 const modal=$('modal')
 $('close').onclick=()=>modal.close()
-modal.onclose=()=>{if(current)$("grid").querySelector(`[data-play="${current.id}"]`)?.focus();$('body').replaceChildren();current=null}
+let stopViewer
+modal.onclose=()=>{stopViewer?.();stopViewer=null;if(current)$("grid").querySelector(`[data-play="${current.id}"]`)?.focus();$('body').replaceChildren();current=null}
 $('parents').onclick=()=>{
  $('body').innerHTML=$('guide').innerHTML
  $('reset').onclick=()=>{if(confirm('Clear all watched ticks on this device? Saved videos will stay.')){watched.clear();render();persist(watched);modal.close()}}
  modal.showModal()
 }
 function play(r){
- current=r
- const src='https://www.youtube-nocookie.com/embed/'+(r.video?r.video+'?':'videoseries?list='+r.playlist+'&')+'autoplay=1&playsinline=1&rel=0'
- $('body').innerHTML='<h2 id="heading" dir="auto">'+esc(r.title)+'</h2><iframe title="YouTube player" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="'+src+'"></iframe><p>'+esc([r.channel,r.duration,r.ageBands&&ageLabel(r.ageBands),r.flag].filter(Boolean).join(' · '))+'</p><p>'+esc(r.note)+'</p><div class="actions"><button class="primary" data-watch="'+r.id+'"></button><a target="_blank" rel="noopener" href="'+esc(r.url)+'">Open on YouTube ↗</a></div>'
- const position=visibleVideos.indexOf(r)
- if(visibleVideos.length>1&&position>=0){
-  const controls=document.createElement('div')
-  controls.className='sequence'
-  controls.innerHTML='<button id="prev" class="outline">← Previous</button><span>'+(position+1)+' of '+visibleVideos.length+'</span><button id="next" class="outline">Next →</button>'
-  $('body').append(controls)
-  $('prev').disabled=position===0
-  $('next').disabled=position===visibleVideos.length-1
-  $('prev').onclick=()=>play(visibleVideos[position-1])
-  $('next').onclick=()=>play(visibleVideos[position+1])
- }
- updateWatch()
- if(!modal.open)modal.showModal()
- else {$('heading').tabIndex=-1;$('heading').focus()}
- modal.scrollTop=0
+ const queue=visibleVideos.slice()
+ $('body').innerHTML=`<h2 id="heading" aria-live="polite"></h2>
+ <div id="screen"></div>
+ <div id="notice"><span role="status" id="playerMessage"></span><button id="retry">Try again</button></div>
+ <div class="sequence"><button id="prev" class="outline">← Previous</button><span id="position"></span><button id="next" class="outline">Next →</button></div>
+ <div class="actions"><button class="primary" id="mark"></button><label><input type="checkbox" id="autoplay" checked> Autoplay next</label></div>
+ <p id="videoInfo"></p><p id="videoNote"></p>`
+ modal.showModal()
+ stopViewer=createViewer(queue,queue.indexOf(r),item=>{
+  current=item
+  $('heading').textContent=item.title
+  $('heading').dir='auto'
+  $('videoInfo').textContent=[item.channel,item.duration,item.ageBands&&ageLabel(item.ageBands),item.flag].filter(Boolean).join(' · ')
+  $('videoNote').textContent=item.note
+  $('mark').dataset.watch=item.id
+  updateWatch()
+  modal.scrollTop=0
+ })
 }
 function updateWatch(){
  const b=modal.querySelector('[data-watch]'),d=watched.has(current.url)
