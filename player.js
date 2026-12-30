@@ -13,13 +13,22 @@ function youtubeApi(){
  return apiPromise
 }
 
-function createViewer(queue,start,showItem){
+function createViewer(queue,start,showItem,offset,save){
  let index=start,player=null,frame=null,skipTimer,loadTimer,playing=false,ready=false,skipping=false
  const message=document.getElementById('playerMessage')
  const slot=document.getElementById('screen')
  const previous=document.getElementById('prev'),next=document.getElementById('next')
  const autoplay=document.getElementById('autoplay')
+ function checkpoint(){
+  if(!ready||!playing||skipping)return
+  const seconds=Math.floor(player.getCurrentTime())
+  if(seconds>0&&Number.isFinite(seconds))save(queue[index],seconds,queue[index].playlist?Math.max(0,player.getPlaylistIndex()):0)
+ }
+ const timer=setInterval(checkpoint,4000)
+ window.addEventListener('pagehide',checkpoint)
+ document.addEventListener('visibilitychange',checkpoint)
  function clear(){
+  checkpoint()
   clearTimeout(loadTimer);clearTimeout(skipTimer)
   ready=false;playing=false;skipping=false
   const old=player
@@ -47,6 +56,7 @@ function createViewer(queue,start,showItem){
  }
  function state(event){
   if(event.target!==player||skipping)return
+  if(event.data===2)checkpoint()
   if(event.data===3){
    clearTimeout(loadTimer)
    loadTimer=setTimeout(()=>{message.textContent='Still loading. You can retry or choose another video.'},15000)
@@ -61,6 +71,7 @@ function createViewer(queue,start,showItem){
    const items=player.getPlaylist()
    if(items?.length&&player.getPlaylistIndex()<items.length-1)return
   }
+  save(queue[index],null)
   if(index+1===queue.length){message.textContent='You’ve reached the end of this list.';return}
   if(autoplay.checked)go(index+1,true)
   else message.textContent='Choose Next when you’re ready.'
@@ -69,6 +80,11 @@ function createViewer(queue,start,showItem){
   const src=new URL('https://www.youtube-nocookie.com/embed/'+(item.playlist?'videoseries':item.video))
   if(item.playlist)src.searchParams.set('list',item.playlist)
   for(const [key,value] of Object.entries({playsinline:1,rel:0,modestbranding:1,autoplay:1,enablejsapi:1,origin:location.origin}))src.searchParams.set(key,value)
+  if(offset?.id===item.youtubeId){
+   src.searchParams.set('start',offset.seconds)
+   if(item.playlist&&offset.part)src.searchParams.set('index',offset.part)
+  }
+  offset=null
   const iframe=document.createElement('iframe')
   iframe.title='YouTube player'
   iframe.referrerPolicy='strict-origin-when-cross-origin'
@@ -116,5 +132,10 @@ function createViewer(queue,start,showItem){
  next.onclick=()=>go(index+1)
  document.getElementById('retry').onclick=()=>go(index)
  go(start)
- return clear
+ return ()=>{
+  clearInterval(timer)
+  window.removeEventListener('pagehide',checkpoint)
+  document.removeEventListener('visibilitychange',checkpoint)
+  clear()
+ }
 }
