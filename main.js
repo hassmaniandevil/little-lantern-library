@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id)
 const paths={
+ family:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M13 7a4 4 0 1 1-8 0a4 4 0 0 1 8 0M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75',
  search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0',
  heart:'M12 21S2 15 2 8.5C2 3 9 1 12 6C15 1 22 3 22 8.5C22 15 12 21 12 21Z',
  info:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 11v6M12 7v.3',
@@ -24,7 +25,7 @@ const watched=read('watched'),saved=read('saved')
 function persist(set){try{localStorage.setItem('lantern-'+(set===saved?'saved':'watched'),JSON.stringify([...set]))}catch{$('count').textContent='Storage unavailable. Changes last until reload.'}}
 let tabs=[],rows=[],tab=0,age='',topic='',active=null,only=false,favourites=false,current
 const bands=['3-5','6-8','9-11','12-14']
-let starters=[],starterMode=false
+let starters=[],starterMode=false,directFamily=false,visibleVideos=[]
 const range=a=>a.replace('-','–')
 const ageLabel=values=>'Ages '+values.map(range).join(', ')
 const acceptsAge=r=>!age||r.ageBands.includes(age)
@@ -71,14 +72,14 @@ function render(){
  b.setAttribute('aria-selected',!global&&!starterMode&&tab===i);b.tabIndex=i===tab?0:-1
  })
  document.querySelectorAll('[data-age]').forEach(b=>b.setAttribute('aria-pressed',age===b.dataset.age))
- $('ages').hidden=$('topics').hidden=$('starters').hidden=global||!!selected||starterMode
+ $('family').hidden=$('ages').hidden=$('topics').hidden=$('starters').hidden=global||!!selected||starterMode
  $('back').hidden=!global&&!selected&&!starterMode
- $('back').textContent=selected?(starterMode?'← Starter lists':'← Back to playlists'):'← Browse playlists'
+ $('back').textContent=selected&&!directFamily?(starterMode?'← Starter lists':'← Back to playlists'):'← Browse playlists'
  $('music').setAttribute('aria-pressed',only)
  $('saved').setAttribute('aria-pressed',favourites)
  const seen=new Set()
  const list=global?rows.filter(r=>{
- if(!r.ageBands)return false
+ if(r.starter)return false
  if(favourites&&!saved.has(r.url)||!match(r)||q&&![r.title,r.channel,r.note,r.topic,r.collection].join(' ').toLowerCase().includes(q)||seen.has(r.url))return false
  seen.add(r.url);return true
  }):selected?selected.videos.filter(match):lists
@@ -89,12 +90,13 @@ function render(){
  const pageTitle=$('selection').textContent||[tabs[tab].title,topic,age].filter(Boolean).join(' · ')
  document.title=document.querySelector('meta[name="application-name"]').content+' • '+pageTitle
  const n=list.length,isVideo=global||!!selected
+ visibleVideos=isVideo?list:[]
  $('count').textContent=n+(isVideo?' video':' playlist')+(n===1?'':'s')
  $('progress').innerHTML=isVideo?progress(list):''
  $('grid').innerHTML=list.map(isVideo?card:cover).join('')||'<div class="empty"><h3>'+(favourites&&!saved.size?'No saved videos yet':'No matches')+'</h3><p>'+(favourites&&!saved.size?'Tap the heart on any video to save it here.':'Try another collection or clear your filters.')+'</p><button class="primary" id="clear">Browse all playlists</button></div>'
 }
 function browse(i){
- starterMode=false;tab=i;active=null;favourites=false;$('query').value='';topic='';controls();render()
+ directFamily=false;starterMode=false;tab=i;active=null;favourites=false;$('query').value='';topic='';controls();render()
 }
 $('tabs').onclick=e=>{
  const b=e.target.closest('button');if(!b)return
@@ -107,21 +109,26 @@ $('tabs').onkeydown=e=>{
 }
 $('ages').onclick=e=>{const b=e.target.closest('button');if(b){age=b.dataset.age;refreshTopics();render()}}
 $('topics').onchange=e=>{topic=e.target.value;render()}
-$('starters').onclick=()=>{starterMode=true;render();$('back').focus()}
-$('query').oninput=()=>{starterMode=false;favourites=false;active=null;render()}
-$('saved').onclick=()=>{starterMode=false;favourites=!favourites;active=null;$('query').value='';render()}
+$('family').onclick=()=>{
+ directFamily=true;starterMode=true;active=0;render()
+ $('back').focus({preventScroll:true});$('library').scrollIntoView()
+}
+$('starters').onclick=()=>{directFamily=false;starterMode=true;render();$('back').focus()}
+$('query').oninput=()=>{directFamily=false;starterMode=false;favourites=false;active=null;render()}
+$('saved').onclick=()=>{directFamily=false;starterMode=false;favourites=!favourites;active=null;$('query').value='';render()}
 $('back').onclick=()=>{
- const previous=active
- if(previous===null)starterMode=false
+ const previous=active,fromFamily=directFamily
+ if(previous===null||fromFamily)starterMode=false
+ directFamily=false
  active=null;favourites=false;$('query').value='';render()
- const target=document.querySelector('[data-list="'+previous+'"]')||$('tab'+tab)
+ const target=fromFamily?$('family'):document.querySelector('[data-list="'+previous+'"]')||$('tab'+tab)
  target.focus({preventScroll:true});target.scrollIntoView({block:'center'})
 }
 $('music').onclick=()=>{only=!only;render()}
 $('top').onclick=()=>window.scrollTo(0,0)
 const modal=$('modal')
 $('close').onclick=()=>modal.close()
-modal.onclose=()=>{if(current)$("grid").querySelector(`[data-play="${current.id}"]`)?.focus({preventScroll:true});$('body').replaceChildren();current=null}
+modal.onclose=()=>{if(current)$("grid").querySelector(`[data-play="${current.id}"]`)?.focus();$('body').replaceChildren();current=null}
 $('parents').onclick=()=>{
  $('body').innerHTML=$('guide').innerHTML
  $('reset').onclick=()=>{if(confirm('Clear all watched ticks on this device? Saved videos will stay.')){watched.clear();render();persist(watched);modal.close()}}
@@ -131,7 +138,21 @@ function play(r){
  current=r
  const src='https://www.youtube-nocookie.com/embed/'+(r.video?r.video+'?':'videoseries?list='+r.playlist+'&')+'autoplay=1&playsinline=1&rel=0'
  $('body').innerHTML='<h2 id="heading" dir="auto">'+esc(r.title)+'</h2><iframe title="YouTube player" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen src="'+src+'"></iframe><p>'+esc([r.channel,r.duration,r.ageBands&&ageLabel(r.ageBands),r.flag].filter(Boolean).join(' · '))+'</p><p>'+esc(r.note)+'</p><div class="actions"><button class="primary" data-watch="'+r.id+'"></button><a target="_blank" rel="noopener" href="'+esc(r.url)+'">Open on YouTube ↗</a></div>'
- updateWatch();modal.showModal();modal.scrollTop=0
+ const position=visibleVideos.indexOf(r)
+ if(visibleVideos.length>1&&position>=0){
+  const controls=document.createElement('div')
+  controls.className='sequence'
+  controls.innerHTML='<button id="prev" class="outline">← Previous</button><span>'+(position+1)+' of '+visibleVideos.length+'</span><button id="next" class="outline">Next →</button>'
+  $('body').append(controls)
+  $('prev').disabled=position===0
+  $('next').disabled=position===visibleVideos.length-1
+  $('prev').onclick=()=>play(visibleVideos[position-1])
+  $('next').onclick=()=>play(visibleVideos[position+1])
+ }
+ updateWatch()
+ if(!modal.open)modal.showModal()
+ else {$('heading').tabIndex=-1;$('heading').focus()}
+ modal.scrollTop=0
 }
 function updateWatch(){
  const b=modal.querySelector('[data-watch]'),d=watched.has(current.url)
@@ -160,7 +181,20 @@ Promise.all(['library.json?v=4','starters.json','playlist-thumbnails.json'].map(
 })).then(([data,original,thumbs])=>{
  tabs=data.tabs
  starters=original
- for(const t of tabs)t.title+=' learning'
+ // Starter items have no age metadata. Use all bands explicitly assigned
+ // to the same URL in the main library, retaining each topic's own tags.
+ const byUrl=new Map()
+ for(const t of tabs){
+  t.title+=' learning'
+  for(const p of t.playlists)for(const r of p.videos){
+   if(!byUrl.has(r.url))byUrl.set(r.url,new Set())
+   for(const band of r.ageBands)byUrl.get(r.url).add(band)
+  }
+ }
+ for(const p of starters)for(const r of p.videos){
+  r.starter=true
+  r.ageBands=bands.filter(b=>byUrl.get(r.url)?.has(b))
+ }
  for(const lists of [...tabs.map(t=>t.playlists),starters])lists.forEach((p,index)=>{
  p.index=index
  for(const r of p.videos){

@@ -101,3 +101,21 @@ footer{margin:40px 0;color:#546962;font-size:14px}dialog{width:min(92%,820px);ma
 #ages button:nth-child(n+2) svg{width:26px;height:26px}
 .desc strong{overflow-wrap:anywhere}
 }
+#family{background:#ffe4a3;color:#4c3615;border:1px solid #f1c975;border-radius:28px;padding:10px 17px}
+#family:hover{background:#ffd377}
+.sequence{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px;margin-top:16px;font-size:15px}
+.sequence button:disabled{opacity:.48;cursor:default}
+@media(max-width:900px){
+.toolbar:has(#family:not([hidden])){display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#family,#starters,#topics,#music{font-size:14px}
+#starters{margin:0}
+#family{grid-area:1/1;padding:6px;gap:6px}
+#starters{grid-area:1/2}
+#topics{grid-area:2/1;max-width:100%;width:100%;min-width:0}
+#music{justify-self:end}
+}
+@media(max-width:420px){
+#family,#starters,#topics,#music,.sequence{font-size:13px}
+.sequence .outline{padding:7px 10px}
+}
+@media(max-width:360px){#family i{display:none}.sequence .outline{padding:6px}}
