@@ -156,8 +156,8 @@ function render(){
  const seen=new Set()
  const list=global?rows.filter(r=>{
  if(r.starter)return false
- if(favourites&&!saved.has(r.url)||!match(r)||q&&![r.title,r.channel,r.note,r.topic,r.collection].join(' ').toLowerCase().includes(q)||seen.has(r.url))return false
- seen.add(r.url);return true
+ if(favourites&&!saved.has(r.url)||!match(r)||q&&![r.title,r.channel,r.note,r.topic,r.collection].join(' ').toLowerCase().includes(q)||seen.has(r.youtubeId))return false
+ seen.add(r.youtubeId);return true
  }):selected?selected.videos.filter(match):lists
  $('selection').hidden=!global&&!selected&&!starterMode
  $('selection').textContent=global?(favourites?'Saved videos':'Search results'):selected?[selected.title,selected.ageBand||(age?ageLabel([age]):'')].filter(Boolean).join(' · '):starterMode?'Family & age starters':''
@@ -281,7 +281,7 @@ document.addEventListener('click',e=>{
  else ($( 'grid').querySelector(save?'[data-save="'+save+'"]':'[data-watch="'+watch+'"]')||$('saved')).focus({preventScroll:true})
 })
 $('grid').addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true)
-Promise.all(['library.json?v=update3','starters.json','playlist-thumbnails.json'].map(async file=>{
+Promise.all(['library.json?v=update4','starters.json?v=update4','playlist-thumbnails.json'].map(async file=>{
  const response=await fetch(file)
  if(!response.ok)throw Error(file)
  return response.json()
@@ -290,24 +290,43 @@ Promise.all(['library.json?v=update3','starters.json','playlist-thumbnails.json'
  starters=original
  // Starter items have no age metadata. Use all bands explicitly assigned
  // to the same URL in the main library, retaining each topic's own tags.
- const byUrl=new Map()
+ const byId=new Map(),validUrls=new Set()
+ function distinct(list){
+  const seen=new Set()
+  return list.filter(r=>{
+   if(seen.has(r.youtubeId))return false
+   seen.add(r.youtubeId);return true
+  })
+ }
  for(const t of tabs){
   t.title+=' learning'
-  for(const p of t.playlists)for(const r of p.videos){
-   if(!byUrl.has(r.url))byUrl.set(r.url,new Set())
-   for(const band of r.ageBands)byUrl.get(r.url).add(band)
+  for(const p of t.playlists){
+   p.videos=distinct(p.videos)
+   for(const r of p.videos){
+    validUrls.add(r.url)
+    if(!byId.has(r.youtubeId))byId.set(r.youtubeId,new Set())
+    for(const band of r.ageBands)byId.get(r.youtubeId).add(band)
+   }
   }
  }
- const total=byUrl.size
+ for(const set of [saved,watched]){
+  const size=set.size
+  for(const url of set)if(!validUrls.has(url))set.delete(url)
+  if(size!==set.size)persist(set)
+ }
+ const total=byId.size
  const milestone=total>=1000?Math.floor(total/1000)*1000+'+':String(total)
  $('headline').innerHTML=milestone+' video <span>library!</span>'
  const playlistCount=tabs.reduce((n,t)=>n+t.playlists.length,0)
- const embedded=[...byUrl.keys()].filter(url=>new URL(url).searchParams.has('list')).length
+ const embedded=[...validUrls].filter(url=>new URL(url).searchParams.has('list')).length
  const fmt=n=>n.toLocaleString('en-GB')
  $('guide').content.querySelector('#libraryTotals').textContent=fmt(playlistCount)+' collections contain '+fmt(total)+' unique links, including '+fmt(total-embedded)+' individual videos and '+fmt(embedded)+' YouTube playlists.'
+ for(const p of starters){
+  p.videos=distinct(p.videos.filter(r=>byId.has(r.youtubeId)&&validUrls.has(r.url)))
+ }
  for(const p of starters)for(const r of p.videos){
   r.starter=true
-  r.ageBands=bands.filter(b=>byUrl.get(r.url)?.has(b))
+  r.ageBands=bands.filter(b=>byId.get(r.youtubeId)?.has(b))
  }
  for(const lists of [...tabs.map(t=>t.playlists),starters])lists.forEach((p,index)=>{
  p.index=index
