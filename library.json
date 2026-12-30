@@ -1,0 +1,2550 @@
+{
+ "tabs": [
+  {
+   "id": "islamic",
+   "title": "Islamic learning",
+   "playlists": [
+    {
+     "topic": "Prophets’ stories",
+     "ageBand": "Watch together",
+     "title": "Prophets’ stories",
+     "videos": [
+      {
+       "title": "The Story of Prophet Adam (AS) 🌟 | Full Animated Movie for Kids",
+       "url": "https://www.youtube.com/watch?v=1-nA03s8a44",
+       "duration": "15 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A full animated telling of the story of Adam (AS), the first prophet, for a family film session."
+      },
+      {
+       "title": "🐜 The Story of Prophet Suleiman and the Ants + Song",
+       "url": "https://www.youtube.com/watch?v=ZzuYOB8a3O4",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Suleiman (AS) hears the ants, a short story about noticing even the smallest creatures."
+      },
+      {
+       "title": "The Story Of Musa (AS) & Pharaoh",
+       "url": "https://www.youtube.com/watch?v=WjjIMBdLbCk",
+       "duration": "8 min",
+       "channel": "One Islam Productions",
+       "music": "Unconfirmed",
+       "note": "Musa (AS) and Pharaoh in a compact telling."
+      },
+      {
+       "title": "Prophet Stories ISHAQ (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 10",
+       "url": "https://www.youtube.com/watch?v=lCW3vBTh4hE",
+       "duration": "6 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "No",
+       "note": "The story of Ishaq (AS)."
+      },
+      {
+       "title": "Prophet Stories ISMAIL (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 08",
+       "url": "https://www.youtube.com/watch?v=_nKqgSky4Sg",
+       "duration": "8 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "No",
+       "note": "The story of Ismail (AS)."
+      }
+     ]
+    },
+    {
+     "topic": "Prophets’ stories",
+     "ageBand": "Ages 4–6",
+     "title": "Prophets’ stories",
+     "videos": [
+      {
+       "title": "NEW - Zaky's 25 Prophets Song",
+       "url": "https://www.youtube.com/watch?v=6EXrjclUOEQ",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "No",
+       "note": "A song introducing the 25 prophets named in the Quran."
+      },
+      {
+       "title": "Storytime 2 - The Story of Prophet Abraham (Ibrahim) with Zaky",
+       "url": "https://www.youtube.com/watch?v=U7af2isLy0E",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A short, gentle introduction to Ibrahim (AS)."
+      },
+      {
+       "title": "The Story of Zamzam with Zaky",
+       "url": "https://www.youtube.com/watch?v=MlqbMKZlM2U",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "How the well of Zamzam began to flow."
+      },
+      {
+       "title": "Ibrahim & Ismail (as) build the Kaaba in Makkah | Storytime with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=EuPHP9rHYTg",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Ibrahim and Ismail (AS) build the Kaaba together."
+      },
+      {
+       "title": "Nasheed - Prophet Yunus (Jonah) Song for Children with Zaky",
+       "url": "https://www.youtube.com/watch?v=CSoCd1Q-z_8",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "No",
+       "note": "The story of Yunus (AS), told as a song."
+      },
+      {
+       "title": "🐜 The Story of Prophet Suleiman and the Ants + Song",
+       "url": "https://www.youtube.com/watch?v=ZzuYOB8a3O4",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Suleiman (AS) and the ants."
+      },
+      {
+       "title": "Prophet Stories Idris (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 02",
+       "url": "https://www.youtube.com/watch?v=wR7cN4Aj3eQ",
+       "duration": "3 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A very short story about Idris (AS)."
+      },
+      {
+       "title": "Prophet Stories ISHAQ (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 10",
+       "url": "https://www.youtube.com/watch?v=lCW3vBTh4hE",
+       "duration": "6 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "No",
+       "note": "The story of Ishaq (AS)."
+      },
+      {
+       "title": "Prophet Stories ISMAIL (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 08",
+       "url": "https://www.youtube.com/watch?v=_nKqgSky4Sg",
+       "duration": "8 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "No",
+       "note": "The story of Ismail (AS)."
+      },
+      {
+       "title": "Prophet Stories YAQUB (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 11",
+       "url": "https://www.youtube.com/watch?v=gzszSxjeRzA",
+       "duration": "9 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "No",
+       "note": "The story of Yaqub (AS)."
+      },
+      {
+       "title": "Prophet Stories YASA / ELISHA (AS) | Islamic Cartoon | Quran Stories | Islamic Kids Videos - Ep 22",
+       "url": "https://www.youtube.com/watch?v=e68MMjpCEIE",
+       "duration": "6 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Al-Yasa (AS)."
+      },
+      {
+       "title": "Prophet Stories DHUL KIFL (AS) | Islamic Cartoon | Quran Stories | Islamic Children Videos - Ep 24",
+       "url": "https://www.youtube.com/watch?v=yUfh3dEZVdY",
+       "duration": "6 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Dhul-Kifl (AS)."
+      },
+      {
+       "title": "It's Quiztime with Zaky - Prophet Yunus",
+       "url": "https://www.youtube.com/watch?v=94l-zG2l06k",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A Yunus (AS) quiz to see what he remembers."
+      },
+      {
+       "title": "Nasheed - Prophet Yunus (with Arabic Text)",
+       "url": "https://www.youtube.com/watch?v=JkC3SCtGV24",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Another nasheed about Yunus (AS), with Arabic text."
+      }
+     ]
+    },
+    {
+     "topic": "Prophets’ stories",
+     "ageBand": "Ages 7–10",
+     "title": "Prophets’ stories",
+     "videos": [
+      {
+       "title": "The Story of Prophet Adam (as) with Zaky - The First Man | HD",
+       "url": "https://www.youtube.com/watch?v=T8GrguVA1zM",
+       "duration": "9 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "The story of Adam (AS), told with Zaky."
+      },
+      {
+       "title": "The Story of Prophet Nuh (Noah) with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=ROx9i2Sc52Y",
+       "duration": "9 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Nuh (AS) and his people."
+      },
+      {
+       "title": "Prophet Ibrahim Smashes the Idols - Storytime with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=VUYCSDU1N24",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Ibrahim (AS) challenges his people's worship of idols."
+      },
+      {
+       "title": "Prophet Stories YUSUF (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 12",
+       "url": "https://www.youtube.com/watch?v=2EDI8RCNWjo",
+       "duration": "31 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The longer story of Yusuf (AS); split it into two sittings if needed."
+      },
+      {
+       "title": "The Story Of Musa (AS) & Pharaoh",
+       "url": "https://www.youtube.com/watch?v=WjjIMBdLbCk",
+       "duration": "8 min",
+       "channel": "One Islam Productions",
+       "music": "Unconfirmed",
+       "note": "Musa (AS) confronting Pharaoh."
+      },
+      {
+       "title": "Prophet Stories HUD (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 04",
+       "url": "https://www.youtube.com/watch?v=o4tcfC9LArs",
+       "duration": "9 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Hud (AS)."
+      },
+      {
+       "title": "Prophet Stories SALIH (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - Ep 05",
+       "url": "https://www.youtube.com/watch?v=_RUNc_lZBVA",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Salih (AS) and the camel."
+      },
+      {
+       "title": "Prophet Stories DAWUD / DAVID (AS) | Islamic Cartoon | Quran Stories | Islamic Kids Videos - Ep 19",
+       "url": "https://www.youtube.com/watch?v=9g4IrfSqG0c",
+       "duration": "17 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Dawud (AS)."
+      },
+      {
+       "title": "Prophet Stories SULAIMAN / SOLOMON (AS) | Islamic Cartoon | Quran Stories | Islamic Videos - Ep 20",
+       "url": "https://www.youtube.com/watch?v=Y2Z-Eo0MTgk",
+       "duration": "25 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A longer film about Suleiman (AS)."
+      },
+      {
+       "title": "Prophet Stories AYUB (AS) | Islamic Cartoon | Quran Stories | Islamic Children Kids Videos - 13",
+       "url": "https://www.youtube.com/watch?v=bXEaa5VbTU8",
+       "duration": "13 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Ayyub (AS), known for patience during hardship."
+      },
+      {
+       "title": "Prophet Stories ZAKARIYA / ZECHARIAH (AS) | Islamic Cartoon | Quran Stories | Islamic Videos - EP 29",
+       "url": "https://www.youtube.com/watch?v=CzAjhUZxsk4",
+       "duration": "15 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The story of Zakariya (AS)."
+      },
+      {
+       "title": "Musa & Khidr's Journey of Wisdom | Stories from the Quran - Kahf | Islamic Stories | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=HpBoCoJwNmI",
+       "duration": "8 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Musa (AS) and the lessons of his journey with Khidr."
+      }
+     ]
+    },
+    {
+     "topic": "Seerah",
+     "ageBand": "Watch together",
+     "title": "Seerah",
+     "videos": [
+      {
+       "title": "The Story of the Army of Elephants by ZAKY",
+       "url": "https://www.youtube.com/watch?v=yzLtVMzrgU4",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "The army of elephants and the protection of the Kaaba, around the time of the Prophet's birth."
+      },
+      {
+       "title": "Sirah Nabawiyyah Ep 5: The Shepherd 🐑 | From The Makers of Omar & Hana",
+       "url": "https://www.youtube.com/watch?v=dep-vzTgacM",
+       "duration": "9 min",
+       "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+       "music": "Unconfirmed",
+       "note": "The Prophet Muhammad ﷺ as a young shepherd, from the makers of Omar & Hana."
+      },
+      {
+       "title": "Sirah Nabawiyyah | The Rebuild: Why the Ka'abah Almost Collapsed! 🕋💥 (Episode 8) | Durioo Originals",
+       "url": "https://www.youtube.com/watch?v=gtxWVN4WLIk",
+       "duration": "11 min",
+       "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+       "music": "Unconfirmed",
+       "note": "How the Prophet ﷺ helped settle a dispute while the Kaaba was being rebuilt."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Menk | Hijrah of the The Prophet PBUH | Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=Op22Sy7sRSQ",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Mufti Menk explains the Hijrah with Omar & Hana."
+      }
+     ]
+    },
+    {
+     "topic": "Seerah",
+     "ageBand": "Ages 4–6",
+     "title": "Seerah",
+     "videos": [
+      {
+       "title": "Who is Muhammad? - Learning with Zaky Series",
+       "url": "https://www.youtube.com/watch?v=0BsZt69B91Q",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A simple answer to who the Prophet Muhammad ﷺ was."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Ismail Menk | Birth of the prophet S.A.W | Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=xWIo4ruTGPU",
+       "duration": "3 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "The birth of the Prophet ﷺ, with Mufti Ismail Menk."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Ismail Menk | Family of the Prophet S.A.W | Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=2NeBcmdQb1w",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Meet the Prophet's ﷺ family."
+      },
+      {
+       "title": "Kazwa Explores the Cave of Hira | Mountain of Light 🐫",
+       "url": "https://www.youtube.com/watch?v=LMrxS8F4_H0",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Kazwa the camel visits the mountain where the Cave of Hira is."
+      },
+      {
+       "title": "I LOVE Muhammad (saws) - Zaky Song!",
+       "url": "https://www.youtube.com/watch?v=bSaFYlIZOs4",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "No",
+       "note": "Finish with a song about loving the Prophet ﷺ and following his example."
+      },
+      {
+       "title": "The Story of the Army of Elephants by ZAKY",
+       "url": "https://www.youtube.com/watch?v=yzLtVMzrgU4",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "The army of elephants and the protection of the Kaaba."
+      },
+      {
+       "title": "Sirah Nabawiyyah Ep 5: The Shepherd 🐑 | From The Makers of Omar & Hana",
+       "url": "https://www.youtube.com/watch?v=dep-vzTgacM",
+       "duration": "9 min",
+       "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+       "music": "Unconfirmed",
+       "note": "The Prophet Muhammad ﷺ as a young shepherd."
+      },
+      {
+       "title": "The Prophet's Life | Omar & Hana English | Islamic Series & Songs For Kids",
+       "url": "https://www.youtube.com/watch?v=SdBSZsXO554",
+       "duration": "6 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "A short overview of the Prophet's life with Omar & Hana."
+      },
+      {
+       "title": "Mawlid Special | 5 Facts About Rasulullah | Omar & Hana Islamic Cartoons for Kids",
+       "url": "https://www.youtube.com/watch?v=L3RrSy4HuJk",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Five quick facts about the Prophet Muhammad ﷺ."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Menk | Hijrah of the The Prophet PBUH | Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=Op22Sy7sRSQ",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "A short explanation of the Hijrah with Mufti Menk."
+      },
+      {
+       "title": "It's Quiz Time With Zaky - 1 - Prophet Muhammad (SAWS)",
+       "url": "https://www.youtube.com/watch?v=rpe4bB5UZ6s",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A quiz about the Prophet Muhammad ﷺ."
+      },
+      {
+       "title": "(No Instrument) The Prophet's My Hero | Islamic Songs & Series for Kids | Omar Hana English",
+       "url": "https://www.youtube.com/watch?v=kdfInNBmPVk",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "A song about the Prophet ﷺ, labelled as having no instruments."
+      }
+     ]
+    },
+    {
+     "topic": "Seerah",
+     "ageBand": "Ages 7–10",
+     "title": "Seerah",
+     "videos": [
+      {
+       "title": "Childhood | Muhammad Story Ep 2 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=lNP_QsSQkoA",
+       "duration": "13 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Begin the seerah with the childhood of the Prophet Muhammad ﷺ."
+      },
+      {
+       "title": "First Revelation | Muhammad Story Ep 4 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=AMLf4LfE_AM",
+       "duration": "13 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The first revelation in the Cave of Hira."
+      },
+      {
+       "title": "The First Muslims | Muhammad Story Ep 5 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=dvYzs6aDSfM",
+       "duration": "11 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The first people to accept Islam."
+      },
+      {
+       "title": "The First Migration | Muhammad Story Ep 8 | Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=VPrROFaLoEA",
+       "duration": "11 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The first migration, when early Muslims sought safety in Abyssinia."
+      },
+      {
+       "title": "Black Muslim Heroes: 1st Muslim King - Najashi Ashamah (The Negus) | Black History Month in Islam",
+       "url": "https://www.youtube.com/watch?v=DM2aYF5N-Ss",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Al-Najashi, the king of Abyssinia who gave refuge to the early Muslims."
+      },
+      {
+       "title": "The Miraculous Night Journey - Amazing Story!",
+       "url": "https://www.youtube.com/watch?v=jSwNbuazyG0",
+       "duration": "7 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "The Night Journey of the Prophet ﷺ."
+      },
+      {
+       "title": "Prophet Enter Madina | Muhammad Story Ep 18 || Prophet stories for kids : iqra cartoon Islamic",
+       "url": "https://www.youtube.com/watch?v=ZBff8J75s7c",
+       "duration": "16 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Hijrah ends with the Prophet's ﷺ arrival in Madinah."
+      },
+      {
+       "title": "Makkah Victory: Prophet Stories Muhammad (s) Ep 46 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=oTWaFnr6Y8Y",
+       "duration": "14 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The return to Makkah and its conquest."
+      },
+      {
+       "title": "Family Background | Muhammad Story Ep 01 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=lYibnBoD6fk",
+       "duration": "11 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Prophet's family background, the opening episode of IQRA's seerah series."
+      },
+      {
+       "title": "Young Life | Muhammad Story Ep 3 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=opijK69R7o0",
+       "duration": "14 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Prophet's early life."
+      },
+      {
+       "title": "Sirah Nabawiyyah | The Rebuild: Why the Ka'abah Almost Collapsed! 🕋💥 (Episode 8) | Durioo Originals",
+       "url": "https://www.youtube.com/watch?v=gtxWVN4WLIk",
+       "duration": "11 min",
+       "channel": "Durioo+ Muslim Kid Content by Makers of Omar Hana",
+       "music": "Unconfirmed",
+       "note": "How the Prophet ﷺ settled the dispute over rebuilding the Kaaba."
+      },
+      {
+       "title": "Hamza & Umar (r) Become Muslim | Muhammad Story Ep 9 || Prophet stories for kids : iqra cartoon",
+       "url": "https://www.youtube.com/watch?v=Rvzs7MIVT18",
+       "duration": "15 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Hamza and Umar (RA) become Muslim."
+      },
+      {
+       "title": "The Moon split | Muhammad Story Ep 13 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=JrSo0V9Ta4s",
+       "duration": "9 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The splitting of the moon."
+      },
+      {
+       "title": "First Muslims from Madina | Muhammad Story Ep 15 || Prophet stories for kids iqra cartoon Islamic",
+       "url": "https://www.youtube.com/watch?v=36gBNdHYLbE",
+       "duration": "12 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The first Muslims from Madinah."
+      },
+      {
+       "title": "Prophet's escape | Muhammad Story Ep 17 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=eBJBztVbOZQ",
+       "duration": "18 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Prophet ﷺ leaves Makkah for Madinah."
+      },
+      {
+       "title": "Medina's welcome | Muhammad Story Ep 19 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=xmTpqOjSgDA",
+       "duration": "16 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Madinah welcomes the Prophet ﷺ."
+      },
+      {
+       "title": "Muslims Life in Madina | Muhammad Story Ep 20 || Prophet stories for kids : iqra cartoon Islamic",
+       "url": "https://www.youtube.com/watch?v=OmgoVnWmm50",
+       "duration": "12 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "How the Muslims began life in Madinah."
+      },
+      {
+       "title": "Digging The Trench || Muhammad Story Ep 30 || Prophet stories for kids : iqra cartoon",
+       "url": "https://www.youtube.com/watch?v=IL-IJOYg6GE",
+       "duration": "14 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Muslims work together to dig the trench."
+      }
+     ]
+    },
+    {
+     "topic": "Seerah",
+     "ageBand": "Ages 11–13",
+     "title": "Seerah",
+     "videos": [
+      {
+       "title": "What Arabia Was Like Before Islam?",
+       "url": "https://www.youtube.com/watch?v=7YWKpa-5S9Y",
+       "duration": "6 min",
+       "channel": "One Islam Productions",
+       "music": "Unconfirmed",
+       "note": "The setting in Arabia before Islam began."
+      },
+      {
+       "title": "Growing up in Makkah | Prophet Muhammad's ﷺ Hajj Story Ep. 1",
+       "url": "https://www.youtube.com/watch?v=UXvuza99T4s",
+       "duration": "15 min",
+       "channel": "Yaqeen Institute",
+       "music": "Unconfirmed",
+       "note": "Yaqeen's Dr Omar Suleiman on the Prophet's ﷺ early life in Makkah."
+      },
+      {
+       "title": "Miraj & Isra | Muhammad Story Ep 14 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=f59ktgGYw_w",
+       "duration": "16 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Isra and Mi'raj, the Night Journey and ascension."
+      },
+      {
+       "title": "Attack : Battle of Khandaq/Trench | Muhammad Story Ep 31| Prophet stories for kids : iqra cartoon",
+       "url": "https://www.youtube.com/watch?v=HaH548BJIgE",
+       "duration": "8 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Battle of the Trench in Madinah."
+      },
+      {
+       "title": "Hudaibiyah Peace Treaty: Prophet Stories Muhammad (s) Ep 39 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=CFlf1ap-Sqo",
+       "duration": "8 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Treaty of Hudaybiyyah and why it mattered."
+      },
+      {
+       "title": "Makkah Victory: Prophet Stories Muhammad (s) Ep 46 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=oTWaFnr6Y8Y",
+       "duration": "14 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The conquest of Makkah."
+      },
+      {
+       "title": "Farewell Speech: Prophet Stories Muhammad (s) Ep 54 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=67fImGQUx-A",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Farewell Sermon near the end of the Prophet's ﷺ life."
+      },
+      {
+       "title": "Battle of Badr || Muhammad Story Ep 23 || Prophet stories for kids : iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=3Tfnt-DafPM",
+       "duration": "11 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Battle of Badr."
+      },
+      {
+       "title": "Prophet stories for kids : Battle of Uhud | Muhammad Story Ep 26 || iqra cartoon Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=BJBjWZRQD98",
+       "duration": "12 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Battle of Uhud."
+      },
+      {
+       "title": "Roman King Heraclius: Prophet Stories Muhammad (s) Ep 42 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=sYykrE5VjFQ",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Prophet's letter to the Byzantine emperor Heraclius."
+      },
+      {
+       "title": "Battle of Tabuk: Prophet Stories Muhammad (s) Ep 51 | Islamic Cartoon Video | Quran Stories",
+       "url": "https://www.youtube.com/watch?v=-Zxz4T7YgM8",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The expedition to Tabuk."
+      }
+     ]
+    },
+    {
+     "topic": "Sahaba",
+     "ageBand": "Watch together",
+     "title": "Sahaba",
+     "videos": [
+      {
+       "title": "The Prophets Best Friend Abu Bakr (RA)",
+       "url": "https://www.youtube.com/watch?v=96ctlQRdtbY",
+       "duration": "7 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "The friendship between the Prophet Muhammad ﷺ and Abu Bakr (RA)."
+      }
+     ]
+    },
+    {
+     "topic": "Sahaba",
+     "ageBand": "Ages 4–6",
+     "title": "Sahaba",
+     "videos": [
+      {
+       "title": "Black Muslim Heroes: Prophet's Mother Figure - Umm Ayman (Barakah) | Black History Month in Islam",
+       "url": "https://www.youtube.com/watch?v=N6zBhMGzqXs",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Umm Ayman (RA), who cared for the Prophet Muhammad ﷺ."
+      },
+      {
+       "title": "Bilal ibn Rabah 🥰😍 | Islamic Series & Songs For Kids | Omar & Hana English",
+       "url": "https://www.youtube.com/watch?v=azai7Ugc8eg",
+       "duration": "44 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Omar & Hana introduce Bilal ibn Rabah (RA)."
+      }
+     ]
+    },
+    {
+     "topic": "Sahaba",
+     "ageBand": "Ages 7–10",
+     "title": "Sahaba",
+     "videos": [
+      {
+       "title": "The Prophets Best Friend Abu Bakr (RA)",
+       "url": "https://www.youtube.com/watch?v=96ctlQRdtbY",
+       "duration": "7 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Abu Bakr (RA), the Prophet's ﷺ closest friend."
+      },
+      {
+       "title": "Black Muslim Heroes: Bilal ibn Rabah (ra) 1st Athan | Black History Month in Islam | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=CywGBl1T5bs",
+       "duration": "11 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Bilal (RA), one of the early Muslims, who gave the first call to prayer."
+      },
+      {
+       "title": "Black Muslim Heroes: Prophet's Mother Figure - Umm Ayman (Barakah) | Black History Month in Islam",
+       "url": "https://www.youtube.com/watch?v=N6zBhMGzqXs",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Umm Ayman (RA), who cared for the Prophet Muhammad ﷺ."
+      },
+      {
+       "title": "1st Muslim Woman in the Government | Islamic Stories | Sahaba Story: Al-Shifa (ra) | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=o1uSgEwOdLY",
+       "duration": "6 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Al-Shifa (RA) and her role in public life."
+      },
+      {
+       "title": "Black Muslim Heroes: 17-year-old Commander in Chief- Usama ibn Zayd | Black History Month in Islam",
+       "url": "https://www.youtube.com/watch?v=QkFtpYnZAsI",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Usama ibn Zayd (RA), who was given command while still young."
+      }
+     ]
+    },
+    {
+     "topic": "Sahaba",
+     "ageBand": "Ages 11–13",
+     "title": "Sahaba",
+     "videos": [
+      {
+       "title": "Aisha bint Abu Bakr (RA): 20 Powerful Facts About the Prophet’s Beloved Wife",
+       "url": "https://www.youtube.com/watch?v=yEsdBoNG5VI",
+       "duration": "15 min",
+       "channel": "Brother Aqib",
+       "music": "Unconfirmed",
+       "note": "Aisha bint Abu Bakr (RA), scholar and narrator of hadith."
+      }
+     ]
+    },
+    {
+     "topic": "Al-Andalus",
+     "ageBand": "Ages 11–13",
+     "title": "Al-Andalus",
+     "videos": [
+      {
+       "title": "The Umayyad Emirate of Cordoba (Part 01) | 750CE - 788CE",
+       "url": "https://www.youtube.com/watch?v=oCieUNqYiJc",
+       "duration": "6 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "The founding of the Umayyad Emirate of Cordoba in Al-Andalus."
+      },
+      {
+       "title": "The hidden world beneath the ancient Alhambra fortress - BBC REEL",
+       "url": "https://www.youtube.com/watch?v=4QmunUp6VLU",
+       "duration": "4 min",
+       "channel": "BBC Global",
+       "music": "Unconfirmed",
+       "note": "The Alhambra in Granada, a lasting monument of Al-Andalus."
+      },
+      {
+       "title": "The Umayyad Emirate of Cordoba (Part 02) | 788CE - 852CE",
+       "url": "https://www.youtube.com/watch?v=6YAV4zu-iB8",
+       "duration": "9 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "The next part of the Umayyad Emirate of Cordoba series."
+      },
+      {
+       "title": "The Fall of Nasrid Sultanate of Granada and the End of al Andalus | 1354CE - 1492CE | Al Andalus #12",
+       "url": "https://www.youtube.com/watch?v=opUsjiW1LZM",
+       "duration": "14 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "The end of Nasrid Granada and of Al-Andalus."
+      },
+      {
+       "title": "Ugly History: The Spanish Inquisition - Kayla Wolf",
+       "url": "https://www.youtube.com/watch?v=zmcKS47BsAo",
+       "duration": "6 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "The Spanish Inquisition after Muslim rule in Spain."
+      }
+     ]
+    },
+    {
+     "topic": "Qur’an stories",
+     "ageBand": "Watch together",
+     "title": "Qur’an stories",
+     "videos": [
+      {
+       "title": "People of the Cave - Surah Kahf Story | Islamic Stories | Stories from the Quran | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=7ygd_iChqZY",
+       "duration": "9 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The People of the Cave from Surah al-Kahf."
+      }
+     ]
+    },
+    {
+     "topic": "Qur’an stories",
+     "ageBand": "Ages 7–10",
+     "title": "Qur’an stories",
+     "videos": [
+      {
+       "title": "People of the Cave - Surah Kahf Story | Islamic Stories | Stories from the Quran | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=7ygd_iChqZY",
+       "duration": "9 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The People of the Cave from Surah al-Kahf."
+      }
+     ]
+    },
+    {
+     "topic": "Manners & character",
+     "ageBand": "Ages 4–6",
+     "title": "Manners & character",
+     "videos": [
+      {
+       "title": "🌟 Telling the Truth | Be Just Like Muhammad ﷺ | Episode 1",
+       "url": "https://www.youtube.com/watch?v=5XsRO-l64c0",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Why the Prophet ﷺ was known as Al-Ameen, the trustworthy."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Ismail Menk | The Prophet's Kindness To Animals | Islamic cartoon",
+       "url": "https://www.youtube.com/watch?v=h_-izAnj9u8",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "The Prophet's ﷺ kindness to animals."
+      },
+      {
+       "title": "Omar & Hana ft Mufti Menk | How the Prophet S.A.W treated the elderly? | Islamic Cartoons for kids",
+       "url": "https://www.youtube.com/watch?v=qF-ZhN1ofn0",
+       "duration": "3 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "How the Prophet ﷺ treated older people."
+      },
+      {
+       "title": "Omar & Hana with Mufti Menk | The Prophet's Kindness to Animals | NEW",
+       "url": "https://www.youtube.com/watch?v=ZGt6A9K_1w0",
+       "duration": "3 min",
+       "channel": "Eman Channel",
+       "music": "Unconfirmed",
+       "note": "The Prophet's kindness to animals."
+      },
+      {
+       "title": "😊 Be Kind | Be Just Like Muhammad ﷺ | Episode 2",
+       "url": "https://www.youtube.com/watch?v=PKbmh7mnYA4",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Kindness, in the Be Just Like Muhammad series."
+      },
+      {
+       "title": "❤️Respect Your Parents | Be Just Like Muhammad ﷺ | Episode 3",
+       "url": "https://www.youtube.com/watch?v=eF7JcyiYncI",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Respecting parents, in the same series."
+      },
+      {
+       "title": "Kazwa Teaches Us: The Prophet Muhammad ﷺ Loved Good Manners! | Islamic Lessons for Kids",
+       "url": "https://www.youtube.com/watch?v=PTubULlSPog",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Kazwa talks about the Prophet's good manners."
+      },
+      {
+       "title": "Zaky's Little Reminder | How Prophet Muhammad (saws) ATE!",
+       "url": "https://www.youtube.com/watch?v=sCC4dCVEzBE",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A short reminder about how the Prophet ﷺ ate."
+      },
+      {
+       "title": "He Pulled Muhammad's ﷺ Cloak | Controlling Anger | Islamic Stories | Prophet Story | Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=8pREszfrqfY",
+       "duration": "4 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A short story about the Prophet's patience when someone pulled his cloak."
+      },
+      {
+       "title": "Power of a Date | Islamic Story on Sharing | Hadith Stories | Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=pcNfYlPP0WE",
+       "duration": "4 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A short hadith story about sharing."
+      }
+     ]
+    },
+    {
+     "topic": "Holy places",
+     "ageBand": "Watch together",
+     "title": "Holy places",
+     "videos": [
+      {
+       "title": "Al-Aqsa Mosque in Palestine | 3 Wonderful Mosques | New Omar & Hana English",
+       "url": "https://www.youtube.com/watch?v=8XkfqSkrHdM",
+       "duration": "5 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "A tour of Masjid al-Haram, the Prophet's Mosque and Al-Aqsa."
+      },
+      {
+       "title": "Learn About Makkah With KAZWA",
+       "url": "https://www.youtube.com/watch?v=KBgPYctfXJE",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Explore Makkah with Kazwa."
+      },
+      {
+       "title": "Omar & Hana | Fun Facts About Mecca and Medina with Maryam Masud | Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=5i5ohCU9vMo",
+       "duration": "5 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Fun facts about Makkah and Madinah."
+      }
+     ]
+    },
+    {
+     "topic": "Holy places",
+     "ageBand": "Ages 4–6",
+     "title": "Holy places",
+     "videos": [
+      {
+       "title": "Learn About Makkah With KAZWA",
+       "url": "https://www.youtube.com/watch?v=KBgPYctfXJE",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Discover Makkah with Kazwa."
+      },
+      {
+       "title": "Omar & Hana | Fun Facts About Mecca and Medina with Maryam Masud | Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=5i5ohCU9vMo",
+       "duration": "5 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Fun facts about Makkah and Madinah."
+      }
+     ]
+    },
+    {
+     "topic": "The early caliphs",
+     "ageBand": "Ages 7–10",
+     "title": "The early caliphs",
+     "videos": [
+      {
+       "title": "The First Quran Book: Rise of Islam Ep 5 | Islamic Cartoon History | Quran Stories | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=e4gJ08CXPoo",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "How the Quran was first collected into a book."
+      },
+      {
+       "title": "Peace in Jerusalem: Rise of Islam Ep 12 | Islamic History | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=rpWTTTQCqSc",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Umar (RA) and the peaceful handover of Jerusalem."
+      },
+      {
+       "title": "The Uthmani Quran: Rise of Islam Ep 18 | Islamic History | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=v5VEaDpHUvA",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Uthman (RA) and the standard written copies of the Quran."
+      }
+     ]
+    },
+    {
+     "topic": "The early caliphs",
+     "ageBand": "Ages 11–13",
+     "title": "The early caliphs",
+     "videos": [
+      {
+       "title": "Who Were the 4 Rightly Guided Caliphs? (RA) | Islamic History Explained",
+       "url": "https://www.youtube.com/watch?v=YqcaePFOYaQ",
+       "duration": "8 min",
+       "channel": "Brother Aqib",
+       "music": "Unconfirmed",
+       "note": "An overview of Abu Bakr, Umar, Uthman and Ali (RA)."
+      },
+      {
+       "title": "Rise of Islam",
+       "url": "https://www.youtube.com/playlist?list=PLs6YIr-PdysD1dZ5UcbQsBEKzdALtHpTf",
+       "duration": "Playlist, 24 videos, 7–18 min each",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The Rashidun caliphate in detail; later episodes cover assassination and civil war, so watch those together."
+      },
+      {
+       "title": "The First Quran Book: Rise of Islam Ep 5 | Islamic Cartoon History | Quran Stories | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=e4gJ08CXPoo",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "How the Quran was first collected under Abu Bakr (RA)."
+      },
+      {
+       "title": "Peace in Jerusalem: Rise of Islam Ep 12 | Islamic History | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=rpWTTTQCqSc",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Umar (RA) and the peaceful handover of Jerusalem."
+      },
+      {
+       "title": "The Uthmani Quran: Rise of Islam Ep 18 | Islamic History | IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=v5VEaDpHUvA",
+       "duration": "10 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Uthman (RA) and the standard written copies of the Quran."
+      },
+      {
+       "title": "How did Christians and Jews Live Under the Early Caliphates ?",
+       "url": "https://www.youtube.com/watch?v=itW9IPSlLU8",
+       "duration": "6 min",
+       "channel": "Akhlaaq & 'Izza",
+       "music": "Unconfirmed",
+       "note": "The lives of Christians and Jews under the early caliphates."
+      }
+     ]
+    },
+    {
+     "topic": "Science & inventions",
+     "ageBand": "Watch together",
+     "title": "Science & inventions",
+     "videos": [
+      {
+       "title": "1st University: Muslim Invention | Muslim Heroes & Inventors: Islamic Cartoon for Kids: IQRA Cartoon",
+       "url": "https://www.youtube.com/watch?v=-fD_sIUUaV0",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A short animation on the history of early Muslim universities."
+      },
+      {
+       "title": "[FILM] 1001 Inventions and the Library of Secrets - starring Sir Ben Kingsley (English Version)",
+       "url": "https://www.youtube.com/watch?v=JZDe9DCx7Wk",
+       "duration": "13 min",
+       "channel": "1001Inventions",
+       "music": "Unconfirmed",
+       "note": "A short film with Sir Ben Kingsley about inventors from Muslim civilisation."
+      },
+      {
+       "title": "Camera Obscura: Muslim Invention | Muslim Heroes & Inventor | IQRA Cartoon: Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=6_1sS5a6OVQ",
+       "duration": "5 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The camera obscura; make a pinhole camera together afterwards."
+      },
+      {
+       "title": "Flying: Muslim Invention | Muslim Heroes & Inventors | IQRA Cartoon: Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=vxpCN-XemDA",
+       "duration": "7 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "Early Muslim attempts at flight."
+      },
+      {
+       "title": "Ben Kingsley describes Al-Jazari's Elephant Clock (1001 Inventions)",
+       "url": "https://www.youtube.com/watch?v=LFA2iBVoUCI",
+       "duration": "2 min",
+       "channel": "1001Inventions",
+       "music": "Unconfirmed",
+       "note": "Ben Kingsley introduces Al-Jazari's elephant clock."
+      }
+     ]
+    },
+    {
+     "topic": "Science & inventions",
+     "ageBand": "Ages 7–10",
+     "title": "Science & inventions",
+     "videos": [
+      {
+       "title": "Camera Obscura: Muslim Invention | Muslim Heroes & Inventor | IQRA Cartoon: Islamic Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=6_1sS5a6OVQ",
+       "duration": "5 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "The camera obscura and the study of light."
+      }
+     ]
+    },
+    {
+     "topic": "Science & inventions",
+     "ageBand": "Ages 11–13",
+     "title": "Science & inventions",
+     "videos": [
+      {
+       "title": "The Islamic Golden Age: How It Shaped Modern Science And Culture",
+       "url": "https://www.youtube.com/watch?v=mkDat9VMFpY",
+       "duration": "6 min",
+       "channel": "One Islam Productions",
+       "music": "No",
+       "note": "How the Islamic Golden Age influenced science and culture."
+      },
+      {
+       "title": "Ibn Al-Haytham: The Father Of Modern Optics",
+       "url": "https://www.youtube.com/watch?v=j7wymVhtA74",
+       "duration": "9 min",
+       "channel": "One Islam Productions",
+       "music": "No",
+       "note": "Ibn al-Haytham and his work on light and vision."
+      },
+      {
+       "title": "Arab Agricultural Revolution",
+       "url": "https://www.youtube.com/watch?v=BU_3ETdLqP0",
+       "duration": "8 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "Changes in farming and crops across the Islamic world."
+      },
+      {
+       "title": "[FILM] 1001 Inventions and the World of Ibn Al Haytham (English Version)",
+       "url": "https://www.youtube.com/watch?v=MmPTTFff44k",
+       "duration": "15 min",
+       "channel": "1001Inventions",
+       "music": "Yes",
+       "note": "A film about Ibn al-Haytham, from 1001 Inventions."
+      },
+      {
+       "title": "Scientific Method: Muslim Invention | Muslim Heroes & Inventors | IQRA Cartoon: Islamic Cartoon",
+       "url": "https://www.youtube.com/watch?v=l_qEB2jpkXA",
+       "duration": "5 min",
+       "channel": "IQRA CARTOON - Islamic Prophets & Quran Stories",
+       "music": "Unconfirmed",
+       "note": "A short introduction to the development of scientific methods."
+      },
+      {
+       "title": "Al-Zahrawi the Surgeon (1001 Inventions)",
+       "url": "https://www.youtube.com/watch?v=y8kT2OPtGZY",
+       "duration": "1 min",
+       "channel": "1001Inventions",
+       "music": "Unconfirmed",
+       "note": "A quick look at Al-Zahrawi, the surgeon from Al-Andalus."
+      }
+     ]
+    },
+    {
+     "topic": "Explorers & civilisations",
+     "ageBand": "Watch together",
+     "title": "Explorers & civilisations",
+     "videos": [
+      {
+       "title": "History KS2 | Explorers: Ibn Battuta | BBC Teach",
+       "url": "https://www.youtube.com/watch?v=Qo7mBnslYQ8",
+       "duration": "4 min",
+       "channel": "BBC Bitesize for Teachers",
+       "music": "Unconfirmed",
+       "note": "Ibn Battuta's travels, from the BBC; follow his route on a map afterwards."
+      },
+      {
+       "title": "A day in the life of a teenager in medieval Baghdad - Birte Kristiansen and Petra Sijpesteijn",
+       "url": "https://www.youtube.com/watch?v=CNO9aOlGNkE",
+       "duration": "5 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "What a day might have been like for a young person in medieval Baghdad."
+      },
+      {
+       "title": "Mansa Musa, one of the wealthiest people who ever lived - Jessica Smith",
+       "url": "https://www.youtube.com/watch?v=O3YJMaL55TM",
+       "duration": "4 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "Mansa Musa of Mali and his famous pilgrimage."
+      }
+     ]
+    },
+    {
+     "topic": "Explorers & civilisations",
+     "ageBand": "Ages 11–13",
+     "title": "Explorers & civilisations",
+     "videos": [
+      {
+       "title": "The rise of the Ottoman Empire - Mostafa Minawi",
+       "url": "https://www.youtube.com/watch?v=BnOS90_cwQA",
+       "duration": "5 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "How the Ottoman Empire began and grew."
+      },
+      {
+       "title": "What caused the fall of one of the most influential empires in history? - Mostafa Minawi",
+       "url": "https://www.youtube.com/watch?v=vRyoEoyXCEU",
+       "duration": "7 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "The causes of the Ottoman Empire's decline and end."
+      },
+      {
+       "title": "The 5th Rightly-Guided Caliph, Umar Ibn Abdulaziz",
+       "url": "https://www.youtube.com/watch?v=wHh-OGQCRdM",
+       "duration": "7 min",
+       "channel": "Akhlaaq & 'Izza",
+       "music": "Unconfirmed",
+       "note": "Umar ibn Abd al-Aziz, the Umayyad caliph remembered for justice."
+      },
+      {
+       "title": "The rise and fall of the medieval Islamic Empire - Petra Sijpesteijn & Birte Kristiansen",
+       "url": "https://www.youtube.com/watch?v=rQ0EKiCt6H8",
+       "duration": "5 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "An overview of the rise and fall of the early Islamic empire."
+      },
+      {
+       "title": "The Golden Age of Islam, an Introduction",
+       "url": "https://www.youtube.com/watch?v=AipisVswOlY",
+       "duration": "9 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "An introduction to the Islamic Golden Age."
+      },
+      {
+       "title": "Harun al-Rashid & Al-Mamun, The Patrons of the Golden Age",
+       "url": "https://www.youtube.com/watch?v=2zwzHyitudk",
+       "duration": "12 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "Harun al-Rashid and Al-Mamun, the Abbasid patrons of learning."
+      },
+      {
+       "title": "Ibn Khaldun, the Historiographer",
+       "url": "https://www.youtube.com/watch?v=2UwnrZi_bFw",
+       "duration": "8 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "Ibn Khaldun and his approach to writing history."
+      },
+      {
+       "title": "What Ended the Golden Age of Islam | Al Muqaddimah",
+       "url": "https://www.youtube.com/watch?v=Vcpi7Gnntws",
+       "duration": "16 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "A discussion of what brought the Golden Age to an end."
+      },
+      {
+       "title": "Salah ud-Din vs the Crusaders: The Battle for Jerusalem",
+       "url": "https://www.youtube.com/watch?v=CojhRvEQrcA",
+       "duration": "77 min",
+       "channel": "Al Muqaddimah",
+       "music": "Yes",
+       "note": "Salah ad-Din, the Crusades and Jerusalem."
+      },
+      {
+       "title": "The hidden treasures of Timbuktu - Elizabeth Cox",
+       "url": "https://www.youtube.com/watch?v=40ehHbdi95o",
+       "duration": "6 min",
+       "channel": "TED-Ed",
+       "music": "Unconfirmed",
+       "note": "The manuscripts and scholarship of Timbuktu."
+      },
+      {
+       "title": "STORY OF THE BYZANTINE EMPIRE AND THE RISE OF ISLAM",
+       "url": "https://www.youtube.com/watch?v=t1Gh8cFw9p8",
+       "duration": "21 min",
+       "channel": "One Islam Productions",
+       "music": "No",
+       "note": "Background on the Byzantine Empire and the rise of Islam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arabic",
+   "title": "Arabic learning",
+   "playlists": [
+    {
+     "topic": "Alphabet",
+     "ageBand": "Watch together",
+     "title": "Alphabet",
+     "videos": [
+      {
+       "title": "Learn Arabic Alphabet with Flash Cards (Animals) - Vocals only - @SuperMuslimKids 🐰🦊🐊🐵🐸🦁🐎🐐",
+       "url": "https://www.youtube.com/watch?v=lHaPOryRuLY",
+       "duration": "4 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "Take turns pointing out letters as animal flash cards introduce the alphabet."
+      },
+      {
+       "title": "Zaky's Arabic Alphabet Song & Words",
+       "url": "https://www.youtube.com/watch?v=mEwMPZVayG4",
+       "duration": "6 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Alphabet and words together with Zaky."
+      }
+     ]
+    },
+    {
+     "topic": "Alphabet",
+     "ageBand": "Ages 4–6",
+     "title": "Alphabet",
+     "videos": [
+      {
+       "title": "The Arabic Alphabet with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=idTmXdvByF8",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Start slowly, learning the Arabic letters in order with Zaky."
+      },
+      {
+       "title": "Nasheed | Arabic Alphabet Song with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=6e145BWP7ng",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "No",
+       "note": "Then sing through the whole alphabet to remember the order."
+      },
+      {
+       "title": "Alif for Allah, Baa for Bismillah with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=kFs_se5XUsM",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Connects the first two letters with Allah and Bismillah."
+      },
+      {
+       "title": "Learn Arabic - ALIF - Muslim Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=UCqHJlpS-0w",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Alif words, including asad (lion), ananas (pineapple) and arnab (rabbit)."
+      },
+      {
+       "title": "Jeem is for Jannah (Paradise) with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=1QHKmzUyGPk",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Jeem, linked to Jannah."
+      },
+      {
+       "title": "Ayn for Eid with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=ofUB3U9-vIU",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Practice with ayn, a sound that doesn't exist in English."
+      },
+      {
+       "title": "Omar & Hana| Play and Learn: ALIF BA TA | Arabic Letters | How to Teach Kids",
+       "url": "https://www.youtube.com/watch?v=19eU7tV88PU",
+       "duration": "3 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Learn Alif Ba Ta with Play-Doh, then make the letters together."
+      },
+      {
+       "title": "Learn Arabic Alphabet with Flash Cards (Animals) - Vocals only - @SuperMuslimKids 🐰🦊🐊🐵🐸🦁🐎🐐",
+       "url": "https://www.youtube.com/watch?v=lHaPOryRuLY",
+       "duration": "4 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "Reviews the alphabet with animal flash cards."
+      },
+      {
+       "title": "Baa is for Bismillah - Zaky Learning Club",
+       "url": "https://www.youtube.com/watch?v=3DMltHPa7mg",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Practise baa, linked to Bismillah."
+      },
+      {
+       "title": "Taa is for Tawbah (Repentance) with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=RBAw9_eq-Mk",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Taa, linked to tawbah (repentance)."
+      },
+      {
+       "title": "Daal for Dua with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=Zlhc0QtpNy4",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Daal, linked to dua."
+      },
+      {
+       "title": "Thaal is for Thikr | Learning with Zaky",
+       "url": "https://www.youtube.com/watch?v=9UxQpa1vRLU",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Thaal, linked to thikr (remembering Allah)."
+      },
+      {
+       "title": "Raa for Ramadan & Saad for Sawm with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=br3-A8RXShc",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Raa and saad, linked to Ramadan and fasting."
+      },
+      {
+       "title": "Zayn for Zakat with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=9bz1APF_yAE",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Zayn, linked to zakat."
+      },
+      {
+       "title": "Toofa Teaches the Letter Seen (س) | Arabic Alphabet for Kids",
+       "url": "https://www.youtube.com/watch?v=Fy8jd3SoH2k",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Toofa introduces seen."
+      },
+      {
+       "title": "Learn Arabic with TOOFA - Letter HAA - Muslim Cartoon for Kids",
+       "url": "https://www.youtube.com/watch?v=sGDC4v52VxU",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Toofa introduces haa."
+      },
+      {
+       "title": "Haa is for Hajj with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=fbCnW3veciQ",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Haa, linked to Hajj."
+      },
+      {
+       "title": "Qaaf for Quran with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=seOIUavNoWg",
+       "duration": "1 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Qaaf, linked to Quran."
+      },
+      {
+       "title": "Learn Arabic - The Letter MEEM with Toofa from Zaky's Learning Club",
+       "url": "https://www.youtube.com/watch?v=HE2XA-xqVg0",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Toofa introduces meem."
+      },
+      {
+       "title": "Noon is for Nuh - Learn Arabic With Toofa",
+       "url": "https://www.youtube.com/watch?v=oPs78VtMSBo",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Noon, linked to the prophet Nuh (AS)."
+      },
+      {
+       "title": "Taa for Taharah & Waaw for Wudu with Nasheed - Learn Arabic with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=q36Snl28ShA",
+       "duration": "2 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Taa and waaw, linked to cleanliness and wudu."
+      },
+      {
+       "title": "Arabic Alphabet Song - Phonics - Kids Song (Nasheed) - Vocals Only - Super Muslim Kids",
+       "url": "https://www.youtube.com/watch?v=hp2z-X67cjY",
+       "duration": "4 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "A vocal-only alphabet song focused on letter sounds."
+      },
+      {
+       "title": "Learn the Arabic Alphabet with Subi 🏫✏️",
+       "url": "https://www.youtube.com/watch?v=WmZl2FhB2gQ",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Review the alphabet with Subi."
+      },
+      {
+       "title": "Nasheed For Kids | Alif Ba Ta | How To Teach Kids To Read Quran | Omar & Hana",
+       "url": "https://www.youtube.com/watch?v=3nIcbiQQQxk",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "An Alif Ba Ta nasheed with Omar & Hana."
+      },
+      {
+       "title": "Alif Ba Ta ☺️🌞 | Omar & Hana Acapella Edition | No Music 🎶🎵❌",
+       "url": "https://www.youtube.com/watch?v=HC1-rnPoZkI",
+       "duration": "10 min",
+       "channel": "Omar & Hana English (No Music Edition)",
+       "music": "No",
+       "note": "A longer alphabet session without music."
+      }
+     ]
+    },
+    {
+     "topic": "Alphabet",
+     "ageBand": "Ages 7–10",
+     "title": "Alphabet",
+     "videos": [
+      {
+       "title": "Fat and Thin Sounds | Arabic Alphabet | Quran o'Phonics | Reading Level 1.2",
+       "url": "https://www.youtube.com/watch?v=gMkivcOw0hQ",
+       "duration": "4 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Review letter sounds by distinguishing heavy and light Arabic letters."
+      },
+      {
+       "title": "Throat Letters | Arabic Alphabet | Quran o'Phonics | Reading Level 1.3",
+       "url": "https://www.youtube.com/watch?v=bLIn90N65V0",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Practise the letters pronounced from the throat."
+      },
+      {
+       "title": "1- Story of Taa ت | Alphabet 1 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=P6QKKDyYp_c",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "The first letter in Quran o'Phonics' alphabet story sequence, for revision."
+      },
+      {
+       "title": "2- Story of Seen س | Alphabet 2 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=-K4h4OxvokU",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Story 2: seen."
+      },
+      {
+       "title": "3- Story of Jeem ج | Alphabet 3 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=NYCnSDDip2U",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Story 3: jeem."
+      },
+      {
+       "title": "11- Story of Ain ع | Alphabet 11 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=k5aezqipm8c",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Story 11: ain, a common letter that is hard to pronounce."
+      },
+      {
+       "title": "16 - Story of Kha خ | Alphabet 16 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=MtTl1YZGOAA",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Story 16: kha."
+      },
+      {
+       "title": "18 - Story of Ghain غ | Alphabet 18 | Quran o’Phonics Alphabet Sequence",
+       "url": "https://www.youtube.com/watch?v=0jxro8ySbWQ",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Story 18: ghain."
+      },
+      {
+       "title": "Fat and Thin Raa | Arabic Alphabet | Quran o'Phonics | Reading Level 2.4",
+       "url": "https://www.youtube.com/watch?v=D27_SEmscjA",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Learn when raa is pronounced thick or thin."
+      }
+     ]
+    },
+    {
+     "topic": "Vocabulary",
+     "ageBand": "Watch together",
+     "title": "Vocabulary",
+     "videos": [
+      {
+       "title": "Arabic - Guess What the Animal is? Zaky Game | HD",
+       "url": "https://www.youtube.com/watch?v=wu5smDXv4Xk",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A guessing game with Arabic animal names; take turns giving the clues."
+      },
+      {
+       "title": "[NO INSTRUMENTS] Omar & Hana x Zaky | The Arabic Colours Song | Islamic cartoons for kids",
+       "url": "https://www.youtube.com/watch?v=q07g-165esg",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "A sing-along of Arabic colours with no instruments."
+      },
+      {
+       "title": "Learn Arabic Words : Vehicle Edition - Phonics - Animated Flashcards - Vocals Only",
+       "url": "https://www.youtube.com/watch?v=ywAX7RKIkbk",
+       "duration": "3 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "Arabic names for vehicles, a good warm-up for a car journey."
+      },
+      {
+       "title": "Nasheed - Months in Islam with Zaky",
+       "url": "https://www.youtube.com/watch?v=NUbKE97l1F0",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "No",
+       "note": "Learn the names of the Islamic months; the older children can name the ones they already know."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Fruits (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=7N4NUFfTgho",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Everyday Arabic words for fruit to practise together at snack time."
+      },
+      {
+       "title": "Learn the Arabic Numbers with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=5A9cz4zLYHk",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Count with Zaky, with the older children helping the youngest."
+      },
+      {
+       "title": "Learn the Arabic Colours with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=uH8s0inXJb4",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Another round of Arabic colours; find something in the room for each colour."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Vegetables (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=LeVVzwdN8BA",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Arabic names for vegetables to try together at dinner."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Insects (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=xQSWng0ZTIc",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Arabic names for insects."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Transport (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=TO3HDwGVu4M",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Another Arabic transport lesson, this time with Zaky."
+      },
+      {
+       "title": "NEW Omar & Hana : Learn Arabic Numbers | Islamic Cartoon | تعلم الارقام بالعربية - كارتون للاطفال",
+       "url": "https://www.youtube.com/watch?v=OMZXMGxQFwk",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Practise Arabic numbers again with Omar & Hana."
+      }
+     ]
+    },
+    {
+     "topic": "Vocabulary",
+     "ageBand": "Ages 4–6",
+     "title": "Vocabulary",
+     "videos": [
+      {
+       "title": "Arabic Numbers Song for Kids (Nasheed) - Vocals Only - Muslim Version - @supermuslimkids",
+       "url": "https://www.youtube.com/watch?v=Z9hp0lFqiO8",
+       "duration": "2 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "Count from 1 to 10 in Arabic."
+      },
+      {
+       "title": "[NO INSTRUMENTS] Omar & Hana x Zaky | The Arabic Colours Song | Islamic cartoons for kids",
+       "url": "https://www.youtube.com/watch?v=q07g-165esg",
+       "duration": "4 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Arabic colours to repeat using things around the house."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Animals - (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=b4NyvSne1o4",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Animal names in Arabic."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Fruits (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=7N4NUFfTgho",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Fruit names in Arabic."
+      },
+      {
+       "title": "Learn Arabic Words with Little Muslim Kids: 10 Fun Words - Phonics - Animated - Vocals Only",
+       "url": "https://www.youtube.com/watch?v=2WIg4KmijJc",
+       "duration": "5 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "Ten everyday Arabic words to bring letters and vocabulary together."
+      },
+      {
+       "title": "Learn the Arabic Numbers with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=5A9cz4zLYHk",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Another counting lesson with Zaky."
+      },
+      {
+       "title": "NEW Omar & Hana : Learn Arabic Numbers | Islamic Cartoon | تعلم الارقام بالعربية - كارتون للاطفال",
+       "url": "https://www.youtube.com/watch?v=OMZXMGxQFwk",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Omar & Hana practise Arabic numbers."
+      },
+      {
+       "title": "Learn the Arabic Colours with Zaky | HD",
+       "url": "https://www.youtube.com/watch?v=uH8s0inXJb4",
+       "duration": "3 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "A slower lesson on Arabic colours."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Vegetables (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=LeVVzwdN8BA",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Arabic names for vegetables."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Insects (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=xQSWng0ZTIc",
+       "duration": "5 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Arabic names for insects."
+      },
+      {
+       "title": "Learn Arabic with Zaky - Transport (Islamic cartoon)",
+       "url": "https://www.youtube.com/watch?v=TO3HDwGVu4M",
+       "duration": "4 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Arabic names for different kinds of transport."
+      },
+      {
+       "title": "Learn Arabic Words : Vehicle Edition - Phonics - Animated Flashcards - Vocals Only",
+       "url": "https://www.youtube.com/watch?v=ywAX7RKIkbk",
+       "duration": "3 min",
+       "channel": "Super Muslim Kids",
+       "music": "No",
+       "note": "More vehicle words with animated flash cards."
+      }
+     ]
+    },
+    {
+     "topic": "Vocabulary",
+     "ageBand": "Ages 7–10",
+     "title": "Vocabulary",
+     "videos": [
+      {
+       "title": "Arabic Language 7 - Amazing & Easy Arabic: Numbers & Letters",
+       "url": "https://www.youtube.com/watch?v=wOhn7QIv_to",
+       "duration": "2 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "How Arabic uses numbers and letters."
+      }
+     ]
+    },
+    {
+     "topic": "Vocabulary",
+     "ageBand": "Ages 11–13",
+     "title": "Vocabulary",
+     "videos": [
+      {
+       "title": "Learn Arabic: 100 words from 10 topics",
+       "url": "https://www.youtube.com/watch?v=SDA6f2cCkjY",
+       "duration": "13 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "One hundred everyday words across ten topics."
+      }
+     ]
+    },
+    {
+     "topic": "Grammar",
+     "ageBand": "Ages 11–13",
+     "title": "Grammar",
+     "videos": [
+      {
+       "title": "Arabic Language 10 - Amazing & Easy Arabic: Prefixes & Suffixes",
+       "url": "https://www.youtube.com/watch?v=e93dQfncP0s",
+       "duration": "2 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "See how prefixes and suffixes attach to Arabic words."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 1 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=9cG88mQDVBY",
+       "duration": "15 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The first lesson in a structured Quranic grammar course."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 2 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=kWUrA4Y5s4o",
+       "duration": "18 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Continue the grammar course in order."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 3 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=E8_UZZ2Wb_0",
+       "duration": "15 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The third grammar lesson; take notes before moving on."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 6: Pronouns | Arabic101",
+       "url": "https://www.youtube.com/watch?v=OSl2-Osajrk",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Arabic pronouns."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 7: Attached Pronouns | Arabic101",
+       "url": "https://www.youtube.com/watch?v=IOiVohk11SQ",
+       "duration": "15 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Pronouns attached to the ends of words."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 9: Verb Conjugation | Arabic101",
+       "url": "https://www.youtube.com/watch?v=gSuSqHpKgi0",
+       "duration": "16 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "How Arabic verbs change with tense and person."
+      },
+      {
+       "title": "Verb Roots MADE EASY - Quranic Grammar Lesson 10 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=QzGG66l6frQ",
+       "duration": "14 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Verb roots and the families of words built from them."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 4 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=ykYR2SCcGKY",
+       "duration": "16 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Fills a gap in the Quranic grammar series: lesson 4."
+      },
+      {
+       "title": "Quranic (I'rab إعراب) MADE EASY - Lesson 5 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=13X_J5-Q1Oo",
+       "duration": "15 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Introduction to i'rab, the grammatical endings of Arabic words."
+      },
+      {
+       "title": "Quranic Grammar MADE EASY - Lesson 8: Hidden Pronouns | Arabic101",
+       "url": "https://www.youtube.com/watch?v=fFsfPvYG8nU",
+       "duration": "17 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Hidden pronouns."
+      },
+      {
+       "title": "Arabic VERB FORMS Made Easy - Quranic Grammar Lesson 11 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=DxE4c7wW-qc",
+       "duration": "16 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Arabic verb forms."
+      },
+      {
+       "title": "Particles in Arabic حروف الجر - Made Easy | Lesson 12 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=0eqXibae58o",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Introduction to particles."
+      },
+      {
+       "title": "The Easiest way to learn huruf AL-Jarr | Lesson 13 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=GonN0hUl1XY",
+       "duration": "14 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Huruf al-jarr, the prepositions."
+      },
+      {
+       "title": "What are particles of Nasb in Arabic | Lesson 14 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=GCCBkMhb-bQ",
+       "duration": "14 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Particles that cause nasb."
+      },
+      {
+       "title": "particles of Nasb before verbs EXPLAINED | Lesson 15 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=7wugz8F99ik",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Nasb particles used before verbs."
+      },
+      {
+       "title": "What are establishing questions in the Quran?? Understanding Jazm Particles | Lesson 16 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=m8be1Fx_aL0",
+       "duration": "12 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Introduction to jazm particles."
+      },
+      {
+       "title": "The function of conditionals in the Quran | Understanding Jazm Particles 2 | Lesson 17 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=bJtz9VRisKs",
+       "duration": "12 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Conditional sentences in the Quran."
+      },
+      {
+       "title": "Flexible Particles in the Quran Made Easy | Lesson 18 | Arabic101",
+       "url": "https://www.youtube.com/watch?v=We8OFRqh-J0",
+       "duration": "10 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Further particles that change meaning with context."
+      },
+      {
+       "title": "How to CONJUGATE ANY past VERB in Arabic? - Arabic-in-Context Lesson #5 Story #5",
+       "url": "https://www.youtube.com/watch?v=jMlyOdS1UtM",
+       "duration": "14 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Conjugate past-tense verbs."
+      },
+      {
+       "title": "Introduction to Arabic Grammar",
+       "url": "https://www.youtube.com/watch?v=SxRbw3tqiHM",
+       "duration": "6 min",
+       "channel": "Learn Arabic with ArabicPod101.com",
+       "music": "Unconfirmed",
+       "note": "A short overview of Arabic grammar in Modern Standard Arabic."
+      },
+      {
+       "title": "Learn Arabic with the Quran | All Pronouns in 10 min",
+       "url": "https://www.youtube.com/watch?v=fQqyZqFtIhE",
+       "duration": "10 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "A review of Arabic pronouns using the Quran."
+      }
+     ]
+    },
+    {
+     "topic": "Greetings & expressions",
+     "ageBand": "Watch together",
+     "title": "Greetings & expressions",
+     "videos": [
+      {
+       "title": "[NO INSTRUMENTS] Omar & Hana x Zaky One 4 Kids | Assalamu Alaikum | Nasheed for Kids",
+       "url": "https://www.youtube.com/watch?v=eP6BeP-UP20",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Practise the Arabic greeting as a family."
+      },
+      {
+       "title": "[NO INSTRUMENTS] Omar & Hana x Zaky, Nadeen & Suhaila | Alhamdulillah | Islamic cartoons for kids",
+       "url": "https://www.youtube.com/watch?v=F3vCc1D3TzI",
+       "duration": "5 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Learn the meaning of Alhamdulillah."
+      },
+      {
+       "title": "[NO INSTRUMENT] InshaAllah | God Willing | Omar & Hana English | Islamic Cartoon For Muslim Kids",
+       "url": "https://www.youtube.com/watch?v=PlUifIzEILI",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Learn what InshaAllah means."
+      },
+      {
+       "title": "Alhamdulillah, Bismillah, InshaAllah | Islamic Series & Songs For Kids | Omar & Hana English",
+       "url": "https://www.youtube.com/watch?v=AwW8s_r4g4w",
+       "duration": "10 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "Unconfirmed",
+       "note": "Three everyday Arabic phrases to keep using during the week."
+      },
+      {
+       "title": "101 MUST KNOW Islamic Words | How to Pronounce | Easy For Beginners",
+       "url": "https://www.youtube.com/watch?v=Ns9Xuxqet_w",
+       "duration": "12 min",
+       "channel": "Think Arabic",
+       "music": "Unconfirmed",
+       "note": "Common Islamic words and how to pronounce them; see how many everyone already knows."
+      }
+     ]
+    },
+    {
+     "topic": "Greetings & expressions",
+     "ageBand": "Ages 4–6",
+     "title": "Greetings & expressions",
+     "videos": [
+      {
+       "title": "[NO INSTRUMENTS] Omar & Hana x Zaky One 4 Kids | Assalamu Alaikum | Nasheed for Kids",
+       "url": "https://www.youtube.com/watch?v=eP6BeP-UP20",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Learn the Arabic greeting Assalamu Alaikum."
+      },
+      {
+       "title": "[NO INSTRUMENT] InshaAllah | God Willing | Omar & Hana English | Islamic Cartoon For Muslim Kids",
+       "url": "https://www.youtube.com/watch?v=PlUifIzEILI",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Learn what InshaAllah means."
+      },
+      {
+       "title": "[NO INSTRUMENTS] Alhamdulillah | Omar & Hana x Colour of Voices | Nasheed for Kids",
+       "url": "https://www.youtube.com/watch?v=Eq42Zky7f0U",
+       "duration": "2 min",
+       "channel": "Omar & Hana - Islamic Cartoons for Kids",
+       "music": "No",
+       "note": "Practise Alhamdulillah, meaning all praise is for Allah."
+      }
+     ]
+    },
+    {
+     "topic": "Greetings & expressions",
+     "ageBand": "Ages 7–10",
+     "title": "Greetings & expressions",
+     "videos": [
+      {
+       "title": "FULL Muslim Greeting & Response | Salaam Alaykum | Word by Word",
+       "url": "https://www.youtube.com/watch?v=vNZCo0MZMs0",
+       "duration": "16 min",
+       "channel": "Think Arabic",
+       "music": "Unconfirmed",
+       "note": "Break down the greeting Salaam Alaykum and its reply word by word."
+      }
+     ]
+    },
+    {
+     "topic": "Reading & phonics",
+     "ageBand": "Ages 7–10",
+     "title": "Reading & phonics",
+     "videos": [
+      {
+       "title": "Story of Fathah | Quran o'Phonics | Reading Level 2.3",
+       "url": "https://www.youtube.com/watch?v=rXL2ZbjkJ70",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Fathah, the short a vowel."
+      },
+      {
+       "title": "Story of Kasrah | Quran o'Phonics | Reading Level 2.2",
+       "url": "https://www.youtube.com/watch?v=rYjn6xizMSk",
+       "duration": "4 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Kasrah, the short i vowel."
+      },
+      {
+       "title": "Story of Dhammah | Quran o'Phonics | Reading Level 2.1",
+       "url": "https://www.youtube.com/watch?v=0DAJGiveqlU",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Dhammah, the short u vowel."
+      },
+      {
+       "title": "Story of the 7 Ouch Letters | Quran o'Phonics | Reading Level 3.1",
+       "url": "https://www.youtube.com/watch?v=mxoFeCNh7R4",
+       "duration": "5 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Joining letters, focusing on the seven that never join to the following letter."
+      },
+      {
+       "title": "2-Letter Words | GAME | Quran o'Phonics | Reading Level 3.2",
+       "url": "https://www.youtube.com/watch?v=mfK7dWtWiZk",
+       "duration": "6 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "A game for reading two-letter words."
+      },
+      {
+       "title": "3-Letter Words | GAME | Quran o'Phonics | Reading Level 3.3",
+       "url": "https://www.youtube.com/watch?v=VFWN6B00Zn0",
+       "duration": "5 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Move on to reading three-letter words."
+      },
+      {
+       "title": "Reading Level 4: Tanween (Twins)",
+       "url": "https://www.youtube.com/playlist?list=PLT7ZsyANS-zCvNStBAiUc9vEDSBHniLtr",
+       "duration": "Playlist, 3 videos, 8 min in total",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Tanween: the an, in and un endings."
+      },
+      {
+       "title": "Reading Level 5: Long Sounds (Madd)",
+       "url": "https://www.youtube.com/playlist?list=PLT7ZsyANS-zAHqycGtpWw6g7FKxZqsA7E",
+       "duration": "Playlist, 3 videos, 7 min in total",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Madd: holding the long vowel sounds."
+      },
+      {
+       "title": "Sukoon | Reading Level 6 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=fZZ0cEwMLZg",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Sukoon, which marks a letter with no vowel."
+      },
+      {
+       "title": "Shaddah (Tashdeed) | Reading Level 7 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=fdEzSo0tOtE",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Shaddah, which doubles a letter."
+      },
+      {
+       "title": "Story of Tanween Dhammah | Quran o'Phonics | Reading Level 4.1",
+       "url": "https://www.youtube.com/watch?v=YlczzY6V8yo",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Practise tanween with dhammah."
+      },
+      {
+       "title": "Story of Tanween Kasrah | Quran o'Phonics | Reading Level 4.2",
+       "url": "https://www.youtube.com/watch?v=PN_ZeljSZ10",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Practise tanween with kasrah."
+      },
+      {
+       "title": "Story of Tanween Fathah | Quran o'Phonics | Reading Level 4.3",
+       "url": "https://www.youtube.com/watch?v=cdDH_4JcRTo",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Practise tanween with fathah."
+      },
+      {
+       "title": "Long Fathah Sound - Alif Madd | Reading Level 5.3 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=MV4zNBraK_w",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Long fathah written with alif."
+      },
+      {
+       "title": "Long Kasrah Sound - Yaa Madd | Reading Level 5.2 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=uxQWdKP1IE0",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Long kasrah written with yaa."
+      },
+      {
+       "title": "Long Dhammah Sound - Wow Madd | Reading Level 5.1 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=itTiutl51XA",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Long dhammah written with waw."
+      },
+      {
+       "title": "Sleeping Hamzah (Hamza al Wasl) | Reading Level 8.1 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=8DxyjktUgGE",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Level 8 begins with hamzat al-wasl."
+      },
+      {
+       "title": "Joining with Sukoon or Shaddah | Reading Level 8.2 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=bU1wX0BHm-Y",
+       "duration": "3 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Next, joining words with sukoon or shaddah."
+      },
+      {
+       "title": "Carrying Letters | Reading Level 8.3 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=m26ujK320iU",
+       "duration": "2 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "Continue through level 8."
+      },
+      {
+       "title": "Zero Means Nothing | Reading Level 8.4 | Quran o'Phonics",
+       "url": "https://www.youtube.com/watch?v=aBrDzUWFlnE",
+       "duration": "1 min",
+       "channel": "Quran o'Phonics",
+       "music": "Unconfirmed",
+       "note": "The final lesson of level 8."
+      }
+     ]
+    },
+    {
+     "topic": "Reading & phonics",
+     "ageBand": "Ages 11–13",
+     "title": "Reading & phonics",
+     "videos": [
+      {
+       "title": "Read Arabic withOUT tashkeel through these 5 Steps | Arabic101",
+       "url": "https://www.youtube.com/watch?v=kyh_U4jx-WE",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Practise reading Arabic written without vowel marks."
+      }
+     ]
+    },
+    {
+     "topic": "Qur’anic Arabic",
+     "ageBand": "Ages 7–10",
+     "title": "Qur’anic Arabic",
+     "videos": [
+      {
+       "title": "85% of Quranic Words - Episode 1",
+       "url": "https://www.youtube.com/watch?v=x8ErX6lb3sM",
+       "duration": "3 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "The first set of very frequent Quranic words and their meanings."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 2",
+       "url": "https://www.youtube.com/watch?v=_UDzzUmM6WU",
+       "duration": "4 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "A second set of common Quranic vocabulary."
+      },
+      {
+       "title": "Al-Fatiha explained for children",
+       "url": "https://www.youtube.com/watch?v=diAO2mnhE-A",
+       "duration": "7 min",
+       "channel": "One4kids",
+       "music": "Unconfirmed",
+       "note": "Put reading and meaning together with an explanation of Al-Fatiha."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 3",
+       "url": "https://www.youtube.com/watch?v=ZPvF6jocsJw",
+       "duration": "3 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "The next episode of frequent Quranic words."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 4",
+       "url": "https://www.youtube.com/watch?v=K1yq6_Pytlw",
+       "duration": "4 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "Episode 4 of frequent Quranic words."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 5",
+       "url": "https://www.youtube.com/watch?v=XQU75Sj7Ses",
+       "duration": "3 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "Episode 5 of frequent Quranic words."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 6",
+       "url": "https://www.youtube.com/watch?v=j1Kpdd3ah20",
+       "duration": "4 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "Episode 6 of frequent Quranic words."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 7",
+       "url": "https://www.youtube.com/watch?v=u0S4DE5KA20",
+       "duration": "4 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "Episode 7 of frequent Quranic words."
+      },
+      {
+       "title": "85% of Quranic Words - Episode 8",
+       "url": "https://www.youtube.com/watch?v=sI28y8LzQnY",
+       "duration": "4 min",
+       "channel": "FreeQuranEducation",
+       "music": "Unconfirmed",
+       "note": "Episode 8 of frequent Quranic words."
+      }
+     ]
+    },
+    {
+     "topic": "Qur’anic Arabic",
+     "ageBand": "Ages 11–13",
+     "title": "Qur’anic Arabic",
+     "videos": [
+      {
+       "title": "7 STEPS to READ & UNDERSTAND the Holy Quran in Arabic - A step-by-step GUIDE - Arabic 101",
+       "url": "https://www.youtube.com/watch?v=IuiTV5SEeGw",
+       "duration": "7 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "An overview of how to learn to read and understand Quranic Arabic."
+      },
+      {
+       "title": "Read & Understand Quranic Arabic from 0% - 50% (Stage ONE)",
+       "url": "https://www.youtube.com/playlist?list=PL6TlMIZ5ylgrYBl5c2LGoc1iwTPyYMMYH",
+       "duration": "Playlist, 11 videos, 7–14 min each",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "A full beginner course on the most frequent words in the Quran."
+      },
+      {
+       "title": "Learn 50% of the Holy Quran with THIS Frequency list - Lesson 2 | Arabic 101",
+       "url": "https://www.youtube.com/watch?v=TYLmLq2b0gk",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The second lesson on the most frequent Quranic vocabulary."
+      },
+      {
+       "title": "Learn 50% of the Holy Quran with THIS Frequency list - Lesson 3 | Arabic 101",
+       "url": "https://www.youtube.com/watch?v=ed6-eLXrVL4",
+       "duration": "13 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The third lesson in the same vocabulary series."
+      },
+      {
+       "title": "Learn 50% of the Holy Quran with THIS Frequency list - Lesson 4 | Arabic 101",
+       "url": "https://www.youtube.com/watch?v=szx4eT_0lig",
+       "duration": "12 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The fourth lesson in the same vocabulary series."
+      },
+      {
+       "title": "Learn 50% of the Holy Quran with THIS Frequency list - Lesson 5 | Arabic 101",
+       "url": "https://www.youtube.com/watch?v=7jUAvRa9BUw",
+       "duration": "11 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "The fifth lesson in the same vocabulary series."
+      },
+      {
+       "title": "The most FLEXIBLE word in the Holy Quran - Understand the Quran Series - Arabic 101",
+       "url": "https://www.youtube.com/watch?v=dkWyIzr8u58",
+       "duration": "14 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Study one of the most flexible words in the Quran."
+      }
+     ]
+    },
+    {
+     "topic": "Conversation",
+     "ageBand": "Ages 11–13",
+     "title": "Conversation",
+     "videos": [
+      {
+       "title": "Learn Arabic from zero #1 lesson",
+       "url": "https://www.youtube.com/watch?v=XC62pWvw4b0",
+       "duration": "19 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "Switch to speaking with the first lesson of a Modern Standard Arabic course."
+      },
+      {
+       "title": "Arabic Conversation for Beginners #1 [Turn On Subtitles]",
+       "url": "https://www.youtube.com/watch?v=dinQIb4ZFXY",
+       "duration": "3 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "Listen to a short Modern Standard Arabic conversation with subtitles."
+      },
+      {
+       "title": "Arabic Conversation for Beginners #2 | The Family [Turn On Subtitles]",
+       "url": "https://www.youtube.com/watch?v=lfPrnUZ4osQ",
+       "duration": "4 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "A second conversation, this time about family."
+      },
+      {
+       "title": "Arabic Conversation for Beginners | 70 Basic Arabic Phrases To Know",
+       "url": "https://www.youtube.com/watch?v=X1mC1XY65Kc",
+       "duration": "6 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "A quick set of everyday phrases."
+      },
+      {
+       "title": "ARABIC LANGUAGE / DAILY RUTINE. Listening for Beginners.",
+       "url": "https://www.youtube.com/watch?v=ENZE1Knq3nU",
+       "duration": "7 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "Beginner listening practice about a daily routine."
+      },
+      {
+       "title": "Learn Arabic: 30 Arabic Phrases for Shopping",
+       "url": "https://www.youtube.com/watch?v=dA0QG0YcgEw",
+       "duration": "12 min",
+       "channel": "Learn Arabic with Khasu",
+       "music": "Unconfirmed",
+       "note": "Useful phrases for shopping on trips to Oman."
+      }
+     ]
+    },
+    {
+     "topic": "Pronunciation",
+     "ageBand": "Ages 11–13",
+     "title": "Pronunciation",
+     "videos": [
+      {
+       "title": "Speak like an Arab - Learn the most difficult sounds in Arabic in 6 minutes - Lesson 2",
+       "url": "https://www.youtube.com/watch?v=Tje42Lts_XA",
+       "duration": "6 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Practise some of the harder Arabic sounds."
+      },
+      {
+       "title": "How to pronounce ص properly LIKE AN ARAB (ص vs. س) - Lesson 7 - Arabic 101",
+       "url": "https://www.youtube.com/watch?v=9WvCOlcLSHQ",
+       "duration": "4 min",
+       "channel": "Arabic 101",
+       "music": "Unconfirmed",
+       "note": "Learn to tell apart saad (ص) and seen (س)."
+      }
+     ]
+    },
+    {
+     "topic": "Writing",
+     "ageBand": "Ages 11–13",
+     "title": "Writing",
+     "videos": [
+      {
+       "title": "Introduction to Arabic Writing",
+       "url": "https://www.youtube.com/watch?v=vC14Azcvi5w",
+       "duration": "7 min",
+       "channel": "Learn Arabic with ArabicPod101.com",
+       "music": "Unconfirmed",
+       "note": "An introduction to writing Arabic."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
