@@ -1,17 +1,20 @@
 const $=id=>document.getElementById(id)
 const paths={
- family:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M13 7a4 4 0 1 1-8 0a4 4 0 0 1 8 0M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75',
  search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0',
  heart:'M12 21S2 15 2 8.5C2 3 9 1 12 6C15 1 22 3 22 8.5C22 15 12 21 12 21Z',
  info:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 11v6M12 7v.3',
  mute:'M9 17V5l10-2v12M9 17a3 3 0 1 1-6 0a3 3 0 1 1 6 0M19 15a3 3 0 1 1-6 0a3 3 0 1 1 6 0M2 2l20 20',
  close:'M5 5l14 14M19 5L5 19',done:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M7 12l3 3 7-7',
  todo:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0',
- arabic:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14',
- history:'M3 21h18M5 21v-8h14v8M8 13C2 8 10 6 12 3c2 3 10 5 4 10M10 21v-3q2-4 4 0v3',
- all:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'
 }
-const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>'
+const paintedIcons={
+ family:'<path fill="#4c998c" d="M2 26Q0 14 10 14Q20 15 19 27Z"/><path fill="#df7940" d="M15 27Q13 16 23 14Q31 14 30 26Z"/><circle cx="9" cy="10" r="5" fill="#ffefc4"/><circle cx="23" cy="10" r="5" fill="#f6d89c"/><path fill="#fff4ce" d="M9 29Q8 20 16 20Q24 20 23 29Z"/><circle cx="16" cy="18" r="4.5" fill="#ffdc99"/>',
+ history:'<path fill="#ffedbd" d="M6 27V15h20v12Z"/><path fill="#55c0ab" d="M6 15C3 10 13 8 16 3Q19 7 24 10Q28 13 25 15Z"/><path fill="#f1aa41" d="M4 15h24v3H4Z"/><path fill="#18534a" d="M13 27v-4q3-6 6 0v4Z"/><path d="M8 12q4-3 6-4" stroke="white"/>',
+ arabic:'<path fill="#dd754b" d="M2 9l14 3 14-4-1 18-13 3-14-3Z"/><path fill="#ffefc3" d="M4 5q8 0 12 4 6-5 12-4l-1 17q-7 0-11 4-4-4-12-4ZM16 9v17"/><path stroke="#b36943" d="M8 11l5 2M8 15l4 2M20 13l5-2M20 17l4-2"/>',
+ all:'<path fill="#ffcb55" d="M15 2Q17 1 18 5L21 11L29 12Q32 13 28 17L23 21L24 28Q24 31 20 28L16 25L9 29Q6 30 7 26L8 20L2 15Q0 12 5 12L11 11Z"/><path d="M12 16v1m8-1v1m-7 3q3 3 6 0" fill="none"/><path d="M6 14l6-1" stroke="#fff5bc"/>',
+ starters:'<path fill="#ee9657" d="M5 4L26 7L23 29L2 26Z"/><path fill="#ffefcd" d="M9 6L29 3L30 25L11 28Z"/><path fill="#479b87" d="M14 6L20 5L21 15L18 13L15 16Z"/><path d="M15 20l10-2m-9 5 8-2" stroke="#aa714c"/>'
+}
+const icon=name=>paintedIcons[name]?'<svg aria-hidden="true" viewBox="0 0 32 32" stroke="#204947" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">'+paintedIcons[name]+'</svg>':'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[name]+'"/></svg>'
 document.querySelectorAll('i[data-icon]').forEach(i=>i.innerHTML=icon(i.dataset.icon))
 const artwork=[
  // The tabby from the masthead

@@ -147,3 +147,59 @@ footer{margin:40px 0;color:#546962;font-size:14px}dialog{width:min(92%,820px);ma
 .hero{background-size:295px auto,100% 100%}
 .hero:before{background:linear-gradient(90deg,#fff0d2 24%,transparent 60%),linear-gradient(#ffedcb 11%,transparent 32%)}
 }
+/* Painted paper buttons. Keep the hit area and focus ring rectangular. */
+#tabs{background:none;padding:0;gap:10px;box-shadow:none}
+#tabs button,#ages button,#family,#starters,.outline,.primary{
+ --paper:#fffaf0;--edge:#afa080;--depth:3px;
+ background:transparent;border:0;box-shadow:none;position:relative;isolation:isolate;
+ border-radius:15px;transition:transform .15s ease;
+}
+#tabs button:before,#ages button:before,#family:before,#starters:before,.outline:before,.primary:before{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+ background: url(trim.svg) center/100% 100%,url(paper.svg),var(--paper);
+ background-blend-mode:normal,multiply,normal;
+ border:1.5px solid var(--edge);box-shadow:0 var(--depth) 0 var(--edge);
+ border-radius:var(--cut,7% 9% 6% 10% / 26% 32% 23% 30%);
+ transform:rotate(var(--tilt,-.4deg));
+}
+#tabs button{--edge:#936341;--paper:#fff7df;--depth:4px;gap:9px}
+#tabs button:nth-child(2){--tilt:.5deg;--cut:9% 6% 10% 7% / 32% 22% 34% 26%}
+#ages button:nth-child(2){--paper:#ffe5ce;--edge:#ce8159;--tilt:.55deg}
+#ages button:nth-child(3){--paper:#fff0c6;--edge:#c79035;--tilt:-.6deg}
+#ages button:nth-child(4){--paper:#def0df;--edge:#6a9c82;--tilt:.45deg}
+#ages button:nth-child(5){--paper:#e1edf6;--edge:#7094ad;--tilt:-.55deg}
+#ages button:nth-child(even){--cut:10% 6% 8% 7% / 34% 23% 32% 22%}
+#family{--paper:#ffcf68;--edge:#ad6b2c;--tilt:-.6deg;--cut:10% 7% 9% 8% / 35% 32% 24% 29%}
+#family:hover,.primary:hover{background:transparent}
+#starters{--tilt:.5deg;--edge:#709887;--paper:#fffaf0}
+#tabs [aria-selected=true],#ages button[aria-pressed=true],.primary{
+ --paper:#126e63;--edge:#114d47;background:transparent;color:#fffdf2;box-shadow:none
+}
+#tabs [aria-selected=true]:after,#ages button[aria-pressed=true]:after,.primary:after{
+ content:"";position:absolute;inset:5px;pointer-events:none;
+ border:1px dashed #ffe69caa;border-radius:var(--cut,6% 8% 6% 9% / 23% 29% 20% 30%);
+ transform:rotate(var(--tilt,-.4deg))
+}
+#tabs button svg,#ages button:first-child svg{width:28px;height:28px}
+#starters svg,#family svg{width:23px;height:23px}
+#topics{border-color:#bcac8b;background-color:#fffaf0;border-radius:13px 9px 12px 10px;box-shadow:0 2px #decfb6}
+#music .switch{border-radius:45% 48% 49% 41% / 67% 62% 70% 69%;box-shadow:inset 0 2px 2px #18383038}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ :is(#tabs button,#ages button,#family,#starters,.outline,.primary):enabled:hover{transform:translateY(-2px)}
+ :is(#tabs button,#ages button,#family,#starters,.outline,.primary):enabled:hover:before{filter:saturate(1.2)}
+}
+:is(#tabs button,#ages button,#family,#starters,.outline,.primary):enabled:active{transform:translateY(3px);--depth:0px}
+@media(max-width:850px){#tabs button{gap:5px}#tabs button svg{width:22px;height:22px}}
+@media(max-width:680px){
+ #tabs{gap:7px;bottom:10px}
+ #tabs button{padding:6px 2px;font-size:clamp(12px,3.35vw,16px)}
+ #ages button:nth-child(n+2){--cut:18% 13% 15% 20% / 19% 22% 14% 19%;padding:8px 2px}
+ #ages{row-gap:10px}
+ #ages button:first-child{--cut:4% 6% 4% 5% / 30% 20% 35% 27%}
+ #starters{gap:5px}
+ #family svg,#starters svg{width:20px;height:20px}
+}
+@media(max-width:375px){#tabs button svg{display:block;width:17px;height:17px}#tabs button{gap:3px;font-size:11.5px}}
+@media(prefers-reduced-motion:reduce){#tabs button,#ages button,#family,#starters,.outline,.primary{transition:none}}
+@media(max-width:375px){#ages button:first-child svg{display:block;width:22px;height:22px}}
+@media(max-width:360px){#family i{display:inline-flex}#family{font-size:12px;gap:3px;padding-inline:2px}}
